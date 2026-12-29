@@ -1,5 +1,4 @@
 import { ScrollReveal } from "./MotionPrimitives";
-import { PlayfulSparkle } from "./OrganicShapes";
 
 interface SectionHeadingProps {
   eyebrow?: string;
@@ -22,24 +21,20 @@ export function SectionHeading({
     align === "center" ? "text-center mx-auto max-w-2xl" : "text-left max-w-2xl";
   const titleColor = theme === "dark" ? "text-white" : "text-deep";
   const descColor = theme === "dark" ? "text-lime/90" : "text-charcoal/80";
-  const badgeStyle =
-    theme === "dark"
-      ? "bg-white/15 text-lime border-white/20"
-      : "bg-lime text-forest border-sage/50";
+  const eyebrowColor = theme === "dark" ? "text-lime" : "text-emerald";
+  const lineColor = theme === "dark" ? "bg-lime/80" : "bg-leaf";
 
   return (
     <ScrollReveal className={`${alignClass} ${className}`}>
       {eyebrow && (
-        <span
-          className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1 text-xs sm:text-sm font-semibold tracking-wide mb-3.5 ${badgeStyle}`}
+        <p
+          className={`inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-extrabold uppercase tracking-[0.14em] mb-2.5 ${eyebrowColor} ${
+            align === "center" ? "justify-center" : ""
+          }`}
         >
-          <PlayfulSparkle
-            className={`h-3.5 w-3.5 ${
-              theme === "dark" ? "text-lime" : "text-emerald"
-            }`}
-          />
+          <span aria-hidden="true" className={`h-[2px] w-6 rounded-full ${lineColor}`} />
           <span>{eyebrow}</span>
-        </span>
+        </p>
       )}
       <h2
         className={`text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-[1.2] ${titleColor}`}

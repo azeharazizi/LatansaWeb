@@ -1,3 +1,4 @@
+import { FileDown } from "lucide-react";
 import { ScrollReveal } from "./MotionPrimitives";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { BotanicalLeaf } from "./OrganicShapes";
@@ -26,8 +27,8 @@ export function AdmissionCTA() {
         </div>
 
         {/* Decorative Botanical Foliage matching Mockup Corners */}
-        <BotanicalLeaf className="pointer-events-none absolute -bottom-3 -left-4 h-24 w-24 sm:h-32 sm:w-32 text-leaf/45 rotate-12" />
-        <BotanicalLeaf className="pointer-events-none absolute -bottom-3 -right-4 h-24 w-24 sm:h-32 sm:w-32 text-leaf/45 -scale-x-100 -rotate-12" />
+        <BotanicalLeaf className="pointer-events-none absolute -bottom-3 -left-4 h-24 w-24 sm:h-32 sm:w-32 text-leaf/45 animate-slow-sway" />
+        <BotanicalLeaf className="pointer-events-none absolute -bottom-3 -right-4 h-24 w-24 sm:h-32 sm:w-32 text-leaf/45 -scale-x-100 animate-slow-sway" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-9 sm:py-12">
           <ScrollReveal>
@@ -41,14 +42,22 @@ export function AdmissionCTA() {
                 </p>
               </div>
 
-              <div className="shrink-0">
+              <div className="shrink-0 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                <a
+                  href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
+                  download="Brosur-SPMB-Latansa-2027-2028.pdf"
+                  className="group inline-flex items-center justify-center gap-2 rounded-full border border-lime/65 bg-white/10 hover:bg-lime hover:text-deep px-5 py-3.5 text-sm sm:text-base font-bold text-white transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
+                  <span>Unduh Brosur PDF</span>
+                </a>
                 <WhatsAppButton
                   label="Hubungi Kami di WhatsApp"
                   topic="admission"
                   variant="light"
                   size="lg"
                   showArrow
-                  className="w-full md:w-auto"
+                  className="w-full sm:w-auto"
                 />
               </div>
             </div>

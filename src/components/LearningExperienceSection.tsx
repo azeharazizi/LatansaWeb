@@ -8,13 +8,14 @@ import { HOME_FEATURED_ACTIVITIES, ActivityItem } from "@/data/activities";
 import { SectionHeading } from "./SectionHeading";
 import { ScrollReveal } from "./MotionPrimitives";
 import { Lightbox } from "./Lightbox";
+import { InteractiveCard } from "./InteractiveCard";
 
 export function LearningExperienceSection() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const items: ActivityItem[] = HOME_FEATURED_ACTIVITIES;
 
   return (
-    <section className="relative py-16 sm:py-20 lg:py-24 bg-cream">
+    <section className="relative py-16 sm:py-20 lg:py-24 bg-cream-sunlit bg-botanical-dots overflow-hidden">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
           <SectionHeading
@@ -60,11 +61,12 @@ export function LearningExperienceSection() {
                 delay={Math.min(idx * 0.05, 0.25)}
                 className={colSpanClass}
               >
-                <article
-                  className={`group h-full flex flex-col overflow-hidden rounded-[26px] border border-border-soft shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover ${
-                    isHeroPair ? "bg-white" : idx % 2 === 0 ? "bg-mint-tint/60" : "bg-white"
-                  }`}
-                >
+                <InteractiveCard className="h-full rounded-[26px]" tiltMax={2.2}>
+                  <article
+                    className={`group h-full flex flex-col overflow-hidden rounded-[26px] border border-border-soft hover:border-sage shadow-card transition-all duration-300 hover:shadow-card-hover ${
+                      isHeroPair ? "bg-white" : idx % 2 === 0 ? "bg-mint-tint/80" : "bg-white"
+                    }`}
+                  >
                   <button
                     type="button"
                     onClick={() => setActiveIndex(idx)}
@@ -113,7 +115,8 @@ export function LearningExperienceSection() {
                       </div>
                     </div>
                   </button>
-                </article>
+                  </article>
+                </InteractiveCard>
               </ScrollReveal>
             );
           })}

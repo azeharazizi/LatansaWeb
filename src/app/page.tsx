@@ -11,6 +11,7 @@ import { IslamicCharacterSection } from "@/components/IslamicCharacterSection";
 import { ParentInvolvementSection } from "@/components/ParentInvolvementSection";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
+import { AgeClassFinder } from "@/components/AgeClassFinder";
 import { AdmissionCTA } from "@/components/AdmissionCTA";
 import { StaggerGroup, StaggerItem, ScrollReveal } from "@/components/MotionPrimitives";
 
@@ -25,9 +26,13 @@ export default function HomePage() {
       {/* SECTION 2B — KEGIATAN SERU DI LATANSA STRIP + SOFT LIME TRUST BAR (Exact Mockup Middle) */}
       <ActivitiesStripSection />
 
-      {/* SECTION 3 — WHY LATANSA? */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      {/* SECTION 3 — WHY LATANSA? (Soft Layered Botanical Surface) */}
+      <section className="relative py-16 sm:py-20 lg:py-24 bg-sage-wash overflow-hidden">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-24 left-[8%] h-64 w-64 rounded-full bg-lime/70 blur-3xl animate-ambient-breathe"
+        />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Mengapa Latansa?"
             title="Lebih dari Sekadar Tempat Belajar"
@@ -63,7 +68,7 @@ export default function HomePage() {
       <ParentInvolvementSection />
 
       {/* SECTION 7 — SCHOOL GALLERY */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-white">
+      <section className="py-16 sm:py-20 lg:py-24 bg-cream-sunlit">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
             <SectionHeading
@@ -90,6 +95,9 @@ export default function HomePage() {
 
       {/* SECTION 8 — TESTIMONIALS (Hidden until verified parent testimonials are available) */}
       <TestimonialCarousel />
+
+      {/* SECTION 8B — INTERACTIVE AGE-TO-CLASS FINDER & BROSUR PDF */}
+      <AgeClassFinder />
 
       {/* SECTION 9 — ADMISSION CTA (Curved Forest Green Banner matching Mockup) */}
       <AdmissionCTA />

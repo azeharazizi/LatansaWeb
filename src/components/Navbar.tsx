@@ -90,13 +90,13 @@ export function Navbar() {
                 href={getWhatsAppUrl("general")}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Hubungi Kami via WhatsApp 0813-8222-2323"
-                className="hidden sm:inline-flex items-center gap-2 rounded-full bg-forest hover:bg-emerald px-4 py-2.5 text-sm font-semibold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:shadow-floating"
+                aria-label="Hubungi Kami via WhatsApp"
+                className="hidden sm:inline-flex items-center gap-2 rounded-full bg-forest hover:bg-emerald px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:shadow-floating"
               >
                 <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-white/15">
                   <MessageCircle className="h-3.5 w-3.5" />
                 </span>
-                <span>{SCHOOL_INFO.contact.phoneDisplay}</span>
+                <span>Hubungi Kami</span>
               </a>
 
               <button

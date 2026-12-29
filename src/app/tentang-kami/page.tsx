@@ -38,9 +38,10 @@ export default function AboutUsPage() {
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-5">
-              <span className="inline-flex items-center gap-2 rounded-full bg-lime border border-sage/60 px-4 py-1.5 text-xs sm:text-sm font-semibold text-forest">
-                Tentang Latansa Islamic School
-              </span>
+              <p className="inline-flex items-center gap-2.5 text-xs sm:text-[13px] font-extrabold uppercase tracking-[0.14em] text-emerald">
+                <span aria-hidden="true" className="h-[2px] w-6 rounded-full bg-leaf" />
+                <span>Tentang Latansa Islamic School</span>
+              </p>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-deep leading-[1.15]">
                 Menumbuhkan Anak Usia Dini dengan Cinta, Pengalaman, &amp; Nilai
                 Islami

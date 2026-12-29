@@ -8,9 +8,11 @@ import {
   Calendar,
   ExternalLink,
   Sparkles,
+  FileDown,
 } from "lucide-react";
 import { InstagramIcon } from "@/components/SocialIcons";
 import { SCHOOL_INFO, SPMB_INFO } from "@/data/school";
+import { InteractiveCard } from "@/components/InteractiveCard";
 import { PROGRAMS } from "@/data/programs";
 import { FAQ_ITEMS } from "@/data/faq";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -84,6 +86,14 @@ export default function AdmissionContactPage() {
                   topic="admission"
                   size="lg"
                 />
+                <a
+                  href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
+                  download="Brosur-SPMB-Latansa-2027-2028.pdf"
+                  className="group inline-flex items-center justify-center gap-2 rounded-full bg-white hover:bg-lime border border-sage px-6 py-3.5 text-sm sm:text-base font-bold text-forest shadow-xs transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
+                  <span>Unduh Brosur PDF</span>
+                </a>
                 <WhatsAppButton
                   label="Daftar Trial Class (Sabtu)"
                   topic="trial"
@@ -237,7 +247,8 @@ export default function AdmissionContactPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {SPMB_INFO.feePackages.map((pkg) => (
                 <ScrollReveal key={pkg.id}>
-                  <div className="h-full rounded-[28px] bg-white border border-border-soft p-6 sm:p-7 shadow-card flex flex-col justify-between gap-5">
+                  <InteractiveCard className="h-full rounded-[28px]" tiltMax={2.5}>
+                    <div className="h-full rounded-[28px] bg-white border border-border-soft hover:border-sage p-6 sm:p-7 shadow-card hover:shadow-card-hover transition-shadow flex flex-col justify-between gap-5">
                     <div className="space-y-4">
                       <div className="flex flex-wrap items-start justify-between gap-2">
                         <div>
@@ -315,7 +326,8 @@ export default function AdmissionContactPage() {
                       size="sm"
                       className="w-full"
                     />
-                  </div>
+                    </div>
+                  </InteractiveCard>
                 </ScrollReveal>
               ))}
             </div>

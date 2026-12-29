@@ -1,3 +1,7 @@
+"use client";
+
+import { InteractiveCard } from "./InteractiveCard";
+
 interface FeatureCardProps {
   title: string;
   description: string;
@@ -115,21 +119,23 @@ export function FeatureCard({
     index % 2 === 0 ? "bg-white" : "bg-mint-tint/70";
 
   return (
-    <div
-      className={`group rounded-[26px] ${accentBg} border border-border-soft p-6 sm:p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover h-full flex flex-col justify-between`}
-    >
-      <div>
-        <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-lime/75 border border-sage/50 mb-5 transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3">
-          <FriendlyIllustrationIcon name={iconName} />
+    <InteractiveCard className="h-full rounded-[26px]" tiltMax={3}>
+      <div
+        className={`group rounded-[26px] ${accentBg} border border-border-soft hover:border-sage p-6 sm:p-7 shadow-card transition-all duration-300 hover:shadow-card-hover h-full flex flex-col justify-between`}
+      >
+        <div>
+          <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-lime/75 border border-sage/50 mb-5 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3">
+            <FriendlyIllustrationIcon name={iconName} />
+          </div>
+          <h3 className="text-lg sm:text-xl font-extrabold text-deep leading-snug">
+            {title}
+          </h3>
+          <p className="mt-2.5 text-sm sm:text-[15px] text-charcoal/80 leading-relaxed">
+            {description}
+          </p>
         </div>
-        <h3 className="text-lg sm:text-xl font-extrabold text-deep leading-snug">
-          {title}
-        </h3>
-        <p className="mt-2.5 text-sm sm:text-[15px] text-charcoal/80 leading-relaxed">
-          {description}
-        </p>
+        <div className="mt-5 h-1 w-10 rounded-full bg-sage/60 transition-all duration-300 group-hover:w-16 group-hover:bg-emerald" />
       </div>
-      <div className="mt-5 h-1 w-10 rounded-full bg-sage/60 transition-all duration-300 group-hover:w-16 group-hover:bg-emerald" />
-    </div>
+    </InteractiveCard>
   );
 }
