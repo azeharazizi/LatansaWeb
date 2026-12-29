@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <g transform="translate(60 60)">
+    <rect x="-40" y="-40" width="80" height="80" rx="6" fill="#075C36" />
+    <rect x="-40" y="-40" width="80" height="80" rx="6" transform="rotate(45)" fill="#075C36" />
+    <rect x="-35.5" y="-35.5" width="71" height="71" rx="4" stroke="#FFFFFF" stroke-width="1.6" fill="none" />
+    <rect x="-35.5" y="-35.5" width="71" height="71" rx="4" transform="rotate(45)" stroke="#FFFFFF" stroke-width="1.6" fill="none" />
+    <circle r="24" fill="#0C8B4A" stroke="#E7F3C7" stroke-width="1.5" />
+    <!-- Crescent moon -->
+    <path d="M 8 -9 A 12 12 0 1 0 8 11 A 9.5 9.5 0 1 1 8 -9 Z" fill="#FFFFFF" transform="rotate(-15)" />
+    <!-- Five-point star -->
+    <polygon points="0,-16 1.5,-11.8 6,-11.8 2.4,-9.2 3.8,-5 0,-7.6 -3.8,-5 -2.4,-9.2 -6,-11.8 -1.5,-11.8" fill="#E7F3C7" />
+    <!-- Open book / Qur'an -->
+    <path d="M -10 2 C -6 0 -2 1 0 3 C 2 1 6 0 10 2 L 10 10 C 6 8 2 9 0 11 C -2 9 -6 8 -10 10 Z" fill="#FFFFFF" />
+    <path d="M 0 3 L 0 11" stroke="#075C36" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+</svg>
