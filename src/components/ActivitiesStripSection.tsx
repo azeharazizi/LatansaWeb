@@ -1,9 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ShieldCheck, BookOpen, Users, Star } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
+import { ArrowRight, ChevronLeft, ChevronRight, ShieldCheck, BookOpen, Users, Star } from "lucide-react";
 import { ACTIVITIES, ActivityItem } from "@/data/activities";
 import {
   CONFIRMED_HOME_FEATURE_STRIP,
@@ -80,7 +81,28 @@ function renderFeatureIcon(icon: FeatureStripItem["icon"]) {
 
 export function ActivitiesStripSection() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const [selectedSnap, setSelectedSnap] = useState<number>(0);
+  const [emblaRef, emblaApi] = useEmblaCarousel({
+    align: "center",
+    loop: true,
+    skipSnaps: false,
+  });
   const lightboxItems = EDITORIAL_STRIP_SLOTS.map((s) => s.activity);
+
+  const onSelect = useCallback(() => {
+    if (!emblaApi) return;
+    setSelectedSnap(emblaApi.selectedScrollSnap());
+  }, [emblaApi]);
+
+  useEffect(() => {
+    if (!emblaApi) return;
+    emblaApi.on("select", onSelect);
+    emblaApi.on("reInit", onSelect);
+    return () => {
+      emblaApi.off("select", onSelect);
+      emblaApi.off("reInit", onSelect);
+    };
+  }, [emblaApi, onSelect]);
 
   return (
     <section className="relative pt-3 pb-12 sm:pt-5 sm:pb-14 bg-activities-bright overflow-hidden">
@@ -114,27 +136,100 @@ export function ActivitiesStripSection() {
           </div>
         </ScrollReveal>
 
-        {/* Asymmetric Horizontal Editorial Gallery */}
-        <div className="no-scrollbar flex md:grid md:grid-cols-[16.5fr_20fr_27fr_20fr_16.5fr] md:items-center gap-3 lg:gap-3.5 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-2 -mx-4 px-4 md:mx-0 md:px-0">
+        {/* Mobile Embla Carousel v8 (silky loop swipe + prev/next + dots) */}
+        <div className="md:hidden space-y-3">
+          <div ref={emblaRef} className="overflow-hidden -mx-4 px-4">
+            <div className="flex touch-pan-y pinch-zoom -ml-3">
+              {EDITORIAL_STRIP_SLOTS.map((slot, idx) => (
+                <div
+                  key={slot.activity.id}
+                  className="flex-[0_0_74%] sm:flex-[0_0_54%] min-w-0 pl-3"
+                >
+                  <button
+                    type="button"
+                    onClick={() => setActiveIndex(idx)}
+                    aria-label={`Lihat dokumentasi ${slot.activity.title}`}
+                    className="group relative block w-full aspect-[4/3.4] rounded-[20px] overflow-hidden border-[3px] border-white/95 shadow-card bg-mint-tint text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"
+                  >
+                    <Image
+                      src={slot.displayImage}
+                      alt={slot.activity.imageAlt}
+                      fill
+                      loading="eager"
+                      sizes="74vw"
+                      className="object-cover object-center"
+                    />
+                    <div className="pointer-events-none absolute inset-x-2.5 bottom-2.5">
+                      <span className="inline-block max-w-full truncate rounded-full bg-white/95 backdrop-blur-xs px-3 py-1 text-[11px] font-bold text-deep shadow-xs">
+                        {slot.activity.title}
+                      </span>
+                    </div>
+                  </button>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="flex items-center justify-between gap-3 pt-1">
+            <div className="flex items-center gap-1.5" aria-label="Navigasi slide galeri">
+              {EDITORIAL_STRIP_SLOTS.map((slot, idx) => {
+                const active = idx === selectedSnap;
+                return (
+                  <button
+                    key={slot.activity.id}
+                    type="button"
+                    onClick={() => emblaApi?.scrollTo(idx)}
+                    aria-label={`Pilih foto ${idx + 1}: ${slot.activity.title}`}
+                    aria-current={active ? "true" : undefined}
+                    className={`h-2.5 rounded-full transition-all ${
+                      active ? "w-6 bg-forest" : "w-2.5 bg-sage/80 hover:bg-forest/60"
+                    }`}
+                  />
+                );
+              })}
+            </div>
+
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => emblaApi?.scrollPrev()}
+                aria-label="Foto kegiatan sebelumnya"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white border border-border-soft text-forest shadow-xs hover:bg-lime transition-colors"
+              >
+                <ChevronLeft className="h-5 w-5" aria-hidden="true" />
+              </button>
+              <button
+                type="button"
+                onClick={() => emblaApi?.scrollNext()}
+                aria-label="Foto kegiatan berikutnya"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white border border-border-soft text-forest shadow-xs hover:bg-lime transition-colors"
+              >
+                <ChevronRight className="h-5 w-5" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* Desktop Asymmetric Horizontal Editorial Gallery */}
+        <div className="hidden md:grid md:grid-cols-[16.5fr_20fr_27fr_20fr_16.5fr] md:items-center gap-3 lg:gap-3.5 pb-2">
           {EDITORIAL_STRIP_SLOTS.map((slot, idx) => (
             <button
               key={slot.activity.id}
               type="button"
               onClick={() => setActiveIndex(idx)}
               aria-label={`Lihat dokumentasi ${slot.activity.title}`}
-              className={`group relative snap-start shrink-0 md:w-full ${slot.mobileWidthClass} ${slot.aspectClass} ${slot.tiltClass} rounded-[18px] sm:rounded-[22px] overflow-hidden border-[3px] border-white/95 shadow-card bg-mint-tint text-left transition-all duration-300 hover:rotate-0 hover:-translate-y-1 hover:shadow-card-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest`}
+              className={`group relative w-full ${slot.aspectClass} ${slot.tiltClass} rounded-[22px] overflow-hidden border-[3px] border-white/95 shadow-card bg-mint-tint text-left transition-all duration-300 hover:rotate-0 hover:-translate-y-1 hover:shadow-card-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest`}
             >
               <Image
                 src={slot.displayImage}
                 alt={slot.activity.imageAlt}
                 fill
                 loading="eager"
-                sizes="(max-width: 768px) 52vw, 24vw"
+                sizes="24vw"
                 className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
               />
-              {/* Crisp title visible on mobile, reveals smoothly on desktop hover */}
-              <div className="pointer-events-none absolute inset-x-2 bottom-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 md:group-focus-visible:opacity-100 transition-opacity duration-200">
-                <span className="inline-block max-w-full truncate rounded-full bg-white/95 backdrop-blur-xs px-2.5 py-0.5 text-[10.5px] sm:text-[11px] font-bold text-deep shadow-xs">
+              <div className="pointer-events-none absolute inset-x-2.5 bottom-2.5 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200">
+                <span className="inline-block max-w-full truncate rounded-full bg-white/95 backdrop-blur-xs px-3 py-1 text-[11px] font-bold text-deep shadow-xs">
                   {slot.activity.title}
                 </span>
               </div>

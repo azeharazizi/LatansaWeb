@@ -100,7 +100,7 @@ export const ARTICLES: ArticleItem[] = [
     readTime: "4 menit baca",
     dateLabel: "Nilai & Karakter Islami",
     excerpt:
-      "Nilai-nilai Islam di Latansa bukan sekadar hafalan teori, melainkan dibiasakan setiap hari lewat Iqro, Sholat Dhuha, Shalat Dzuhur TK B, hingga praktik Manasik Haji.",
+      "Nilai-nilai Islam di Latansa dibiasakan setiap hari lewat Iqro, Sholat Dhuha, Shalat Dzuhur TK B, Sedekah Jum'at, hingga praktik Manasik Haji Cilik.",
     coverImage: "/images/activities/manasik-haji.jpg",
     coverAlt:
       "Siswa-siswi TK Latansa mengenakan pakaian ihram saat Manasik Haji Cilik",
@@ -215,7 +215,7 @@ export const ARTICLES: ArticleItem[] = [
     coverCaption:
       "Latihan life skill memakai sepatu sendiri membangun rasa percaya diri anak.",
     intro:
-      "Kemandirian (self-help skills) adalah salah satu bekal terpenting sebelum anak masuk Sekolah Dasar. Di PG-TK & Daycare Latansa, latihan kemandirian tidak diajarkan lewat ceramah, melainkan dibiasakan setiap hari.",
+      "Kemandirian (self-help skills) adalah bekal penting sebelum anak masuk Sekolah Dasar. Di PG-TK & Daycare Latansa, anak mempraktikkannya langsung dalam rutinitas sekolah setiap hari.",
     sections: [
       {
         heading: "Kebiasaan Kecil yang Dilatih Setiap Hari di Sekolah",
@@ -260,7 +260,7 @@ export const ARTICLES: ArticleItem[] = [
     readTime: "3 menit baca",
     dateLabel: "Outing & Field Trip",
     excerpt:
-      "Belajar tidak berhenti di dinding kelas. Anak-anak Latansa diajak mengenal transportasi publik, berenang, dan berinteraksi dengan alam di Field Trip tahunan.",
+      "Anak-anak Latansa diajak belajar langsung di luar kelas lewat naik LRT di Edu Train, Outing Berenang, hingga Field Trip tahunan ke Kuntum Farmfield.",
     coverImage: "/images/activities/yt-field-trip-tahunan.jpg",
     coverAlt:
       "Foto bersama keluarga besar PG-TK dan Daycare Latansa di Kuntum Farmfield",
