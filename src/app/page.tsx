@@ -9,6 +9,7 @@ import { FeatureCard } from "@/components/FeatureCard";
 import { LearningExperienceSection } from "@/components/LearningExperienceSection";
 import { IslamicCharacterSection } from "@/components/IslamicCharacterSection";
 import { ParentInvolvementSection } from "@/components/ParentInvolvementSection";
+import { FeaturedVideoSection } from "@/components/FeaturedVideoSection";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { AgeClassFinder } from "@/components/AgeClassFinder";
@@ -57,6 +58,7 @@ export default function HomePage() {
       <LearningExperienceSection />
       <IslamicCharacterSection />
       <ParentInvolvementSection />
+      <FeaturedVideoSection />
 
       <section className="relative py-16 sm:py-20 lg:py-24 bg-cream-sunlit overflow-hidden">
         <SectionBackdrop variant="gallery" />
