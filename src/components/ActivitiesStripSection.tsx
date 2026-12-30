@@ -12,6 +12,7 @@ import {
 import { PlayfulSparkle } from "./OrganicShapes";
 import { ScrollReveal } from "./MotionPrimitives";
 import { Lightbox } from "./Lightbox";
+import { SectionBackdrop } from "./SectionBackdrop";
 
 interface StripPhotoSlot {
   activity: ActivityItem;
@@ -82,8 +83,9 @@ export function ActivitiesStripSection() {
   const lightboxItems = EDITORIAL_STRIP_SLOTS.map((s) => s.activity);
 
   return (
-    <section className="relative pt-3 pb-10 sm:pt-5 sm:pb-12 bg-cream overflow-hidden">
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section className="relative pt-3 pb-12 sm:pt-5 sm:pb-14 bg-activities-bright overflow-hidden">
+      <SectionBackdrop variant="activities" />
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Delicate Playful 4-Point Sparkles framing the section like the Mockup */}
         <PlayfulSparkle className="hidden lg:block h-6 w-6 text-amber-400/90 absolute right-4 -top-2" />
         <PlayfulSparkle className="hidden lg:block h-5 w-5 text-amber-400/85 absolute left-2 bottom-24" />

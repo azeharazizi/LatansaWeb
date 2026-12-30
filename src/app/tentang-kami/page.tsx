@@ -18,6 +18,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ScrollReveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
 import { AdmissionCTA } from "@/components/AdmissionCTA";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { SectionBackdrop } from "@/components/SectionBackdrop";
 
 export const metadata: Metadata = {
   title: "Tentang Kami",
@@ -29,11 +30,8 @@ export default function AboutUsPage() {
   return (
     <>
       {/* 1. Hero with School Photograph */}
-      <section className="relative bg-cream pt-10 pb-16 sm:pt-14 sm:pb-20 overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-lime/70 blur-3xl"
-        />
+      <section className="relative bg-about-layered pt-10 pb-16 sm:pt-14 sm:pb-20 overflow-hidden">
+        <SectionBackdrop variant="about" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
@@ -143,8 +141,9 @@ export default function AboutUsPage() {
       </section>
 
       {/* 4. Official Vision and Mission */}
-      <section className="py-16 sm:py-20 bg-cream">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative py-16 sm:py-20 bg-sage-wash bg-botanical-dots overflow-hidden">
+        <SectionBackdrop variant="about" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Arah Lembaga"
             title="Visi & Misi Latansa Islamic School"
@@ -197,8 +196,9 @@ export default function AboutUsPage() {
       </section>
 
       {/* 5. Four Core Values */}
-      <section className="py-16 sm:py-20 bg-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative py-16 sm:py-20 bg-cream-sunlit overflow-hidden">
+        <SectionBackdrop variant="program" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Nilai Inti Latansa"
             title="Empat Pilar: Cerdas, Kreatif, Islamic, Mandiri"

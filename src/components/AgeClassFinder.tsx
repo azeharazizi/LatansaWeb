@@ -12,6 +12,7 @@ import {
 import { SPMB_INFO, WhatsAppTopic } from "@/data/school";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { ScrollReveal } from "./MotionPrimitives";
+import { SectionBackdrop } from "./SectionBackdrop";
 
 interface AgePreset {
   id: string;
@@ -99,16 +100,8 @@ export function AgeClassFinder() {
     AGE_PRESETS.find((p) => p.id === selectedId) ?? AGE_PRESETS[1];
 
   return (
-    <section className="relative py-16 sm:py-20 bg-sage-wash bg-botanical-dots overflow-hidden">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-20 -right-16 h-72 w-72 rounded-full bg-lime/80 blur-3xl animate-ambient-breathe"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-sage/30 blur-3xl animate-ambient-breathe"
-      />
-
+    <section className="relative py-16 sm:py-20 bg-ppdb-energetic bg-botanical-dots overflow-hidden">
+      <SectionBackdrop variant="ppdb" />
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <div className="rounded-[32px] bg-white/95 backdrop-blur-xs border border-border-soft shadow-card p-6 sm:p-9 lg:p-11">

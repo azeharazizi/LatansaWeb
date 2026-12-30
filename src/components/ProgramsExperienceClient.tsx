@@ -30,6 +30,7 @@ import { ScrollReveal } from "./MotionPrimitives";
 import { InteractiveCard } from "./InteractiveCard";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { SectionWave } from "./OrganicShapes";
+import { SectionBackdrop } from "./SectionBackdrop";
 
 const DAILY_TIMELINES = {
   playgroup: {
@@ -99,8 +100,8 @@ export function ProgramsExperienceClient() {
   return (
     <>
       {/* 1. QUICK COMPARISON OVERVIEW STRIP (3 Distinct Visual Tones) */}
-      <section className="relative bg-cream-sunlit pb-14 sm:pb-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative bg-sage-wash pb-14 sm:pb-16 overflow-hidden">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {[
               {
@@ -322,7 +323,8 @@ export function ProgramsExperienceClient() {
         id="playgroup"
         className="relative scroll-mt-20 py-16 sm:py-22 bg-cream-sunlit bg-botanical-dots overflow-hidden"
       >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <SectionBackdrop variant="program" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Copy & Numbered Editorial List */}
             <ScrollReveal className="lg:col-span-6 order-2 lg:order-1 space-y-6">
@@ -450,7 +452,8 @@ export function ProgramsExperienceClient() {
         id="kindergarten"
         className="relative scroll-mt-20 py-16 sm:py-22 bg-sage-wash overflow-hidden"
       >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+        <SectionBackdrop variant="facilities" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
           {/* Header + Feature Photo Banner */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <ScrollReveal className="lg:col-span-5">
@@ -651,8 +654,9 @@ export function ProgramsExperienceClient() {
       </section>
 
       {/* 5. EXTRACURRICULARS & ENRICHMENT (Tailored Icons + Varied Color Rhythm) */}
-      <section className="py-16 sm:py-20 bg-cream-sunlit">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
+      <section className="relative py-16 sm:py-20 bg-activities-bright overflow-hidden">
+        <SectionBackdrop variant="activities" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-5">
             <div className="max-w-2xl">
               <p className="inline-flex items-center gap-2.5 text-xs font-extrabold uppercase tracking-[0.14em] text-emerald mb-2">

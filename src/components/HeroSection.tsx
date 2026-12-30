@@ -11,6 +11,7 @@ import {
   GraduationCapIllustration,
 } from "./ProgramIllustrations";
 import { InteractiveCard } from "./InteractiveCard";
+import { SectionBackdrop } from "./SectionBackdrop";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -59,7 +60,8 @@ export function HeroSection() {
   return (
     <section className="relative bg-cream overflow-hidden">
       {/* Upper Full-Bleed Soft Translucent Photo Hero */}
-      <div className="relative pt-12 pb-24 sm:pt-16 sm:pb-32 lg:pt-20 lg:pb-36 overflow-hidden bg-cream">
+      <div className="relative pt-12 pb-24 sm:pt-16 sm:pb-32 lg:pt-20 lg:pb-36 overflow-hidden bg-cream-sunlit">
+        <SectionBackdrop variant="hero" />
         {/* Full-Bleed Authentic Latansa Children Background Photo (Softly Translucent) */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <Image
@@ -146,22 +148,22 @@ export function HeroSection() {
           >
             <path
               d="M0 10C220 72 480 106 820 74C1080 50 1285 40 1440 18V165H0V10Z"
-              fill="#EAF3D0"
-              fillOpacity="0.88"
+              fill="#DDF0B2"
+              fillOpacity="0.9"
             />
             <path
               d="M0 36C270 98 560 112 850 64C1120 20 1300 46 1440 32V165H0V36Z"
-              fill="#A8C98A"
-              fillOpacity="0.65"
+              fill="#B8D8A0"
+              fillOpacity="0.72"
             />
             <path
               d="M0 58C310 112 610 116 900 72C1150 36 1315 58 1440 48V165H0V58Z"
               fill="#78B83F"
-              fillOpacity="0.45"
+              fillOpacity="0.42"
             />
             <path
               d="M0 86C340 126 700 122 1030 92C1220 74 1350 74 1440 84V165H0V86Z"
-              fill="#FFFDF4"
+              fill="#FFFDF3"
             />
           </svg>
         </div>

@@ -11,6 +11,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ScrollReveal, StaggerGroup, StaggerItem } from "@/components/MotionPrimitives";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { AdmissionCTA } from "@/components/AdmissionCTA";
+import { SectionBackdrop } from "@/components/SectionBackdrop";
 
 export const metadata: Metadata = {
   title: "Fasilitas Sekolah",
@@ -22,11 +23,8 @@ export default function FacilitiesPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative bg-cream pt-10 pb-14 sm:pt-14 sm:pb-18 overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-20 right-0 h-72 w-72 rounded-full bg-lime/75 blur-3xl"
-        />
+      <section className="relative bg-facilities-botanical pt-10 pb-14 sm:pt-14 sm:pb-18 overflow-hidden">
+        <SectionBackdrop variant="facilities" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
@@ -46,8 +44,9 @@ export default function FacilitiesPage() {
       </section>
 
       {/* Confirmed & Photographed Facilities */}
-      <section className="py-12 sm:py-16 bg-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10 sm:space-y-14">
+      <section className="relative py-12 sm:py-16 bg-cream-sunlit overflow-hidden">
+        <SectionBackdrop variant="gallery" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10 sm:space-y-14">
           {CONFIRMED_FACILITIES.map((facility, idx) => {
             const reverse = idx % 2 === 1;
 
@@ -102,8 +101,9 @@ export default function FacilitiesPage() {
       </section>
 
       {/* Confirmed Daycare Amenities & School Visit */}
-      <section className="py-14 sm:py-18 bg-mint-tint/65">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
+      <section className="relative py-14 sm:py-18 bg-sage-wash bg-botanical-dots overflow-hidden">
+        <SectionBackdrop variant="facilities" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
           <SectionHeading
             eyebrow="Standar Kenyamanan & Keamanan"
             title="Fasilitas Pendukung Daycare & Sekolah"

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ProgramsExperienceClient } from "@/components/ProgramsExperienceClient";
 import { AdmissionCTA } from "@/components/AdmissionCTA";
+import { SectionBackdrop } from "@/components/SectionBackdrop";
 
 export const metadata: Metadata = {
   title: "Program Pendidikan",
@@ -13,12 +14,8 @@ export default function ProgramsPage() {
   return (
     <>
       {/* Clean Editorial Page Hero */}
-      <section className="relative bg-cream-sunlit pt-10 pb-10 sm:pt-14 sm:pb-12 overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-20 -right-16 h-72 w-72 rounded-full bg-lime/70 blur-3xl animate-ambient-breathe"
-        />
-
+      <section className="relative bg-sage-wash pt-10 pb-10 sm:pt-14 sm:pb-12 overflow-hidden">
+        <SectionBackdrop variant="program" />
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <SectionHeading
             eyebrow="Layanan Pendidikan Terpadu"

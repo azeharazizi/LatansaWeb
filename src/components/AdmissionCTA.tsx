@@ -21,14 +21,22 @@ export function AdmissionCTA() {
           >
             <path
               d="M0 14C360 60 720 56 1080 20C1250 4 1365 8 1440 18V60H0V14Z"
-              fill="#075C36"
+              fill="#075B3D"
             />
           </svg>
         </div>
 
-        {/* Decorative Botanical Foliage matching Mockup Corners */}
+        {/* Decorative Botanical Foliage & Warm Sunshine/Coral Accents */}
         <BotanicalLeaf className="pointer-events-none absolute -bottom-3 -left-4 h-24 w-24 sm:h-32 sm:w-32 text-leaf/45 animate-slow-sway" />
         <BotanicalLeaf className="pointer-events-none absolute -bottom-3 -right-4 h-24 w-24 sm:h-32 sm:w-32 text-leaf/45 -scale-x-100 animate-slow-sway" />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute top-10 right-[18%] h-40 w-40 rounded-full bg-sunshine/15 blur-3xl"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute bottom-10 left-[22%] h-36 w-36 rounded-full bg-coral/12 blur-3xl"
+        />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-9 sm:py-12">
           <ScrollReveal>
@@ -77,7 +85,7 @@ export function AdmissionCTA() {
           >
             <path
               d="M0 22C420 44 1020 0 1440 22V44H0V22Z"
-              fill="#064B2D"
+              fill="#06452F"
             />
           </svg>
         </div>

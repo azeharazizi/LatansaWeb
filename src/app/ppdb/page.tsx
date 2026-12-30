@@ -18,6 +18,7 @@ import { ScrollReveal, StaggerGroup, StaggerItem } from "@/components/MotionPrim
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { WhatsAppConsultationBox } from "@/components/WhatsAppConsultationBox";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { SectionBackdrop } from "@/components/SectionBackdrop";
 
 export const metadata: Metadata = {
   title: "PPDB & Kontak",
@@ -61,12 +62,9 @@ const REGISTRATION_STEPS = [
 export default function AdmissionContactPage() {
   return (
     <>
-      {/* 1. Admission Hero */}
-      <section className="relative bg-cream pt-10 pb-14 sm:pt-14 sm:pb-18 overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-lime/70 blur-3xl"
-        />
+      {/* 1. Admission Hero (Energetic Warm Sunshine & Sage Backdrop) */}
+      <section className="relative bg-ppdb-energetic pt-10 pb-14 sm:pt-14 sm:pb-18 overflow-hidden">
+        <SectionBackdrop variant="ppdb" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
@@ -82,7 +80,7 @@ export default function AdmissionContactPage() {
                 <a
                   href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
                   download="Brosur-SPMB-Latansa-2027-2028.pdf"
-                  className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-forest hover:bg-deep px-6 py-3.5 text-sm sm:text-base font-semibold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:shadow-floating"
+                  className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-sunshine hover:bg-sunshine/90 px-6 py-3.5 text-sm sm:text-base font-extrabold text-deep shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:shadow-floating"
                 >
                   <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
                   <span>Unduh Brosur &amp; Biaya (PDF)</span>
@@ -156,8 +154,9 @@ export default function AdmissionContactPage() {
       </section>
 
       {/* 4. Official SPMB TA 2027/2028 Requirements & Trial Class */}
-      <section className="py-14 sm:py-18 bg-mint-tint/65">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+      <section className="relative py-14 sm:py-18 bg-sage-wash bg-botanical-dots overflow-hidden">
+        <SectionBackdrop variant="ppdb" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <ScrollReveal className="rounded-[28px] bg-white border border-border-soft p-7 sm:p-8 shadow-card space-y-4">
               <div className="inline-flex items-center gap-2 rounded-full bg-lime px-3.5 py-1 text-xs font-bold text-forest">
@@ -290,8 +289,9 @@ export default function AdmissionContactPage() {
       </section>
 
       {/* 6. FAQ */}
-      <section className="py-16 sm:py-20 bg-cream">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <section className="relative py-16 sm:py-20 bg-cream-sunlit overflow-hidden">
+        <SectionBackdrop variant="facilities" />
+        <div className="relative z-10 mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Pertanyaan Umum"
             title="Hal yang Sering Ditanyakan Orang Tua"
@@ -414,7 +414,7 @@ export default function AdmissionContactPage() {
       {/* Seamless curved transition into Footer */}
       <div aria-hidden="true" className="w-full overflow-hidden leading-none bg-white">
         <svg viewBox="0 0 1440 48" fill="none" preserveAspectRatio="none" className="w-full h-8 sm:h-12 block">
-          <path d="M0 24C420 48 1020 0 1440 24V48H0V24Z" fill="#064B2D" />
+          <path d="M0 24C420 48 1020 0 1440 24V48H0V24Z" fill="#06452F" />
         </svg>
       </div>
     </>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ActivitiesArchiveClient } from "@/components/ActivitiesArchiveClient";
 import { AdmissionCTA } from "@/components/AdmissionCTA";
+import { SectionBackdrop } from "@/components/SectionBackdrop";
 
 export const metadata: Metadata = {
   title: "Kegiatan & Galeri",
@@ -12,11 +13,8 @@ export const metadata: Metadata = {
 export default function ActivitiesPage() {
   return (
     <>
-      <section className="relative bg-cream pt-10 pb-12 sm:pt-14 sm:pb-16 overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-24 -left-16 h-72 w-72 rounded-full bg-lime/70 blur-3xl"
-        />
+      <section className="relative bg-activities-bright pt-10 pb-10 sm:pt-14 sm:pb-12 overflow-hidden">
+        <SectionBackdrop variant="activities" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
@@ -28,8 +26,9 @@ export default function ActivitiesPage() {
         </div>
       </section>
 
-      <section className="pb-16 sm:pb-20 bg-cream">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative pb-16 sm:pb-20 bg-cream-sunlit overflow-hidden">
+        <SectionBackdrop variant="gallery" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-6">
           <ActivitiesArchiveClient />
         </div>
       </section>
