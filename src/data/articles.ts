@@ -570,7 +570,7 @@ export const ARTICLES: ArticleItem[] = [
       "Meningkatkan rasa bangga dan kepercayaan diri anak di lingkungan sekolah.",
     ],
     relatedProgramHref: "/ppdb",
-    relatedProgramLabel: "Info Trial Class Sabtu & Pendaftaran",
+    relatedProgramLabel: "Info Trial Class & Pendaftaran",
   },
   {
     slug: "pentas-seni-akhirussanah-tk-b",

@@ -42,7 +42,7 @@ const SLUG_CONFIG: Record<
     extraNotes: [
       "Infaq Pendidikan Playgroup dapat dibayarkan secara bertahap.",
       "Syarat berkas: Formulir, FC Akta Lahir (1 lbr), FC KK (1 lbr), Pas Foto 3×4 (2 lbr).",
-      "Tersedia Trial Class setiap hari Sabtu pukul 08.30 WIB sebelum mendaftar.",
+      "Tersedia Trial Class (jadwal diatur langsung melalui WhatsApp sekolah) sebelum mendaftar.",
     ],
   },
   "tk-a": {
@@ -55,7 +55,7 @@ const SLUG_CONFIG: Record<
     extraNotes: [
       "Infaq Pendidikan TK A berlaku untuk 2 tahun jenjang TK (TK A hingga TK B).",
       "Syarat berkas: Formulir, FC Akta Lahir (1 lbr), FC KK (1 lbr), Pas Foto 3×4 (2 lbr).",
-      "Tersedia Trial Class setiap hari Sabtu pukul 08.30 WIB sebelum mendaftar.",
+      "Tersedia Trial Class (jadwal diatur langsung melalui WhatsApp sekolah) sebelum mendaftar.",
     ],
   },
   "tk-b": {
@@ -68,7 +68,7 @@ const SLUG_CONFIG: Record<
     extraNotes: [
       "Program TK B mencakup pembiasaan Shalat Dzuhur berjamaah di sekolah (Senin–Kamis s.d. 12.20 WIB).",
       "Syarat berkas: Formulir, FC Akta Lahir (1 lbr), FC KK (1 lbr), Pas Foto 3×4 (2 lbr).",
-      "Tersedia Trial Class setiap hari Sabtu pukul 08.30 WIB sebelum mendaftar.",
+      "Tersedia Trial Class (jadwal diatur langsung melalui WhatsApp sekolah) sebelum mendaftar.",
     ],
   },
 };

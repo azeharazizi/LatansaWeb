@@ -27,8 +27,8 @@ const TOPIC_OPTIONS: {
   },
   {
     value: "trial",
-    label: "Trial Class Sabtu",
-    desc: "Coba suasana kelas pkl 08.30 WIB",
+    label: "Jadwalkan Trial Class",
+    desc: "Atur jadwal coba kelas via WhatsApp",
     icon: CalendarCheck,
   },
   {

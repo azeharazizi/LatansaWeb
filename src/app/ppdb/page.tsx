@@ -91,7 +91,7 @@ export default function AdmissionContactPage() {
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-white hover:bg-lime border border-sage px-6 py-3.5 text-sm sm:text-base font-bold text-forest shadow-xs transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <Calendar className="h-4 w-4" />
-                  <span>Info Trial Class Sabtu</span>
+                  <span>Info Trial Class</span>
                 </a>
               </div>
 
@@ -192,8 +192,7 @@ export default function AdmissionContactPage() {
               <div id="trial-class" className="scroll-mt-24 inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.12em] text-lime">
                 <Calendar className="h-3.5 w-3.5" />
                 <span>
-                  Trial Class • Setiap {SPMB_INFO.trialClass.day},{" "}
-                  {SPMB_INFO.trialClass.time}
+                  Trial Class • {SPMB_INFO.trialClass.time}
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl font-extrabold">
@@ -212,7 +211,7 @@ export default function AdmissionContactPage() {
               </ul>
               <div className="pt-2">
                 <WhatsAppButton
-                  label="Daftar Trial Class Sabtu"
+                  label="Jadwalkan Trial Class via WhatsApp"
                   topic="trial"
                   variant="light"
                   size="sm"

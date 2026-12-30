@@ -45,7 +45,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: "trial-class",
     question: "Apakah tersedia Trial Class atau kunjungan (school visit) sebelum mendaftar?",
     answer:
-      "Ya! PG-TK Latansa menyediakan kegiatan Trial Class setiap hari Sabtu pukul 08.30 WIB (anak mengenakan baju muslim bebas yang nyaman, anak perempuan berjilbab, dan membawa minuman sendiri). Ayah/Bunda dapat mendaftar Trial Class atau menjadwalkan school visit via WhatsApp Bunda Ifa di 0813-8222-2323.",
+      "Ya! PG-TK Latansa menyediakan kegiatan Trial Class maupun school visit dengan jadwal yang diatur langsung melalui WhatsApp sekolah (Bunda Ifa di 0813-8222-2323). Saat hadir Trial Class, anak cukup mengenakan baju muslim bebas yang nyaman, anak perempuan berjilbab, dan membawa botol minuman sendiri.",
     isVerified: true,
   },
   {

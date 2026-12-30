@@ -25,7 +25,7 @@ export const WHATSAPP_MESSAGES: Record<WhatsAppTopic, string> = {
   visit:
     "Assalamu'alaikum, saya ingin menjadwalkan kunjungan (school visit) ke PG-TK & Daycare Latansa Islamic School Kemang Pratama.",
   trial:
-    "Assalamu'alaikum, saya ingin mendaftarkan ananda untuk mengikuti Trial Class hari Sabtu pukul 08.30 WIB di PG-TK Latansa Islamic School Kemang Pratama.",
+    "Assalamu'alaikum, saya ingin menjadwalkan Trial Class untuk ananda di PG-TK Latansa Islamic School Kemang Pratama.",
 };
 
 export function getWhatsAppUrl(
@@ -160,10 +160,10 @@ export const SPMB_INFO = {
     "Pas Foto ukuran 3×4 (2 lembar)",
   ],
   trialClass: {
-    day: "Sabtu",
-    time: "Pukul 08.30 WIB",
+    day: "By Appointment",
+    time: "Dijadwalkan via WhatsApp",
     description:
-      "Ayah dan Bunda dapat mengajak si kecil merasakan langsung suasana belajar yang hangat dan ceria di kelas PG-TK Latansa sebelum mendaftar.",
+      "Ayah dan Bunda dapat mengajak si kecil merasakan langsung suasana belajar yang hangat dan ceria di kelas PG-TK Latansa sebelum mendaftar. Jadwal Trial Class diatur langsung bersama admin sekolah melalui WhatsApp.",
     itemsToBring: [
       "Memakai baju muslim bebas yang nyaman",
       "Anak perempuan memakai jilbab",
