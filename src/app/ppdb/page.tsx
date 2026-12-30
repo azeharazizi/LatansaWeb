@@ -260,8 +260,8 @@ export default function AdmissionContactPage() {
                       Akses Brosur &amp; Konsultasi Biaya
                     </p>
                     <p className="text-xs sm:text-sm text-charcoal/80 leading-relaxed">
-                      Unduh brosur resmi 9 halaman berisi jadwal, syarat, dan
-                      rincian biaya Playgroup, TK A, TK B, serta informasi Daycare.
+                      Unduh brosur resmi 5 halaman berisi profil singkat, jadwal,
+                      syarat, dan rincian biaya Daycare, Playgroup, TK A, serta TK B.
                     </p>
                     <div className="flex flex-col gap-3 pt-1">
                       <a
