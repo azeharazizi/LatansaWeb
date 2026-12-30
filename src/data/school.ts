@@ -73,7 +73,8 @@ export const SCHOOL_INFO = {
   navigation: [
     { label: "Beranda", href: "/" },
     { label: "Program", href: "/program" },
-    { label: "Kegiatan", href: "/kegiatan" },
+    { label: "Galeri", href: "/kegiatan" },
+    { label: "Artikel", href: "/artikel" },
     { label: "Fasilitas", href: "/fasilitas" },
     { label: "Tentang Kami", href: "/tentang-kami" },
     { label: "PPDB", href: "/ppdb" },
