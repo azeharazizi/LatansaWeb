@@ -41,317 +41,574 @@ export interface ArticleItem {
 
 export const ARTICLES: ArticleItem[] = [
   {
-    slug: "literasi-membaca-10-menit-modul-baca-tulis",
-    title:
-      "Program Literasi 10 Menit di Latansa: Melatih Anak Membaca Tanpa Tekanan",
+    slug: "literasi-membaca-10-menit",
+    title: "Program Literasi 10 Menit: Melatih Anak Membaca Tanpa Tekanan",
     category: "Pembelajaran",
-    readTime: "4 menit baca",
-    dateLabel: "Panduan Pembelajaran",
+    readTime: "3 menit baca",
+    dateLabel: "Literasi Harian",
     excerpt:
-      "Bagaimana guru-guru PG-TK Latansa membangun kebiasaan membaca sejak dini lewat sesi 10 menit individual, Modul Baca Tulis, dan permainan huruf vokal konkret.",
+      "Guru kelas mendampingi setiap siswa membaca selama 10 menit menggunakan Modul Baca Tulis Latansa dengan apresiasi bintang di tiap halaman.",
     coverImage: "/images/activities/literasi-membaca-4.jpg",
     coverAlt:
       "Siswi TK Latansa tersenyum ceria di depan buku Modul Baca Tulis Latansa",
     coverCaption:
       "Sesi literasi membaca individual di kelas PG-TK Latansa Islamic School.",
     intro:
-      "Banyak orang tua khawatir anak usia TK akan merasa terbebani jika mulai dikenalkan pada huruf dan bacaan. Di PG-TK Latansa Islamic School, pengenalan literasi dirancang bertahap, hangat, dan dekat dengan dunia bermain anak.",
+      "Banyak orang tua khawatir anak usia TK akan merasa terbebani saat mulai mengenal huruf. Di PG-TK Latansa Islamic School, pengenalan literasi dilakukan bertahap, hangat, dan mengikuti kecepatan masing-masing anak.",
     sections: [
       {
-        heading: "Sesi 10 Menit Individual Bersama Guru Kelas",
+        heading: "Pendampingan Satu per Satu Selama 10 Menit",
         paragraphs: [
-          "Setiap pagi setelah kedatangan dan absen mandiri, anak-anak mendapat giliran membaca secara individual selama sekitar 10 menit bersama guru kelas. Pendekatan satu per satu ini membuat guru memahami ritme belajar masing-masing anak tanpa membandingkannya dengan teman lain.",
-          "Di setiap halaman Modul Baca Tulis, anak mulai dari pengenalan huruf vokal, suku kata sederhana seperti na-ni, pa-pi, atau la-li, hingga merangkai kalimat pendek. Setiap kemajuan diapresiasi langsung oleh guru dengan cap bintang dan pujian hangat.",
+          "Setiap pagi setelah kedatangan dan absen mandiri, anak mendapat giliran membaca secara individual bersama guru kelas selama 10 menit. Pendekatan personal ini menjaga anak tetap nyaman tanpa merasa dibandingkan dengan teman lain.",
+          "Di buku Modul Baca Tulis, anak belajar dari huruf vokal, suku kata sederhana seperti na-ni dan pa-pi, hingga kalimat pendek. Setiap kemajuan langsung diapresiasi guru lewat cap bintang dan pujian hangat.",
         ],
         photo: {
           src: "/images/activities/literasi-membaca-2.jpg",
           alt: "Siswa Latansa berseragam profesi Polisi Sahabat Anak saat sesi membaca",
-          caption:
-            "Antusiasme siswa membaca suku kata di hari seragam profesi.",
+          caption: "Siswa antusias membaca suku kata di hari seragam profesi.",
         },
       },
       {
-        heading: "Mengenal Huruf Lewat Media Main Konkret",
+        heading: "Media Main Konkret untuk Mengenal Huruf",
         paragraphs: [
-          "Selain buku modul, guru juga memadukan literasi dengan permainan konkret seperti mencocokkan huruf vokal a, i, u, e, o pada tutup botol berwarna dan stik es krim, serta menyusun nama sendiri saat absen pagi.",
-          "Dengan cara ini, jari-jari tangan anak terlatih untuk persiapan menulis (motorik halus), sementara otak menangkap bentuk huruf dan bunyinya sebagai permainan yang menyenangkan.",
+          "Selain modul cetak, guru memadukan literasi dengan permainan konkret seperti mencocokkan huruf vokal a, i, u, e, o pada tutup botol berwarna dan stik es krim, serta latihan menulis nama sendiri saat absen pagi.",
         ],
         photo: {
           src: "/images/activities/literasi-membaca-3.jpg",
           alt: "Siswi Latansa tersenyum setelah menyelesaikan latihan buku Mari Baca",
           caption:
-            "Apresiasi bintang dari guru menumbuhkan rasa percaya diri anak saat membaca.",
+            "Cap bintang dari guru menumbuhkan kepercayaan diri anak saat membaca.",
         },
       },
     ],
     keyTakeaways: [
-      "Pendampingan individual sesuai kecepatan belajar tiap anak, tanpa tekanan.",
-      "Menggunakan Modul Baca Tulis terstruktur yang sudah termasuk dalam program TK A dan TK B.",
-      "Dipadukan dengan permainan konkret (huruf vokal tutup botol, menulis nama sendiri, dan buku cerita).",
+      "Pendampingan individual 10 menit sesuai ritme belajar tiap anak.",
+      "Modul Baca Tulis sudah termasuk dalam paket program TK A dan TK B.",
+      "Dipadukan dengan permainan konkret agar belajar membaca terasa ringan.",
     ],
     relatedProgramHref: "/program#kindergarten",
     relatedProgramLabel: "Lihat Program Kindergarten TK A & TK B",
   },
   {
-    slug: "manasik-haji-cilik-dan-pembiasaan-ibadah-harian",
-    title:
-      "Pembiasaan Ibadah Sejak Dini: Sholat Dhuha, Sedekah Jum'at hingga Manasik Haji Cilik",
-    category: "Karakter Islami",
-    readTime: "4 menit baca",
-    dateLabel: "Nilai & Karakter Islami",
-    excerpt:
-      "Nilai-nilai Islam di Latansa dibiasakan setiap hari lewat Iqro, Sholat Dhuha, Shalat Dzuhur TK B, Sedekah Jum'at, hingga praktik Manasik Haji Cilik.",
-    coverImage: "/images/activities/manasik-haji.jpg",
-    coverAlt:
-      "Siswa-siswi TK Latansa mengenakan pakaian ihram saat Manasik Haji Cilik",
-    coverCaption:
-      "Praktik Manasik Haji Cilik PG-TK Latansa Islamic School bersama guru pendamping.",
-    intro:
-      "Visi Latansa Islamic School adalah membentuk generasi muslim yang Cerdas, Kreatif, Islami, dan Mandiri. Pembentukan karakter Islami pada anak usia dini paling efektif dilakukan melalui teladan dan pembiasaan rutin yang menyenangkan.",
-    sections: [
-      {
-        heading: "Rutinitas Pagi: Iqro, Doa Harian, dan Sholat Dhuha",
-        paragraphs: [
-          "Berdasarkan jadwal harian di Parent's Handbook Latansa, pagi hari anak dimulai dengan pengenalan huruf hijaiyah melalui Iqro atau Tilawati. Setelah bermain bebas dan berbaris, seluruh siswa mengikuti doa bersama, murojaah surat pendek, serta Sholat Dhuha berjamaah.",
-          "Khusus siswa TK B di Semester II, jam belajar berlangsung hingga Shalat Dzuhur berjamaah di sekolah agar anak terbiasa menjaga waktu shalat sebelum melangkah ke jenjang Sekolah Dasar.",
-        ],
-        photo: {
-          src: "/images/activities/praktik-sholat.jpg",
-          alt: "Anak-anak Latansa mempraktikkan gerakan sholat berjamaah bersama guru",
-          caption:
-            "Pembiasaan gerakan wudhu dan sholat berjamaah yang dibimbing dengan sabar.",
-        },
-      },
-      {
-        heading: "Empati Sosial di Jum'at Berkah dan Ramadhan Berbagi",
-        paragraphs: [
-          "Setiap hari Jum'at, anak-anak diajak membawa infaq terbaik untuk program Sedekah Jum'at, fokus murojaah hafalan hadits, doa pendek, dan menulis huruf hijaiyah. Saat bulan suci, sekolah mengadakan Ramadhan Berkah Lahir Batin berupa kegiatan berbagi dan santunan.",
-          "Sementara pada agenda tahunan Manasik Haji Cilik, anak mengenakan pakaian ihram putih dan mempraktikkan thawaf serta sa'i secara visual sehingga rukun Islam kelima terasa nyata dalam ingatan mereka.",
-        ],
-        photo: {
-          src: "/images/activities/ramadhan-berkah-yatim.jpg",
-          alt: "Kegiatan Ramadhan Berkah Berbagi dan Santunan di Latansa Islamic School",
-          caption:
-            "Menumbuhkan kepedulian sosial sejak dini lewat Ramadhan Berkah dan Sedekah Jum'at.",
-        },
-      },
-    ],
-    keyTakeaways: [
-      "Pembiasaan harian Iqro/Tilawati, Sholat Dhuha, Asmaul Husna, dan adab sehari-hari.",
-      "Program khusus Jum'at fokus murojaah, hafalan hadits, doa pendek, dan Sedekah Jum'at.",
-      "Pembiasaan Shalat Dzuhur berjamaah bagi siswa TK B serta Wisuda Hafalan Juz 30.",
-    ],
-    relatedProgramHref: "/tentang-kami",
-    relatedProgramLabel: "Kenali Visi & Misi Latansa",
-  },
-  {
-    slug: "kids-cooking-class-market-day-dan-roleplay-profesi",
-    title:
-      "Belajar Lewat Pengalaman Nyata: Kids Cooking Class, Market Day, dan Roleplay Profesi",
+    slug: "kids-cooking-class-mini-pizza",
+    title: "Kids Cooking Class: Belajar Mandiri Lewat Membuat Mini Pizza",
     category: "Pembelajaran",
-    readTime: "4 menit baca",
-    dateLabel: "Experiential Learning",
+    readTime: "3 menit baca",
+    dateLabel: "Kreativitas & Motorik",
     excerpt:
-      "Mengapa anak usia dini lebih cepat memahami konsep berhitung, warna, dan kerja sama saat mereka membuat mini pizza, berjualan di Market Day, atau berperan menjadi petani.",
+      "Mengenakan celemek dan topi koki merah polkadot, anak-anak mengolah sendiri mini pizza untuk melatih motorik halus dan mengikuti instruksi bertahap.",
     coverImage: "/images/activities/cooking-class-hd.jpg",
     coverAlt:
       "Anak-anak Latansa mengenakan celemek merah polkadot saat Kids Cooking Class",
     coverCaption:
-      "Kids Cooking Class membuat mini pizza untuk melatih motorik halus dan kemandirian.",
+      "Siswa Latansa tampil ceria dengan celemek dan topi koki saat Kids Cooking Class.",
     intro:
-      "Anak usia 3 hingga 6 tahun belajar paling kuat ketika seluruh pancaindranya terlibat. Karena itu, kegiatan inti di Latansa rutin dikemas dalam proyek nyata dan permainan peran tematik.",
+      "Memasak bersama menjadi salah satu kegiatan favorit siswa Playgroup dan TK di Latansa. Melalui aktivitas mengolah makanan sederhana, anak belajar langsung dengan seluruh pancaindranya.",
     sections: [
       {
-        heading: "Kids Cooking Class: Melatih Motorik Halus dan Kemandirian",
+        heading: "Melatih Koordinasi Jari dan Urutan Langkah",
         paragraphs: [
-          "Dengan celemek dan topi koki merah polkadot, anak-anak mengoles saus, menata topping, dan mengikuti urutan langkah memasak sederhana seperti membuat mini pizza. Kegiatan ini melatih koordinasi tangan, kesabaran menunggu giliran, serta mengenal bahan makanan sehat.",
+          "Saat membuat mini pizza, anak belajar mengoles saus dengan sendok, menata potongan topping, dan menaburkan keju secara mandiri. Gerakan kecil ini melatih kelenturan jari (motorik halus) yang sangat membantu kesiapan menulis.",
+          "Guru juga membimbing anak mengikuti urutan langkah dari awal hingga selesai, mencuci tangan sebelum memulai, serta menunggu giliran dengan sabar bersama teman satu meja.",
         ],
       },
       {
-        heading: "Market Day: Pengenalan Numerasi dan Komunikasi",
+        heading: "Mengenal Bahan Makanan Sehat",
         paragraphs: [
-          "Pada kegiatan Market Day, kelas berubah menjadi pasar cilik. Sebagian anak berperan sebagai penjual yang menawarkan jajanan sehat, sementara yang lain menjadi pembeli. Anak belajar menyapa dengan santun, menghitung transaksi sederhana, dan melatih keberanian berbicara.",
+          "Anak-anak diajak menyebutkan warna, tekstur, dan rasa dari bahan yang mereka gunakan. Pengalaman langsung ini sering membuat anak lebih antusias mencicipi makanan bergizi hasil karya tangannya sendiri.",
         ],
-        photo: {
-          src: "/images/activities/market-day.jpg",
-          alt: "Siswa-siswi Latansa berinteraksi sebagai penjual dan pembeli di Market Day",
-          caption:
-            "Belajar transaksi sederhana, antre, dan sopan santun melalui Market Day.",
-        },
-      },
-      {
-        heading: "Roleplay Profesi dan Eksperimen Sains di Kelas",
-        paragraphs: [
-          "Anak juga mengeksplorasi beragam profesi seperti petani lengkap dengan caping dan hasil kebun, polisi sahabat anak, hingga eksperimen sains sederhana mengamati sifat air, minyak, susu, dan pencampuran warna. Semua proses dirancang agar rasa ingin tahu anak terus menyala.",
-        ],
-        photo: {
-          src: "/images/activities/petani-outdoor-hd.jpg",
-          alt: "Anak-anak Latansa mengenakan caping petani pada kegiatan Roleplay Profesi Petani",
-          caption:
-            "Roleplay profesi petani mengenalkan asal bahan pangan dan rasa syukur.",
-        },
       },
     ],
     keyTakeaways: [
-      "Cooking Class, Market Day, dan Roleplay Profesi melatih motorik, bahasa, dan logika secara alami.",
-      "Eksperimen sains sederhana menumbuhkan keberanian bertanya dan mengamati.",
-      "Seluruh kegiatan selaras dengan Kurikulum PAUD Merdeka berbasis proyek.",
+      "Kids Cooking Class sudah termasuk dalam program Playgroup, TK A, dan TK B.",
+      "Mengasah motorik halus, kesabaran antre, dan kemandirian mengikuti instruksi.",
+      "Menumbuhkan rasa bangga saat menikmati hasil olahan sendiri.",
     ],
     relatedProgramHref: "/program#playgroup",
     relatedProgramLabel: "Lihat Program Playgroup (KB)",
   },
   {
-    slug: "life-skill-dan-7-kebiasaan-anak-indonesia-hebat",
-    title:
-      "Melatih Kemandirian Anak: Life Skill Harian, Daycare 7 Aspek, dan 7 Kebiasaan Anak Hebat",
-    category: "Kemandirian",
-    readTime: "4 menit baca",
-    dateLabel: "Kemandirian & Daycare",
+    slug: "market-day-pasar-cilik",
+    title: "Market Day Latansa: Melatih Berhitung, Antre, dan Berani Berbicara",
+    category: "Pembelajaran",
+    readTime: "3 menit baca",
+    dateLabel: "Numerasi & Sosial",
     excerpt:
-      "Mulai dari memakai sepatu sendiri, toilet training, gosok gigi setelah snack time, hingga penerapan 7 Kebiasaan Anak Indonesia Hebat di sekolah dan Daycare Latansa.",
+      "Kelas berubah menjadi pasar cilik tempat anak bergantian menjadi penjual dan pembeli untuk belajar menyapa santun serta menghitung transaksi sederhana.",
+    coverImage: "/images/activities/market-day.jpg",
+    coverAlt:
+      "Siswa-siswi Latansa berinteraksi sebagai penjual dan pembeli di Market Day",
+    coverCaption:
+      "Suasana seru transaksi jual beli anak-anak pada kegiatan Market Day Latansa.",
+    intro:
+      "Market Day memberi anak pengalaman nyata tentang bagaimana berinteraksi di lingkungan sosial sekaligus mempraktikkan konsep berhitung sederhana dengan cara yang menyenangkan.",
+    sections: [
+      {
+        heading: "Belajar Berkomunikasi dan Mengantre Tertib",
+        paragraphs: [
+          "Dalam kegiatan Market Day, sebagian siswa bertugas di meja jualan menawarkan jajanan sehat, sementara teman lainnya datang sebagai pembeli. Anak dilatih mengucapkan salam, menyebutkan barang yang dipilih, dan mengucapkan terima kasih.",
+          "Proses antre di depan meja jualan juga melatih kontrol diri serta menghargai giliran teman.",
+        ],
+      },
+      {
+        heading: "Pengenalan Konsep Angka dan Nilai Tukar",
+        paragraphs: [
+          "Dengan pendampingan guru, anak mulai mengenal konsep jumlah dan nilai uang secara sederhana. Belajar berhitung lewat praktik jual beli membuat angka terasa dekat dengan kehidupan sehari-hari.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Melatih keberanian berbicara, menyapa dengan sopan, dan menunggu giliran.",
+      "Mengenalkan konsep berhitung dan nilai tukar secara konkret.",
+      "Menumbuhkan rasa percaya diri anak saat berinteraksi dengan teman sekelas.",
+    ],
+    relatedProgramHref: "/program#kindergarten",
+    relatedProgramLabel: "Lihat Program Kindergarten TK A & TK B",
+  },
+  {
+    slug: "roleplay-profesi-petani",
+    title: "Roleplay Profesi Petani: Mengenal Alam dan Menghargai Makanan",
+    category: "Pembelajaran",
+    readTime: "3 menit baca",
+    dateLabel: "Bermain Peran Tematik",
+    excerpt:
+      "Lengkap dengan caping petani, anak-anak mengenal proses menanam dan memanen hasil bumi agar tumbuh rasa syukur terhadap makanan sehari-hari.",
+    coverImage: "/images/activities/petani-outdoor-hd.jpg",
+    coverAlt:
+      "Anak-anak Latansa mengenakan caping petani pada kegiatan Roleplay Profesi Petani",
+    coverCaption:
+      "Keceriaan siswa Latansa mengenakan caping dalam Roleplay Profesi Petani.",
+    intro:
+      "Bermain peran membantu anak memahami profesi di sekitar mereka secara utuh. Pada tema profesi petani, anak diajak merasakan langsung semangat bekerja di luar ruangan sambil mengenal asal bahan pangan.",
+    sections: [
+      {
+        heading: "Mengenal Asal Makanan yang Kita Makan",
+        paragraphs: [
+          "Mengenakan caping di area outdoor sekolah, anak-anak belajar bahwa nasi, sayur, dan buah berasal dari kerja keras para petani. Guru mengajak anak bercerita tentang tanaman dan pentingnya merawat tumbuhan.",
+          "Kegiatan ini selaras dengan pembiasaan harian di Latansa, di mana anak juga rutin menyiram tanaman sekolah sebelum pulang.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Mengenalkan beragam profesi nyata dengan cara bermain peran yang berkesan.",
+      "Menanamkan rasa syukur dan kebiasaan menghargai makanan sejak dini.",
+      "Mengajak anak aktif bergerak di area outdoor sekolah yang aman.",
+    ],
+    relatedProgramHref: "/kegiatan",
+    relatedProgramLabel: "Lihat Dokumentasi di Galeri",
+  },
+  {
+    slug: "eksperimen-sains-dan-warna",
+    title: "Eksperimen Sains dan Eksplorasi Warna di Kelas TK A",
+    category: "Pembelajaran",
+    readTime: "3 menit baca",
+    dateLabel: "Sains Anak Usia Dini",
+    excerpt:
+      "Siswa TK A mengamati langsung sifat air, minyak, susu, dan pencampuran warna memakai pipet untuk melatih rasa ingin tahu ilmiah.",
+    coverImage: "/images/activities/video-eksperimen-sains-tka.jpg",
+    coverAlt:
+      "Siswa kelas TK A Yusuf mengamati bahan eksperimen sains air, minyak, dan susu",
+    coverCaption:
+      "Antusiasme siswa kelas TK A Yusuf saat melakukan eksperimen sains di kelas.",
+    intro:
+      "Rasa ingin tahu adalah modal utama anak untuk mencintai proses belajar. Di kelas TK A Latansa, pengenalan sains dilakukan lewat percobaan sederhana dengan bahan aman yang ada di rumah.",
+    sections: [
+      {
+        heading: "Mengamati Air, Minyak, Susu, dan Pewarna",
+        paragraphs: [
+          "Menggunakan pipet tetes, anak-anak mencampurkan tetesan warna ke dalam air, susu, dan minyak. Mereka mengamati sendiri mengapa minyak dan air tidak menyatu serta perubahan pola warna yang muncul.",
+          "Selain melatih cara berpikir sebab-akibat, menekan dan melepas pipet juga sangat baik untuk memperkuat otot jari tangan.",
+        ],
+        photo: {
+          src: "/images/activities/video-eksperimen-warna.jpg",
+          alt: "Kegiatan Eksperimen Eksplorasi Warna siswa TK Latansa",
+          caption:
+            "Eksplorasi warna mengenalkan warna primer dan hasil pencampurannya.",
+        },
+      },
+    ],
+    keyTakeaways: [
+      "Menumbuhkan keberanian bertanya, mengamati, dan menceritakan hasil percobaan.",
+      "Menggunakan bahan aman sehari-hari dengan pendampingan penuh guru kelas.",
+      "Melatih motorik halus melalui penggunaan pipet dan alat percobaan anak.",
+    ],
+    relatedProgramHref: "/program#kindergarten",
+    relatedProgramLabel: "Lihat Program TK A",
+  },
+  {
+    slug: "english-day-kosakata-ceria",
+    title: "English Day: Mengenal Kosakata Bahasa Inggris Lewat Lagu Ceria",
+    category: "Pembelajaran",
+    readTime: "2 menit baca",
+    dateLabel: "Bahasa Inggris Dini",
+    excerpt:
+      "Dalam jadwal rutin English Day, anak mengenal kosakata makanan, minuman, dan angka Bahasa Inggris lewat nyanyian serta gerak yang mudah diingat.",
+    coverImage: "/images/activities/video-english-day-foods.jpg",
+    coverAlt:
+      "Siswa-siswi Latansa bernyanyi kosakata makanan dan minuman dalam kegiatan English Day",
+    coverCaption:
+      "Siswa Latansa menyanyikan kosakata Foods and Drinks pada sesi English Day.",
+    intro:
+      "Pengenalan Bahasa Inggris sejak usia TK di Latansa dirancang ringan dan akrab dengan telinga anak. Anak tidak diminta menghafal kamus, melainkan diajak bernyanyi dan berinteraksi bersama.",
+    sections: [
+      {
+        heading: "Belajar Kosakata Sehari-hari Sambil Bernyanyi",
+        paragraphs: [
+          "Pada sesi English Day (terjadwal pukul 10.20 hingga 10.45 WIB bersama Komputer Kids di Parent's Handbook), guru mengenalkan kosakata dekat dengan keseharian anak seperti nama makanan (rice, noodle, fried rice, fried chicken), warna, dan berhitung 1 sampai 10.",
+          "Metode lagu membuat pelafalan anak berkembang natural sekaligus melatih keberanian bersuara di depan teman sekelas.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Bagian dari jadwal rutin mingguan siswa Kindergarten TK A dan TK B.",
+      "Menggunakan lagu, gerak, dan modul Bahasa Inggris yang ramah anak.",
+      "Membangun rasa akrab dan percaya diri mendengar serta melafalkan Bahasa Inggris.",
+    ],
+    relatedProgramHref: "/program#kindergarten",
+    relatedProgramLabel: "Lihat Jadwal Harian TK A & TK B",
+  },
+  {
+    slug: "manasik-haji-cilik",
+    title: "Praktik Manasik Haji Cilik: Mengenal Rukun Islam Kelima Sejak Dini",
+    category: "Karakter Islami",
+    readTime: "3 menit baca",
+    dateLabel: "Agenda Tahunan Islami",
+    excerpt:
+      "Mengenakan kain ihram putih di area miniatur Ka'bah, siswa Latansa mempraktikkan talbiyah, thawaf, dan sa'i secara langsung bersama guru.",
+    coverImage: "/images/activities/manasik-haji.jpg",
+    coverAlt:
+      "Siswa-siswi TK Latansa mengenakan pakaian ihram saat Manasik Haji Cilik",
+    coverCaption:
+      "Praktik Manasik Haji Cilik PG-TK Latansa Islamic School di depan miniatur Ka'bah.",
+    intro:
+      "Agenda tahunan Manasik Haji Cilik menjadi momen yang selalu dinantikan siswa dan orang tua. Anak-anak mengenal rukun Islam kelima melalui pengalaman visual yang tertanam kuat dalam ingatan mereka.",
+    sections: [
+      {
+        heading: "Mempraktikkan Rangkaian Ibadah Haji Secara Visual",
+        paragraphs: [
+          "Dengan mengenakan pakaian ihram putih, siswa-siswi Latansa mengikuti barisan tertib sambil melafalkan talbiyah, mengelilingi miniatur Ka'bah (thawaf), dan mempraktikkan sa'i bersama guru pendamping.",
+          "Pengalaman nyata ini melatih kesabaran, kekompakan, serta menumbuhkan kecintaan terhadap syiar Islam sejak usia dini.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Mengenalkan rukun Islam kelima dengan cara visual yang mudah dipahami anak.",
+      "Melatih ketertiban barisan, kesabaran, dan kekompakan di ruang terbuka.",
+      "Menjadi salah satu agenda unggulan tahunan PG-TK Latansa Islamic School.",
+    ],
+    relatedProgramHref: "/tentang-kami",
+    relatedProgramLabel: "Kenali Visi & Misi Latansa",
+  },
+  {
+    slug: "pembiasaan-sholat-dhuha-dan-dzuhur",
+    title: "Pembiasaan Ibadah Harian: Iqro, Sholat Dhuha, dan Shalat Dzuhur",
+    category: "Karakter Islami",
+    readTime: "3 menit baca",
+    dateLabel: "Karakter Islami Harian",
+    excerpt:
+      "Setiap hari di Latansa dimulai dengan Iqro, doa bersama, murojaah surat pendek, dan Sholat Dhuha, ditambah Shalat Dzuhur berjamaah bagi siswa TK B.",
+    coverImage: "/images/activities/praktik-sholat.jpg",
+    coverAlt:
+      "Anak-anak Latansa mempraktikkan gerakan sholat berjamaah bersama guru",
+    coverCaption:
+      "Pembiasaan gerakan wudhu dan sholat berjamaah yang dibimbing dengan sabar.",
+    intro:
+      "Karakter Islami tumbuh paling kuat dari kebiasaan kecil yang dilakukan berulang setiap hari. Di Latansa, pembiasaan ibadah menjadi bagian utuh dari jadwal pagi hingga pulang sekolah.",
+    sections: [
+      {
+        heading: "Alur Ibadah Pagi Sesuai Parent's Handbook",
+        paragraphs: [
+          "Pagi hari dimulai dari pengenalan huruf hijaiyah melalui Iqro atau Tilawati saat kedatangan siswa. Setelah bermain bebas dan ikrar pagi, seluruh kelas mengikuti Sholat Dhuha berjamaah dan murojaah surat pendek.",
+          "Khusus hari Jum'at, kegiatan difokuskan pada murojaah hafalan hadits, doa harian, dan menulis huruf hijaiyah.",
+        ],
+      },
+      {
+        heading: "Pembiasaan Shalat Dzuhur Berjamaah di TK B",
+        paragraphs: [
+          "Memasuki Semester II di jenjang TK B, jam sekolah berlangsung hingga pukul 12.20 WIB agar anak terbiasa berwudhu dan melaksanakan Shalat Dzuhur berjamaah di sekolah sebagai bekal menuju Sekolah Dasar.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Iqro/Tilawati, doa harian, murojaah, dan Sholat Dhuha dilakukan rutin setiap hari.",
+      "Siswa TK B dibiasakan Shalat Dzuhur berjamaah di sekolah pada Semester II.",
+      "Dibimbing guru dengan pendekatan lembut agar anak mencintai ibadah.",
+    ],
+    relatedProgramHref: "/program#kindergarten",
+    relatedProgramLabel: "Lihat Jadwal Ibadah di Halaman Program",
+  },
+  {
+    slug: "ramadhan-berkah-dan-sedekah-jumat",
+    title: "Ramadhan Berkah dan Sedekah Jum'at: Menumbuhkan Empati Sejak Kecil",
+    category: "Karakter Islami",
+    readTime: "3 menit baca",
+    dateLabel: "Kepedulian Sosial",
+    excerpt:
+      "Melalui Sedekah Jum'at mingguan dan kegiatan Ramadhan Berkah Lahir Batin, anak dibiasakan berbagi dan peduli terhadap sesama.",
+    coverImage: "/images/activities/ramadhan-berkah-yatim.jpg",
+    coverAlt:
+      "Kegiatan Ramadhan Berkah Berbagi dan Santunan di Latansa Islamic School",
+    coverCaption:
+      "Kebersamaan siswa, guru, dan keluarga besar Latansa dalam Ramadhan Berkah.",
+    intro:
+      "Kecerdasan emosional dan kepedulian sosial perlu ditumbuhkan sejak usia dini. Latansa membiasakan anak untuk gemar berbagi melalui rutinitas mingguan maupun momen bulan suci Ramadhan.",
+    sections: [
+      {
+        heading: "Sedekah Jum'at dan Semangat Berbagi di Ramadhan",
+        paragraphs: [
+          "Setiap hari Jum'at, anak-anak membawa infaq terbaik mereka untuk dimasukkan sendiri ke kotak Sedekah Jum'at. Kebiasaan sederhana ini mengajarkan bahwa berbagi adalah hal yang menggembirakan.",
+          "Saat Ramadhan, sekolah menggelar Ramadhan Berkah Lahir Batin berupa kegiatan berbagi dan santunan sehingga anak merasakan langsung kebahagiaan membantu orang lain.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Sedekah Jum'at melatih keikhlasan dan kepedulian anak setiap pekan.",
+      "Ramadhan Berkah menghadirkan praktik berbagi dan santunan secara langsung.",
+      "Memperkuat sinergi pendidikan akhlak antara sekolah dan orang tua.",
+    ],
+    relatedProgramHref: "/kegiatan",
+    relatedProgramLabel: "Lihat Dokumentasi Kegiatan Islami",
+  },
+  {
+    slug: "life-skill-memakai-sepatu-sendiri",
+    title: "Life Skill Harian: Melatih Anak Memakai Sepatu Sendiri",
+    category: "Kemandirian",
+    readTime: "3 menit baca",
+    dateLabel: "Kemandirian (Self-Help)",
+    excerpt:
+      "Di teras kelas Latansa, anak dibiasakan melepas, merapikan, dan memasang sepatu sendiri untuk membangun rasa percaya diri sejak dini.",
     coverImage: "/images/activities/video-life-skill-sepatu.jpg",
     coverAlt:
       "Siswa-siswi TK Latansa berlatih memakai sepatu sendiri di teras kelas",
     coverCaption:
-      "Latihan life skill memakai sepatu sendiri membangun rasa percaya diri anak.",
+      "Latihan life skill memakai sepatu sendiri bersama teman sekelas di teras sekolah.",
     intro:
-      "Kemandirian (self-help skills) adalah bekal penting sebelum anak masuk Sekolah Dasar. Di PG-TK & Daycare Latansa, anak mempraktikkannya langsung dalam rutinitas sekolah setiap hari.",
+      "Salah satu visi utama Latansa adalah membentuk anak yang mandiri. Kemandirian anak usia dini dimulai dari hal yang dekat dengan rutinitas harian mereka di sekolah.",
     sections: [
       {
-        heading: "Kebiasaan Kecil yang Dilatih Setiap Hari di Sekolah",
+        heading: "Langkah Kecil yang Membangun Rasa Percaya Diri",
         paragraphs: [
-          "Dari membuka dan memakai sepatu sendiri di teras kelas, mencuci tangan sebelum dan sesudah makan bekal, gosok gigi bersama setelah snack time, merapikan mainan, hingga menyiram tanaman sebelum pulang. Hal-hal sederhana ini melatih anak bertanggung jawab atas dirinya sendiri.",
-          "Di jenjang Playgroup dan Daycare, guru juga mendampingi proses toilet training dengan sabar dan konsisten bekerja sama dengan orang tua di rumah.",
+          "Saat datang dan pulang sekolah, guru memberi kesempatan kepada anak untuk duduk rapi di teras, mencari sepatunya sendiri di rak, lalu memasangnya perlahan tanpa terburu-buru.",
+          "Selain memakai sepatu, rutinitas life skill lain yang dibiasakan setiap hari adalah mencuci tangan sebelum makan, gosok gigi setelah snack time, merapikan alat main, serta toilet training bertahap di Playgroup.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Melatih kesabaran, koordinasi tangan, dan tanggung jawab terhadap barang pribadi.",
+      "Anak merasa bangga dan percaya diri saat berhasil melakukannya sendiri.",
+      "Mendukung penerapan 7 Kebiasaan Anak Indonesia Hebat sejak usia prasekolah.",
+    ],
+    relatedProgramHref: "/program",
+    relatedProgramLabel: "Lihat Semua Jenjang Program",
+  },
+  {
+    slug: "daycare-stimulasi-7-aspek",
+    title: "Daycare Latansa: Pengasuhan Penuh Kasih dan Stimulasi 7 Aspek Anak",
+    category: "Kemandirian",
+    readTime: "3 menit baca",
+    dateLabel: "Layanan Daycare",
+    excerpt:
+      "Melayani usia 18 bulan hingga 7 tahun pukul 06.20–17.30 WIB dengan menu makan bergizi, ruang tidur ber-CCTV, dan stimulasi 7 aspek tumbuh kembang.",
+    coverImage: "/images/activities/daycare-pom-mini.jpg",
+    coverAlt:
+      "Anak-anak Daycare Latansa bermain peran aktif di area bermain sekolah",
+    coverCaption:
+      "Aktivitas bermain terarah di Daycare Latansa untuk stimulasi tumbuh kembang anak.",
+    intro:
+      "Bagi Ayah dan Bunda yang bekerja, memilih tempat pengasuhan yang aman, hangat, dan mendidik adalah prioritas utama. Daycare Latansa hadir dengan pilihan Paket Bulanan dan Mingguan.",
+    sections: [
+      {
+        heading: "7 Aspek Stimulasi Tanpa Ketergantungan Gadget",
+        paragraphs: [
+          "Di Daycare Latansa, waktu anak diisi dengan kegiatan terarah yang merangsang 7 aspek perkembangan: motorik kasar, motorik halus, kognitif, bicara aktif dan bahasa, sosial emosional, kreativitas seni, serta kemandirian.",
+          "Pembiasaan Islami seperti Iqro/Tilawati, Sholat Dhuha, Asmaul Husna, dan adab makan juga ditanamkan dengan suasana kekeluargaan.",
         ],
         photo: {
           src: "/images/activities/pemeriksaan-gigi.jpg",
           alt: "Kegiatan pemeriksaan kesehatan dan gigi berkala bagi siswa Latansa",
           caption:
-            "Pemeriksaan kesehatan dan gigi rutin menanamkan kebiasaan hidup bersih dan sehat.",
+            "Pemeriksaan kesehatan dan timbangan berat badan dilakukan rutin setiap bulan.",
         },
       },
       {
-        heading: "Stimulasi 7 Aspek Perkembangan di Daycare Latansa",
+        heading: "Menu Makan Sehat dan Lingkungan Terpantau CCTV",
         paragraphs: [
-          "Bagi Ayah dan Bunda yang bekerja, Daycare Latansa melayani usia 18 bulan hingga 7 tahun (Senin sampai Jum'at, pukul 06.20 hingga 17.30 WIB) dengan ruang tidur nyaman, area bermain terpantau CCTV, serta menu makan bergizi harian yang terjadwal.",
-          "Pengasuhan Daycare mencakup 7 aspek stimulasi perkembangan: motorik kasar, motorik halus, kognitif, bicara aktif dan bahasa, sosial emosional, kreativitas seni, serta kemandirian tanpa ketergantungan gadget.",
+          "Anak mendapatkan menu makan sehat dan bergizi terjadwal dari Senin hingga Jum'at (seperti sop ayam, semur telur tahu, capcay sayur, sop ikan, hingga bubur kacang hijau) serta ruang istirahat nyaman yang terpantau CCTV.",
         ],
-        photo: {
-          src: "/images/activities/daycare-pom-mini.jpg",
-          alt: "Anak-anak Daycare Latansa bermain peran aktif di area bermain sekolah",
-          caption:
-            "Aktivitas bermain terarah di Daycare Latansa untuk stimulasi 7 aspek tumbuh kembang.",
-        },
       },
     ],
     keyTakeaways: [
-      "Menerapkan 7 Kebiasaan Anak Indonesia Hebat: bangun pagi, beribadah, berolahraga, makan bergizi, gemar belajar, bermasyarakat, dan tidur cepat.",
-      "Latihan life skill harian: memakai sepatu sendiri, cuci tangan, gosok gigi, dan toilet training.",
-      "Daycare Latansa menyediakan paket Bulanan dan Mingguan dengan pemantauan CCTV dan menu sehat.",
+      "Jam layanan Senin–Jum'at pukul 06.20–17.30 WIB (Paket Bulanan & Mingguan).",
+      "Mencakup menu makan bergizi, ruang tidur nyaman, CCTV, dan pemeriksaan bulanan.",
+      "Kontak konsultasi langsung bersama Bunda Ifa dan Bunda Anna.",
     ],
     relatedProgramHref: "/program#daycare",
-    relatedProgramLabel: "Lihat Detail Program Daycare",
+    relatedProgramLabel: "Lihat Detail & Biaya Daycare",
   },
   {
-    slug: "outing-class-edu-train-dan-field-trip-tahunan",
-    title:
-      "Serunya Outing Class Latansa: Edu Train LRT, Outing Berenang hingga Field Trip Kuntum Farmfield",
+    slug: "animals-walk-motorik-kasar",
+    title: "Animal's Walk: Melatih Keseimbangan dan Motorik Kasar Anak",
+    category: "Kemandirian",
+    readTime: "2 menit baca",
+    dateLabel: "Motorik Kasar",
+    excerpt:
+      "Melompat dan bergerak menirukan gerakan hewan melewati lintasan hula hoop untuk menyalurkan energi aktif sekaligus memperkuat otot anak.",
+    coverImage: "/images/activities/video-animals-walk-motorik.jpg",
+    coverAlt:
+      "Siswa Latansa berseragam olahraga hijau melompat di lintasan hula hoop",
+    coverCaption:
+      "Keseruan kegiatan Animal's Walk untuk stimulasi motorik kasar anak.",
+    intro:
+      "Sebelum masuk ke kegiatan fokus di dalam kelas, anak usia dini perlu menyalurkan energi fisiknya secara terarah. Permainan gerak seperti Animal's Walk membuat olahraga terasa seperti petualangan seru.",
+    sections: [
+      {
+        heading: "Bergerak Aktif Agar Lebih Fokus Saat Belajar",
+        paragraphs: [
+          "Dalam kegiatan Animal's Walk, anak-anak berseragam olahraga hijau merangkak dan melompat menirukan gerakan hewan melewati deretan lingkaran hula hoop. Aktivitas ini melatih keseimbangan tubuh, kekuatan kaki, serta koordinasi mata dan gerak.",
+          "Setelah kebutuhan gerak terpenuhi, anak cenderung lebih tenang, ceria, dan siap menyimak kegiatan inti di kelas.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Memperkuat otot kaki, kelincahan, dan keseimbangan tubuh anak.",
+      "Menyalurkan energi aktif secara positif sebelum sesi belajar di kelas.",
+      "Tersedia juga dokumentasi videonya di halaman Galeri Latansa.",
+    ],
+    relatedProgramHref: "/kegiatan",
+    relatedProgramLabel: "Tonton Video Animal's Walk di Galeri",
+  },
+  {
+    slug: "field-trip-kuntum-farmfield",
+    title: "Field Trip Tahunan ke Kuntum Farmfield Bersama Keluarga Latansa",
     category: "Outing & Keluarga",
     readTime: "3 menit baca",
-    dateLabel: "Outing & Field Trip",
+    dateLabel: "Field Trip Tahunan",
     excerpt:
-      "Anak-anak Latansa diajak belajar langsung di luar kelas lewat naik LRT di Edu Train, Outing Berenang, hingga Field Trip tahunan ke Kuntum Farmfield.",
+      "Belajar langsung di alam terbuka, berinteraksi dengan hewan ternak, dan mempererat kebersamaan siswa, guru, serta orang tua di Kuntum Farmfield.",
     coverImage: "/images/activities/yt-field-trip-tahunan.jpg",
     coverAlt:
       "Foto bersama keluarga besar PG-TK dan Daycare Latansa di Kuntum Farmfield",
     coverCaption:
-      "Field Trip tahunan PG-TK & Daycare Latansa Islamic School ke Kuntum Farmfield.",
+      "Keluarga besar PG-TK & Daycare Latansa Islamic School di Kuntum Farmfield.",
     intro:
-      "Pengalaman keluar kelas membuka wawasan anak tentang dunia nyata sekaligus melatih keberanian beradaptasi di lingkungan baru bersama teman dan guru.",
+      "Agenda Field Trip tahunan menjadi salah satu pengalaman paling berkesan bagi siswa Latansa. Anak-anak keluar dari rutinitas kelas untuk menjelajahi alam terbuka bersama teman dan keluarga.",
     sections: [
       {
-        heading: "Edu Train: Mengenal Transportasi Publik LRT",
+        heading: "Eksplorasi Alam dan Kebersamaan Orang Tua",
         paragraphs: [
-          "Melalui program Edu Train, siswa-siswi Latansa merasakan langsung pengalaman naik transportasi umum LRT bersama teman sekelas. Anak belajar mengantre dengan tertib, menjaga barang bawaan, dan mengenal aturan keselamatan di ruang publik.",
+          "Di Kuntum Farmfield, siswa mengenal berbagai hewan ternak, tanaman, serta aktivitas luar ruang yang aman untuk anak usia dini. Kehadiran Ayah dan Bunda dalam perjalanan ini juga mempererat silaturahmi antar keluarga besar Latansa.",
+          "Dokumentasi lengkap Field Trip ini juga dapat ditonton langsung melalui video YouTube resmi Latansa di Beranda maupun halaman Galeri.",
         ],
-        photo: {
-          src: "/images/activities/edu-train-lrt.jpg",
-          alt: "Siswa Latansa bersama guru dalam kegiatan Edu Train naik LRT",
-          caption:
-            "Pengalaman naik LRT melatih ketertiban dan wawasan transportasi publik.",
-        },
-      },
-      {
-        heading: "Outing Berenang dan Field Trip Tahunan",
-        paragraphs: [
-          "Selain olahraga rutin dan permainan motorik kasar seperti Animal's Walk di sekolah, siswa TK juga mengikuti agenda Outing Berenang (Kemang Pratama Regency) serta Field Trip tahunan seperti kunjungan edukatif ke Kuntum Farmfield untuk mengenal hewan ternak dan tanaman secara langsung.",
-        ],
-        photo: {
-          src: "/images/activities/video-animals-walk-motorik.jpg",
-          alt: "Siswa Latansa melompat di lintasan hula hoop pada kegiatan Animal's Walk",
-          caption:
-            "Kegiatan motorik kasar rutin di sekolah menjaga kebugaran dan fokus belajar anak.",
-        },
       },
     ],
     keyTakeaways: [
-      "Outing Class dan Outing Berenang sudah termasuk dalam paket program TK A dan TK B.",
-      "Edu Train LRT mengenalkan anak pada ketertiban dan transportasi modern sejak dini.",
-      "Field Trip tahunan mempererat kebersamaan siswa, guru, dan keluarga besar Latansa.",
+      "Memperluas wawasan anak tentang alam, hewan, dan lingkungan terbuka.",
+      "Mempererat kedekatan antara siswa, guru, dan sesama orang tua murid.",
+      "Tersedia dokumentasi video resmi di kanal YouTube @pg-tkdaycarelatansa.",
     ],
     relatedProgramHref: "/kegiatan",
-    relatedProgramLabel: "Buka Galeri Foto & Video Kegiatan",
+    relatedProgramLabel: "Tonton Video Field Trip di Galeri",
   },
   {
-    slug: "kolaborasi-orang-tua-parents-day-dan-trial-class",
-    title:
-      "Sinergi Orang Tua dan Sekolah: Parents Day, Pentas Seni Akhirussanah, dan Trial Class Sabtu",
+    slug: "edu-train-lrt-transportasi-publik",
+    title: "Edu Train LRT: Belajar Tertib dan Mengenal Transportasi Publik",
+    category: "Outing & Keluarga",
+    readTime: "2 menit baca",
+    dateLabel: "Outing Class",
+    excerpt:
+      "Pengalaman seru siswa Latansa naik kereta LRT bersama guru untuk belajar antre tertib, menjaga barang bawaan, dan mengenal transportasi modern.",
+    coverImage: "/images/activities/edu-train-lrt.jpg",
+    coverAlt: "Siswa Latansa bersama guru dalam kegiatan Edu Train naik LRT",
+    coverCaption:
+      "Keceriaan siswa Latansa mengikuti kegiatan Outing Class Edu Train LRT.",
+    intro:
+      "Mengenalkan aturan di ruang publik akan jauh lebih mudah dipahami ketika anak mengalaminya langsung. Melalui Edu Train LRT, siswa Latansa merasakan serunya perjalanan dengan transportasi umum modern.",
+    sections: [
+      {
+        heading: "Praktik Disiplin dan Keselamatan di Ruang Publik",
+        paragraphs: [
+          "Didampingi penuh oleh para guru, anak-anak belajar berjalan dalam barisan rapi di stasiun, menunggu kereta di belakang garis aman, duduk tertib di dalam gerbong, serta menikmati pemandangan kota dari jalur LRT.",
+          "Pengalaman nyata ini melatih kemandirian sekaligus memperkaya kosakata anak tentang alat transportasi.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Outing Class sudah termasuk dalam paket pendidikan Playgroup, TK A, dan TK B.",
+      "Melatih ketertiban antre, kedisiplinan, dan keberanian anak di tempat umum.",
+      "Selalu dilaksanakan dengan pendampingan ketat dari guru-guru Latansa.",
+    ],
+    relatedProgramHref: "/program#playgroup",
+    relatedProgramLabel: "Lihat Program Outing Class",
+  },
+  {
+    slug: "parents-day-guru-tamu",
+    title: "Parents Day: Menghadirkan Ayah dan Bunda Sebagai Guru Tamu",
     category: "Outing & Keluarga",
     readTime: "3 menit baca",
-    dateLabel: "Keluarga & Pendaftaran",
+    dateLabel: "Kolaborasi Orang Tua",
     excerpt:
-      "Di Latansa, orang tua adalah mitra tumbuh kembang anak. Simak keseruan Parents Day, Pentas Seni kelulusan, dan cara mengikuti Trial Class setiap Sabtu pukul 08.30 WIB.",
+      "Orang tua berbagi cerita profesi langsung di kelas, seperti pengenalan profesi Apoteker agar anak berani menjaga kesehatan dan tidak takut minum obat.",
     coverImage: "/images/activities/parents-day.jpg",
     coverAlt:
       "Kegiatan Parents Day belajar profesi Apoteker bersama orang tua murid di kelas Latansa",
     coverCaption:
-      "Parents Day menghadirkan orang tua sebagai guru tamu inspiratif di kelas.",
+      "Parents Day menghadirkan orang tua murid berbagi ilmu profesi di depan kelas.",
     intro:
-      "Pendidikan anak usia dini berjalan paling optimal ketika rumah dan sekolah bergerak seirama. Latansa membuka ruang keterlibatan orang tua secara aktif sejak sebelum mendaftar hingga anak lulus ke Sekolah Dasar.",
+      "Pendidikan anak usia dini berjalan optimal ketika orang tua dan sekolah saling mendukung. Melalui Parents Day, Latansa membuka ruang bagi Ayah dan Bunda untuk hadir langsung sebagai guru tamu.",
     sections: [
       {
-        heading: "Parents Day: Orang Tua Menjadi Guru Tamu Inspiratif",
+        heading: "Belajar Profesi Nyata dari Orang Tua Sendiri",
         paragraphs: [
-          "Melalui agenda Parents Day, Ayah atau Bunda diundang berbagi cerita profesi secara langsung di depan kelas, seperti mengenalkan profesi Apoteker dan cara menjaga kesehatan agar anak tidak takut minum obat. Anak merasa bangga melihat orang tuanya hadir dalam dunia belajar mereka.",
-        ],
-      },
-      {
-        heading: "Pentas Seni Akhirussanah dan Wisuda TK B",
-        paragraphs: [
-          "Menjelang kelulusan, seluruh siswa tampil percaya diri di panggung Pentas Seni Akhirussanah membawakan tarian Islami, persembahan lagu untuk Ibu, hingga Wisuda Hafalan Juz 30. Momen ini menjadi kenangan berharga sekaligus bukti perkembangan keberanian anak.",
-        ],
-        photo: {
-          src: "/images/activities/pentas-seni-wisuda.jpg",
-          alt: "Siswa-siswi TK Latansa tampil ceria di panggung Pentas Seni Akhirussanah",
-          caption:
-            "Keberanian tampil di panggung Pentas Seni Akhirussanah bersama Ayah dan Bunda.",
-        },
-      },
-      {
-        heading: "Ingin Melihat Suasana Kelas? Ikuti Trial Class Setiap Sabtu",
-        paragraphs: [
-          "Bagi Ayah dan Bunda yang sedang mencari PG, TK, atau Daycare di area Kemang Pratama, Rawalumbu, dan Bekasi, Latansa membuka kesempatan Trial Class setiap hari Sabtu pukul 08.30 WIB.",
-          "Si kecil cukup memakai baju muslim bebas yang nyaman (anak perempuan memakai jilbab) dan membawa botol minuman sendiri agar dapat merasakan langsung kehangatan belajar di kelas Latansa.",
+          "Salah satu sesi Parents Day yang berkesan adalah kehadiran Ayah Salsa yang memperkenalkan profesi Apoteker dengan alat peraga sederhana. Anak-anak jadi paham cara menjaga kesehatan dan tidak lagi takut saat harus minum obat.",
+          "Anak juga merasa bangga melihat orang tuanya terlibat aktif di kelas bersama teman-temannya.",
         ],
       },
     ],
     keyTakeaways: [
-      "Parents Day membangun kedekatan emosional antara anak, orang tua, dan lingkungan sekolah.",
-      "Pentas Seni Akhirussanah dan Graduation Party menjadi panggung percaya diri bagi setiap anak.",
-      "Trial Class dibuka setiap hari Sabtu pukul 08.30 WIB dengan pendaftaran mudah via WhatsApp.",
+      "Memperkuat kolaborasi hangat antara keluarga dan guru kelas.",
+      "Memberi anak wawasan langsung tentang beragam profesi dari narasumber nyata.",
+      "Meningkatkan rasa bangga dan kepercayaan diri anak di lingkungan sekolah.",
     ],
     relatedProgramHref: "/ppdb",
-    relatedProgramLabel: "Daftar Trial Class & Info SPMB",
+    relatedProgramLabel: "Info Trial Class Sabtu & Pendaftaran",
+  },
+  {
+    slug: "pentas-seni-akhirussanah-tk-b",
+    title: "Pentas Seni Akhirussanah dan Wisuda Hafalan Juz 30 TK B",
+    category: "Outing & Keluarga",
+    readTime: "3 menit baca",
+    dateLabel: "Acara Kelulusan",
+    excerpt:
+      "Panggung perayaan kelulusan siswa TK B menampilkan Tarian Assalamu'alaikum, persembahan lagu untuk Ibu, hingga Wisuda Hafalan Juz 30.",
+    coverImage: "/images/activities/pentas-seni-wisuda.jpg",
+    coverAlt:
+      "Siswa-siswi TK Latansa tampil ceria di panggung Pentas Seni Akhirussanah",
+    coverCaption:
+      "Keberanian siswa Latansa tampil di panggung Pentas Seni Akhirussanah.",
+    intro:
+      "Menjelang melangkah ke Sekolah Dasar, setiap siswa TK B merayakan pencapaiannya dalam Pentas Seni Akhirussanah dan Graduation Party bersama seluruh keluarga besar Latansa.",
+    sections: [
+      {
+        heading: "Panggung Keberanian, Seni, dan Hafalan Al-Qur'an",
+        paragraphs: [
+          "Anak-anak tampil percaya diri membawakan beragam penampilan seperti Tarian Assalamu'alaikum, persembahan lagu untuk Ibu dengan kostum kreatif, hingga momen haru Wisuda Hafalan Juz 30.",
+          "Acara ini menjadi kenangan berharga bagi Ayah dan Bunda sekaligus bukti nyata perkembangan kemandirian dan keberanian anak selama bersekolah di Latansa.",
+        ],
+        photo: {
+          src: "/images/activities/yt-tarian-assalamualaikum.jpg",
+          alt: "Siswi TK Latansa menampilkan Tarian Assalamu'alaikum di Graduation Party",
+          caption:
+            "Penampilan kompak Tarian Assalamu'alaikum oleh siswi TK Latansa.",
+        },
+      },
+    ],
+    keyTakeaways: [
+      "Mengasah kepercayaan diri tampil di depan umum melalui seni tari, musik, dan puisi.",
+      "Merayakan capaian hafalan surat pendek dalam Wisuda Juz 30.",
+      "Tersedia dokumentasi videonya di halaman Galeri dan kanal YouTube resmi Latansa.",
+    ],
+    relatedProgramHref: "/ppdb",
+    relatedProgramLabel: "Daftar SPMB TA 2027/2028",
   },
 ];
 
