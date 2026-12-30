@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { ExternalLink, Maximize2 } from "lucide-react";
+import { ExternalLink, Maximize2, Play } from "lucide-react";
 import { InstagramIcon } from "./SocialIcons";
 import {
   ACTIVITIES,
@@ -133,6 +133,13 @@ export function ActivitiesArchiveClient() {
 
               {/* Clean Bottom Editorial Scrim */}
               <div className="absolute inset-0 bg-gradient-to-t from-deep/88 via-deep/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity duration-300" />
+
+              {activity.videoEmbedUrl && (
+                <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-forest/90 backdrop-blur-xs px-3 py-1.5 text-xs font-bold text-white shadow-sm">
+                  <Play className="h-3.5 w-3.5 fill-sunshine text-sunshine" aria-hidden="true" />
+                  <span>Video</span>
+                </div>
+              )}
 
               {/* Subtle Hover Expand Indicator */}
               <div className="absolute top-3.5 right-3.5 inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-deep opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200 shadow-xs">

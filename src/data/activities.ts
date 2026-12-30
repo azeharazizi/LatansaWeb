@@ -29,6 +29,8 @@ export interface ActivityItem {
   imageAlt: string;
   aspectHint: "portrait" | "landscape";
   instagramUrl: string;
+  videoEmbedUrl?: string;
+  videoUrl?: string;
   featuredOnHome?: boolean;
 }
 
@@ -333,6 +335,278 @@ export const ACTIVITIES: ActivityItem[] = [
       "Poster resmi peringatan Isra Miraj Nabi Muhammad SAW Dongeng Dakwah Ceria bersama Kak Nono di Latansa Islamic School",
     aspectHint: "portrait",
     instagramUrl: "https://www.instagram.com/latansaschool/reel/DTjrXMkkyub/",
+    featuredOnHome: false,
+  },
+  {
+    id: "literasi-membaca-modul",
+    title: "Program Literasi Membaca 10 Menit (Modul Baca Tulis)",
+    dateLabel: "Pembiasaan Harian TK A & TK B",
+    sortOrder: 16,
+    category: "Thematic Learning",
+    shortDescription:
+      "Siswa berlatih membaca suku kata dan kalimat sederhana secara individual bersama guru menggunakan Modul Baca Tulis Latansa.",
+    fullCaption:
+      "Setiap hari anak-anak mengikuti sesi literasi membaca selama 10 menit dengan pendampingan satu per satu oleh guru kelas. Melalui pendekatan positif dan apresiasi bintang di setiap halaman, anak tumbuh percaya diri dan senang membaca.",
+    highlights: [
+      "Mengenal suku kata dan kalimat sederhana secara bertahap tanpa tekanan",
+      "Pendampingan individual oleh guru dengan apresiasi positif",
+      "Membangun kebiasaan gemar membaca sebagai bekal kesiapan masuk SD",
+    ],
+    image: "/images/activities/literasi-membaca-4.jpg",
+    imageAlt:
+      "Siswi TK Latansa tersenyum ceria saat mengikuti sesi literasi membaca Modul Baca Tulis",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    featuredOnHome: false,
+  },
+  {
+    id: "life-skill-memakai-sepatu",
+    title: "Life Skill: Memakai Sepatu Sendiri",
+    dateLabel: "Video Pembiasaan Kemandirian",
+    sortOrder: 17,
+    category: "Outing Class & Life Skills",
+    shortDescription:
+      "Latihan kemandirian harian (self-help skills) di teras sekolah agar anak terbiasa memasang dan merapikan sepatunya sendiri.",
+    fullCaption:
+      "Melalui kegiatan Life Skill memakai sepatu sendiri, siswa-siswi Latansa dilatih untuk mandiri, sabar, dan bertanggung jawab terhadap perlengkapan pribadinya sejak usia dini dalam suasana seru bersama teman sekelas.",
+    highlights: [
+      "Melatih kemandirian (self-help skills) dan rasa percaya diri anak",
+      "Mengasah koordinasi tangan, jari, dan kesabaran saat memasang sepatu",
+      "Membiasakan kerapian menaruh sepatu pada tempatnya",
+    ],
+    image: "/images/activities/video-life-skill-sepatu.jpg",
+    imageAlt:
+      "Siswa-siswi TK Latansa berseragam kotak ungu berlatih memakai sepatu sendiri di teras kelas",
+    aspectHint: "landscape",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1JnbdKonUPsM8kiLUXdmDU1Alxrvuan6W/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1JnbdKonUPsM8kiLUXdmDU1Alxrvuan6W/view?usp=sharing",
+    featuredOnHome: false,
+  },
+  {
+    id: "english-day-foods-drinks",
+    title: "English Day: Bernyanyi Kosakata Makanan & Minuman",
+    dateLabel: "Video English Day",
+    sortOrder: 18,
+    category: "Thematic Learning",
+    shortDescription:
+      "Mengenal kosakata makanan dan minuman dalam Bahasa Inggris (Rice, Noodle, Fried Rice, Fried Chicken) lewat lagu ceria bersama.",
+    fullCaption:
+      "Dalam sesi English Day, anak-anak belajar kosakata Bahasa Inggris sehari-hari dengan metode bernyanyi dan gerak sehingga mudah diingat dan menumbuhkan keberanian berbicara di depan teman-teman.",
+    highlights: [
+      "Pengenalan kosakata Bahasa Inggris sehari-hari lewat lagu yang mudah diingat",
+      "Melatih pelafalan dan keberanian tampil di depan kelas",
+      "Belajar bahasa asing dalam suasana bermain yang menyenangkan",
+    ],
+    image: "/images/activities/video-english-day-foods.jpg",
+    imageAlt:
+      "Siswa-siswi Latansa bernyanyi kosakata makanan dan minuman dalam kegiatan English Day",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1t7atvFxXHqRF1rhm9IGC-L0w3tUmweZJ/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1t7atvFxXHqRF1rhm9IGC-L0w3tUmweZJ/view?usp=sharing",
+    featuredOnHome: false,
+  },
+  {
+    id: "animals-walk-motorik-kasar",
+    title: "Animal's Walk: Stimulasi Motorik Kasar",
+    dateLabel: "Video Motorik Kasar",
+    sortOrder: 19,
+    category: "Outing Class & Life Skills",
+    shortDescription:
+      "Melompat dan bergerak menirukan gerakan hewan melewati lintasan hula hoop untuk melatih keseimbangan dan kekuatan otot anak.",
+    fullCaption:
+      "Kegiatan Animal's Walk mengajak anak bergerak aktif menirukan langkah dan lompatan hewan melalui lingkaran hula hoop. Permainan fisik terarah ini membantu menyalurkan energi sekaligus memperkuat motorik kasar.",
+    highlights: [
+      "Melatih keseimbangan tubuh, kelincahan, dan kekuatan otot kaki",
+      "Menyalurkan energi aktif anak secara positif dan terarah",
+      "Mengasah koordinasi mata dan gerak seluruh tubuh",
+    ],
+    image: "/images/activities/video-animals-walk-motorik.jpg",
+    imageAlt:
+      "Siswa Latansa berseragam olahraga hijau melompat di lintasan hula hoop pada kegiatan Animal's Walk",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1lrrqh6_XjOn8X0Fme7OyqHvkCKyLy0p0/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1lrrqh6_XjOn8X0Fme7OyqHvkCKyLy0p0/view?usp=sharing",
+    featuredOnHome: false,
+  },
+  {
+    id: "eksperimen-sains-tka-yusuf",
+    title: "Eksperimen Sains TK A (Yusuf): Air, Minyak & Susu",
+    dateLabel: "Video Eksperimen Sains",
+    sortOrder: 20,
+    category: "Thematic Learning",
+    shortDescription:
+      "Mengamati reaksi sederhana antara air, minyak, susu, dan tetesan pewarna menggunakan pipet untuk menumbuhkan rasa ingin tahu ilmiah.",
+    fullCaption:
+      "Siswa kelas TK A (Yusuf) melakukan eksperimen sains sederhana di kelas dengan mengamati sifat cairan air, minyak, dan susu menggunakan pipet. Anak belajar mengamati, bertanya, dan menceritakan hasil percobaan dengan antusias.",
+    highlights: [
+      "Menumbuhkan rasa ingin tahu dan berpikir kritis lewat pengamatan langsung",
+      "Melatih motorik halus saat menggunakan pipet tetes",
+      "Belajar konsep sains dasar melalui percobaan yang aman untuk anak",
+    ],
+    image: "/images/activities/video-eksperimen-sains-tka.jpg",
+    imageAlt:
+      "Siswa kelas TK A Yusuf mengamati bahan eksperimen sains air, minyak, dan susu di kelas",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1yaTIO5_qe1NQEZ04L24RvpP2mAnVn5zM/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1yaTIO5_qe1NQEZ04L24RvpP2mAnVn5zM/view?usp=sharing",
+    featuredOnHome: false,
+  },
+  {
+    id: "motorik-halus-menjepit-gambar",
+    title: "Stimulasi Motorik Halus: Menjepit Gambar Makanan",
+    dateLabel: "Video Motorik Halus",
+    sortOrder: 21,
+    category: "Creativity & Talent",
+    shortDescription:
+      "Melatih kekuatan jari-jari tangan, koordinasi mata, dan fokus anak dengan menjepit kartu gambar makanan secara rapi.",
+    fullCaption:
+      "Latihan menjepit gambar makanan dengan penjepit kertas merupakan stimulasi motorik halus yang penting untuk melenturkan otot jari sebelum anak terampil memegang pensil dan menulis.",
+    highlights: [
+      "Menguatkan otot jari tangan sebagai persiapan menulis",
+      "Melatih konsentrasi dan koordinasi mata dengan tangan",
+      "Mengenal ragam gambar makanan sehat sambil bermain",
+    ],
+    image: "/images/activities/video-motorik-halus-jepit.jpg",
+    imageAlt:
+      "Siswi Latansa fokus menjepit kartu gambar makanan dalam latihan stimulasi motorik halus",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1zpjwo46759inavt_u4MAl0t0xHDb6kCk/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1zpjwo46759inavt_u4MAl0t0xHDb6kCk/view?usp=sharing",
+    featuredOnHome: false,
+  },
+  {
+    id: "mengenal-huruf-vokal-tutup-botol",
+    title: "Bermain Huruf Vokal & Stik Warna (Motorik Halus)",
+    dateLabel: "Video Literasi & Motorik",
+    sortOrder: 22,
+    category: "Thematic Learning",
+    shortDescription:
+      "Mencocokkan huruf vokal a, i, u, e, o dan warna menggunakan tutup botol serta stik es krim sebagai media belajar konkret.",
+    fullCaption:
+      "Anak-anak belajar mengenal huruf vokal (a, i, u, e, o) dan mengelompokkan warna melalui permainan menyusun stik di atas tutup botol. Metode belajar konkret membuat konsep literasi terasa seru seperti bermain.",
+    highlights: [
+      "Pengenalan huruf vokal a, i, u, e, o lewat media main konkret",
+      "Melatih ketelitian mencocokkan warna dan bentuk huruf",
+      "Mengasah koordinasi jari saat mengambil dan menempatkan stik",
+    ],
+    image: "/images/activities/video-huruf-vokal-tutup-botol.jpg",
+    imageAlt:
+      "Siswa Latansa menyusun stik warna dan tutup botol bertuliskan huruf vokal di meja kelas",
+    aspectHint: "landscape",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1wMWVwJEY5-ehyvJBPMGLP08nMIEy4YoH/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1wMWVwJEY5-ehyvJBPMGLP08nMIEy4YoH/view?usp=sharing",
+    featuredOnHome: false,
+  },
+  {
+    id: "eksperimen-eksplorasi-warna",
+    title: "Eksperimen Eksplorasi Warna",
+    dateLabel: "Video Kreativitas & Sains",
+    sortOrder: 23,
+    category: "Creativity & Talent",
+    shortDescription:
+      "Kegiatan eksplorasi mencampur dan mengamati perubahan warna secara langsung bersama teman sekelas.",
+    fullCaption:
+      "Melalui eksperimen eksplorasi warna, anak-anak mengenal warna primer dan melihat secara langsung bagaimana pencampuran warna menghasilkan warna baru yang menarik.",
+    highlights: [
+      "Mengenal warna dasar dan hasil pencampuran warna baru",
+      "Mendorong daya imajinasi dan ekspresi visual anak",
+      "Belajar bekerja sama dan bergantian dengan teman sekelas",
+    ],
+    image: "/images/activities/video-eksperimen-warna.jpg",
+    imageAlt:
+      "Cuplikan kegiatan Eksperimen Eksplorasi Warna siswa TK Latansa",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1FVUhvkzVkpA2y6sExva5EuU6x1zBC-IX/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1FVUhvkzVkpA2y6sExva5EuU6x1zBC-IX/view?usp=sharing",
+    featuredOnHome: false,
+  },
+  {
+    id: "literasi-membaca-profesi",
+    title: "Belajar Membaca Ceria di Hari Seragam Profesi",
+    dateLabel: "Literasi Harian",
+    sortOrder: 24,
+    category: "Thematic Learning",
+    shortDescription:
+      "Semangat membaca suku kata dengan seragam Polisi Sahabat Anak yang menambah antusiasme belajar di kelas.",
+    fullCaption:
+      "Setiap Selasa anak-anak mengenakan seragam profesi cita-cita mereka, termasuk saat sesi membaca Modul Baca Tulis. Suasana belajar terasa lebih dekat dengan imajinasi anak.",
+    image: "/images/activities/literasi-membaca-2.jpg",
+    imageAlt:
+      "Siswa Latansa berseragam Polisi Sahabat Anak berpose ceria di depan buku bacaan suku kata",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    featuredOnHome: false,
+  },
+  {
+    id: "literasi-membaca-batik",
+    title: "Sesi Mari Baca & Apresiasi Bintang Guru",
+    dateLabel: "Literasi Harian",
+    sortOrder: 25,
+    category: "Thematic Learning",
+    shortDescription:
+      "Ekspresi ceria siswa setelah menyelesaikan bacaan suku kata dan kalimat sederhana dengan apresiasi bintang dari guru.",
+    fullCaption:
+      "Setiap kali anak menyelesaikan latihan membaca di buku Mari Baca, guru memberikan umpan balik hangat dan cap bintang sebagai bentuk motivasi agar anak semakin percaya diri.",
+    image: "/images/activities/literasi-membaca-3.jpg",
+    imageAlt:
+      "Siswi Latansa berseragam batik biru tersenyum gemas setelah menyelesaikan latihan buku Mari Baca",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    featuredOnHome: false,
+  },
+  {
+    id: "literasi-membaca-olahraga",
+    title: "Literasi Pagi Sebelum Aktivitas Olahraga",
+    dateLabel: "Literasi Harian",
+    sortOrder: 26,
+    category: "Thematic Learning",
+    shortDescription:
+      "Membiasakan fokus membaca pagi sebelum kegiatan fisik di hari Rabu berseragam olahraga hijau Latansa.",
+    fullCaption:
+      "Sebelum memulai permainan motorik dan olahraga hari Rabu, anak-anak tetap konsisten melatih kelancaran membaca suku kata bersama guru di kelas.",
+    image: "/images/activities/literasi-membaca-1.jpg",
+    imageAlt:
+      "Siswa Latansa berseragam olahraga hijau tersenyum saat sesi literasi membaca pagi",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    featuredOnHome: false,
+  },
+  {
+    id: "literasi-membaca-fokus",
+    title: "Latihan Membaca Suku Kata Individual",
+    dateLabel: "Literasi Harian",
+    sortOrder: 27,
+    category: "Thematic Learning",
+    shortDescription:
+      "Pendampingan membaca secara personal sesuai ritme belajar masing-masing anak di kelas PG-TK Latansa.",
+    fullCaption:
+      "Setiap anak memiliki kecepatan belajar yang unik. Guru mendampingi sesi membaca secara personal agar setiap siswa berkembang sesuai tahap usianya dengan nyaman.",
+    image: "/images/activities/literasi-membaca-5.jpg",
+    imageAlt:
+      "Siswa Latansa berseragam batik biru tersenyum di depan buku latihan membaca suku kata",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
     featuredOnHome: false,
   },
 ];

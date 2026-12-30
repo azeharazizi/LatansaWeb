@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { X, ChevronLeft, ChevronRight, Calendar, ExternalLink } from "lucide-react";
+import { X, ChevronLeft, ChevronRight, Calendar, ExternalLink, Play } from "lucide-react";
 import { InstagramIcon } from "./SocialIcons";
 import { ActivityItem } from "@/data/activities";
 
@@ -115,15 +115,25 @@ export function Lightbox({
             onClick={(e) => e.stopPropagation()}
             className="relative w-full max-w-4xl rounded-[28px] bg-cream overflow-hidden shadow-2xl border border-white/20 grid grid-cols-1 md:grid-cols-12 max-h-[90vh]"
           >
-            {/* Image side */}
-            <div className="relative md:col-span-6 bg-deep/95 min-h-[260px] sm:min-h-[340px] md:min-h-[460px] flex items-center justify-center">
-              <Image
-                src={activeItem.image}
-                alt={activeItem.imageAlt}
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-contain p-2 sm:p-4"
-              />
+            {/* Media side (Embedded Google Drive Video or High-Res Photo) */}
+            <div className="relative md:col-span-6 bg-deep/95 min-h-[280px] sm:min-h-[360px] md:min-h-[480px] flex items-center justify-center">
+              {activeItem.videoEmbedUrl ? (
+                <iframe
+                  src={activeItem.videoEmbedUrl}
+                  title={`Video ${activeItem.title}`}
+                  allow="autoplay; fullscreen"
+                  allowFullScreen
+                  className="h-full w-full min-h-[280px] sm:min-h-[360px] md:min-h-[480px] border-0"
+                />
+              ) : (
+                <Image
+                  src={activeItem.image}
+                  alt={activeItem.imageAlt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-contain p-2 sm:p-4"
+                />
+              )}
 
               {/* Prev / Next inside image frame */}
               {items.length > 1 && (
@@ -191,16 +201,31 @@ export function Lightbox({
               </div>
 
               <div className="pt-5 mt-5 border-t border-border-soft flex flex-wrap items-center justify-between gap-3">
-                <a
-                  href={activeItem.instagramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-emerald px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-forest transition-colors"
-                >
-                  <InstagramIcon className="h-4 w-4" />
-                  <span>Lihat Reel di @latansaschool</span>
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
+                <div className="flex flex-wrap items-center gap-2">
+                  {activeItem.videoUrl ? (
+                    <a
+                      href={activeItem.videoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full bg-forest px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-deep transition-colors"
+                    >
+                      <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
+                      <span>Buka Video Layar Penuh</span>
+                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  ) : (
+                    <a
+                      href={activeItem.instagramUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full bg-emerald px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-forest transition-colors"
+                    >
+                      <InstagramIcon className="h-4 w-4" />
+                      <span>Lihat Reel di @latansaschool</span>
+                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
                 <span className="text-[11px] text-charcoal/55 hidden sm:inline">
                   Tekan ESC atau geser untuk navigasi
                 </span>
