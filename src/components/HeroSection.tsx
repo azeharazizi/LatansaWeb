@@ -5,6 +5,7 @@ import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, ChevronRight, FileDown } from "lucide-react";
 import { PROGRAMS } from "@/data/programs";
+import { BROCHURE_URL } from "@/data/school";
 import {
   TeddyBearIllustration,
   AbcBlocksIllustration,
@@ -60,22 +61,23 @@ export function HeroSection() {
   return (
     <section className="relative bg-cream overflow-hidden">
       {/* Upper Full-Bleed Soft Translucent Photo Hero */}
-      <div className="relative pt-12 pb-24 sm:pt-16 sm:pb-32 lg:pt-20 lg:pb-36 overflow-hidden bg-cream-sunlit">
+      <div className="relative pt-10 pb-24 sm:pt-16 sm:pb-32 lg:pt-20 lg:pb-36 overflow-hidden bg-cream-sunlit">
         <SectionBackdrop variant="hero" />
-        {/* Full-Bleed Authentic Latansa Children Background Photo (Softly Translucent) */}
+        {/* Full-Bleed Authentic Latansa Children Background Photo */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <Image
             src="/images/activities/cooking-class-hd.jpg"
             alt=""
             fill
             priority
+            fetchPriority="high"
             sizes="100vw"
-            className="object-cover object-[center_35%] lg:object-[72%_32%] opacity-40 sm:opacity-45 lg:opacity-55 scale-[1.02]"
+            className="object-cover object-[center_28%] lg:object-[72%_30%] opacity-78 sm:opacity-82 lg:opacity-90 scale-[1.02]"
           />
-          {/* Warm Cream Directional Veil — Keeps Left Headline Crisp & Right Side Airy/Visible */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#FFFDF4]/85 via-[#FFFDF4]/68 to-[#FFFDF4]/55 lg:bg-gradient-to-r lg:from-[#FFFDF4]/95 lg:via-[#FFFDF4]/76 lg:to-[#FFFDF4]/25" />
-          {/* Gentle Top & Bottom Soft Blend */}
-          <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#FFFDF4]/75 to-transparent" />
+          {/* Directional cream scrim keeps headline readable while preserving photo clarity */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#FFFDF4]/82 via-[#FFFDF4]/45 to-[#FFFDF4]/18 lg:bg-gradient-to-r lg:from-[#FFFDF4]/90 lg:via-[#FFFDF4]/52 lg:via-[46%] lg:to-[#FFFDF4]/5" />
+          {/* Gentle Top Blend */}
+          <div className="absolute inset-x-0 top-0 h-14 bg-gradient-to-b from-[#FFFDF4]/70 to-transparent" />
         </div>
 
         {/* Gently Drifting Ambient Clouds */}
@@ -95,7 +97,7 @@ export function HeroSection() {
           <div className="max-w-xl mx-auto lg:mx-0 space-y-4 sm:space-y-5 text-center lg:text-left">
             <motion.h1
               {...fadeUp(0.04)}
-              className="text-[34px] min-[390px]:text-[38px] sm:text-5xl lg:text-[58px] font-extrabold tracking-tight text-forest leading-[1.08] drop-shadow-[0_1px_12px_rgba(255,253,244,0.85)]"
+              className="text-[32px] min-[390px]:text-[37px] sm:text-5xl lg:text-[58px] font-extrabold tracking-tight text-forest leading-[1.08] drop-shadow-[0_2px_14px_rgba(255,253,244,0.95)]"
             >
               Cerdas, Kreatif,
               <br />
@@ -104,7 +106,7 @@ export function HeroSection() {
 
             <motion.p
               {...fadeUp(0.1)}
-              className="text-[15px] sm:text-lg lg:text-[19px] text-deep leading-relaxed max-w-[350px] sm:max-w-md mx-auto lg:mx-0 font-semibold"
+              className="text-[14.5px] sm:text-lg lg:text-[19px] text-deep leading-relaxed max-w-[330px] sm:max-w-md mx-auto lg:mx-0 font-bold drop-shadow-[0_1px_10px_rgba(255,253,244,0.95)]"
             >
               Pendidikan Anak Usia Dini yang Menyenangkan dengan Nilai-Nilai
               Islami
@@ -112,19 +114,20 @@ export function HeroSection() {
 
             <motion.div
               {...fadeUp(0.16)}
-              className="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1"
+              className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3 pt-1"
             >
               <Link
                 href="/tentang-kami"
-                className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-forest hover:bg-deep px-6 sm:px-7 py-3 sm:py-3.5 text-sm sm:text-[15px] font-semibold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:shadow-floating"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-forest hover:bg-deep px-5 sm:px-7 py-3 sm:py-3.5 text-[13.5px] sm:text-[15px] font-semibold text-white shadow-floating transition-all duration-200 hover:-translate-y-0.5"
               >
                 <span>Kenali Latansa</span>
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
               <a
-                href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
-                download="Brosur-SPMB-Latansa-2027-2028.pdf"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-white/95 hover:bg-lime border border-sage/80 px-5 py-3 sm:py-3.5 text-sm sm:text-[15px] font-bold text-forest shadow-xs transition-all duration-200 hover:-translate-y-0.5"
+                href={BROCHURE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-white/95 hover:bg-lime border border-sage/80 px-4.5 sm:px-5 py-3 sm:py-3.5 text-[13.5px] sm:text-[15px] font-bold text-forest shadow-soft transition-all duration-200 hover:-translate-y-0.5"
               >
                 <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
                 <span>Brosur PDF</span>
@@ -200,9 +203,18 @@ export function HeroSection() {
                   </div>
 
                   <div className="flex-1 min-w-0">
-                    <h2 className="text-[16.5px] sm:text-[19px] font-extrabold text-deep leading-tight group-hover:text-forest transition-colors">
-                      {program.shortTitle}
-                    </h2>
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <h2 className="text-[16px] sm:text-[19px] font-extrabold text-deep leading-tight group-hover:text-forest transition-colors">
+                        {program.shortTitle}
+                      </h2>
+                      <span className="md:hidden inline-flex items-center rounded-full bg-lime px-2 py-0.5 text-[10px] font-extrabold text-forest">
+                        {program.id === "daycare"
+                          ? "18 Bln–7 Thn"
+                          : program.id === "playgroup"
+                          ? "3–4 Thn"
+                          : "4–6 Thn"}
+                      </span>
+                    </div>
                     <p className="text-xs sm:text-[13.5px] font-semibold text-forest/85 mt-0.5">
                       {subLabel}
                     </p>

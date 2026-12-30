@@ -10,7 +10,7 @@ import {
   FileDown,
 } from "lucide-react";
 import { InstagramIcon } from "@/components/SocialIcons";
-import { SCHOOL_INFO, SPMB_INFO } from "@/data/school";
+import { BROCHURE_URL, SCHOOL_INFO, SPMB_INFO } from "@/data/school";
 import { PROGRAMS } from "@/data/programs";
 import { FAQ_ITEMS } from "@/data/faq";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -78,12 +78,13 @@ export default function AdmissionContactPage() {
 
               <div className="flex flex-wrap gap-3 pt-1">
                 <a
-                  href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
-                  download="Brosur-SPMB-Latansa-2027-2028.pdf"
+                  href={BROCHURE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-sunshine hover:bg-sunshine/90 px-6 py-3.5 text-sm sm:text-base font-extrabold text-deep shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:shadow-floating"
                 >
                   <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
-                  <span>Unduh Brosur &amp; Biaya (PDF)</span>
+                  <span>Lihat Brosur &amp; Biaya (PDF)</span>
                 </a>
                 <a
                   href="#trial-class"
@@ -265,12 +266,13 @@ export default function AdmissionContactPage() {
                     </p>
                     <div className="flex flex-col gap-3 pt-1">
                       <a
-                        href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
-                        download="Brosur-SPMB-Latansa-2027-2028.pdf"
+                        href={BROCHURE_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="group w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-forest hover:bg-deep px-5 py-3.5 text-sm font-bold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5"
                       >
                         <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
-                        <span>Unduh Brosur Rincian Biaya (PDF)</span>
+                        <span>Buka Brosur Rincian Biaya (PDF)</span>
                       </a>
                       <WhatsAppButton
                         label="Tanya Rincian Biaya via WhatsApp"

@@ -1,3 +1,6 @@
+export const BROCHURE_URL =
+  "https://drive.google.com/file/d/1hb6tc0I-Z0i45BEHjECcofLPscq0akWb/view?usp=drivesdk";
+
 export type WhatsAppTopic =
   | "general"
   | "daycare"
@@ -38,7 +41,7 @@ export const SCHOOL_INFO = {
   name: "PG-TK & Daycare Latansa Islamic School",
   shortName: "Latansa Islamic School",
   tagline: "Cerdas, Kreatif, Islamic, Mandiri",
-  subTagline: "Modern Islamic Preschool — A Place to Grow, Explore, and Shine",
+  subTagline: "Modern Islamic Preschool: A Place to Grow, Explore, and Shine",
   description:
     "Lembaga pendidikan anak usia dini di Kemang Pratama, Bekasi yang menghadirkan layanan Daycare, Playgroup, TK A, dan TK B dengan pembelajaran berbasis pengalaman langsung dan nilai-nilai Islami.",
   foundation: {

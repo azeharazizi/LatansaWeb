@@ -58,18 +58,17 @@ export function WhatsAppButton({
 
 export function FloatingWhatsApp() {
   return (
-    /* Mobile Sticky Bottom Pill matching Mockup Phone Screen; desktop keeps sticky Navbar WA pill */
-    <div className="sm:hidden fixed inset-x-4 bottom-3 z-40 pointer-events-none">
+    /* Compact floating WhatsApp pill on mobile so it stays accessible without blocking full-width cards */
+    <div className="sm:hidden fixed right-4 bottom-4 z-40">
       <a
         href={getWhatsAppUrl("general")}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Hubungi Kami di WhatsApp"
-        className="pointer-events-auto flex w-full items-center justify-center gap-2 rounded-full bg-forest px-5 py-3 text-sm font-semibold text-white shadow-floating border border-white/15 active:scale-[0.99] transition-transform"
+        className="inline-flex items-center gap-2 rounded-full bg-forest hover:bg-deep px-4 py-3 text-xs font-bold text-white shadow-floating border border-white/20 active:scale-[0.97] transition-transform"
       >
-        <MessageCircle className="h-4 w-4 shrink-0" />
-        <span>Hubungi Kami di WhatsApp</span>
-        <ArrowRight className="h-4 w-4 shrink-0" />
+        <MessageCircle className="h-4 w-4 shrink-0 text-lime" />
+        <span>WhatsApp</span>
       </a>
     </div>
   );

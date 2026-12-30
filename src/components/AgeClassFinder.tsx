@@ -9,7 +9,7 @@ import {
   ArrowRight,
   Shirt,
 } from "lucide-react";
-import { SPMB_INFO, WhatsAppTopic } from "@/data/school";
+import { BROCHURE_URL, SPMB_INFO, WhatsAppTopic } from "@/data/school";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { ScrollReveal } from "./MotionPrimitives";
 import { SectionBackdrop } from "./SectionBackdrop";
@@ -51,7 +51,7 @@ const AGE_PRESETS: AgePreset[] = [
     programBadge: "SPMB TA 2027/2028",
     schedule: "Senin, Rabu & Jum'at • 07.30 – 10.30 WIB",
     facilityNote: "Termasuk Seragam 3 Stel & Modul Belajar 1 Tahun",
-    feeSummary: "Infaq Pendidikan dapat dibayarkan bertahap — rincian lengkap ada di Brosur PDF.",
+    feeSummary: "Infaq Pendidikan dapat dibayarkan bertahap, rincian lengkap ada di Brosur PDF.",
     highlights: [
       "Cooking Class, Outing Class & Ekstrakurikuler terjadwal",
       "Fokus sosialisasi, motorik, toilet training & pembiasaan ibadah",
@@ -67,7 +67,7 @@ const AGE_PRESETS: AgePreset[] = [
     programBadge: "SPMB TA 2027/2028",
     schedule: "Senin–Kamis 07.30 – 11.00 WIB • Jum'at 07.30 – 10.30 WIB",
     facilityNote: "Termasuk Seragam 5 Stel & Modul Baca Tulis",
-    feeSummary: "Skema Infaq Pendidikan untuk 2 Tahun (TK A–TK B) — detail lengkap di Brosur PDF.",
+    feeSummary: "Skema Infaq Pendidikan untuk 2 Tahun (TK A-TK B), detail lengkap di Brosur PDF.",
     highlights: [
       "Modul Baca Tulis, Bahasa Inggris & Computer Kids",
       "Fun Cooking, Fun Creativity, Fun Music, Drumband & Angklung",
@@ -119,7 +119,7 @@ export function AgeClassFinder() {
 
                 <p className="text-sm sm:text-[15px] text-charcoal/85 leading-relaxed">
                   Pilih rentang usia ananda untuk melihat rekomendasi kelas,
-                  jadwal belajar, dan fasilitas program — lalu unduh brosur
+                  jadwal belajar, dan fasilitas program, lalu buka brosur
                   resmi untuk rincian biaya lengkapnya.
                 </p>
 
@@ -154,12 +154,13 @@ export function AgeClassFinder() {
                 {/* Direct PDF Brochure Download Button */}
                 <div className="pt-2">
                   <a
-                    href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
-                    download="Brosur-SPMB-Latansa-2027-2028.pdf"
+                    href={BROCHURE_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-lime hover:bg-sage/75 border border-sage/70 px-5 py-3 text-sm font-extrabold text-deep transition-all duration-200 hover:-translate-y-0.5 shadow-xs w-full sm:w-auto"
                   >
                     <FileDown className="h-4 w-4 text-forest transition-transform duration-200 group-hover:translate-y-0.5" />
-                    <span>Unduh Brosur &amp; Biaya (PDF)</span>
+                    <span>Lihat Brosur &amp; Biaya (PDF)</span>
                   </a>
                 </div>
               </div>

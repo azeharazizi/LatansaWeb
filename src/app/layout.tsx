@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     locale: "id_ID",
     siteName: SCHOOL_INFO.name,
     title:
-      "PG-TK & Daycare Latansa Islamic School — Cerdas, Kreatif, Islamic, Mandiri",
+      "PG-TK & Daycare Latansa Islamic School: Cerdas, Kreatif, Islamic, Mandiri",
     description:
       "Layanan pendidikan anak usia dini Daycare, Playgroup, TK A, dan TK B bernuansa Islami di Perumahan Kemang Pratama 1, Rawalumbu, Kota Bekasi.",
     images: [
@@ -92,9 +92,15 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-forest focus:px-4 focus:py-2.5 focus:text-sm focus:font-bold focus:text-white focus:shadow-floating"
+        >
+          Lewati ke konten utama
+        </a>
         <ScrollToTop />
         <Navbar />
-        <main className="flex-1">{children}</main>
+        <main id="main-content" className="flex-1">{children}</main>
         <Footer />
         <FloatingWhatsApp />
       </body>

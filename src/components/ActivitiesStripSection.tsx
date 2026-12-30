@@ -115,7 +115,7 @@ export function ActivitiesStripSection() {
         </ScrollReveal>
 
         {/* Asymmetric Horizontal Editorial Gallery */}
-        <div className="flex md:grid md:grid-cols-[16.5fr_20fr_27fr_20fr_16.5fr] md:items-center gap-2.5 sm:gap-3 lg:gap-3.5 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-3 md:pb-2 -mx-4 px-4 md:mx-0 md:px-0">
+        <div className="no-scrollbar flex md:grid md:grid-cols-[16.5fr_20fr_27fr_20fr_16.5fr] md:items-center gap-3 lg:gap-3.5 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-2 -mx-4 px-4 md:mx-0 md:px-0">
           {EDITORIAL_STRIP_SLOTS.map((slot, idx) => (
             <button
               key={slot.activity.id}
@@ -132,9 +132,9 @@ export function ActivitiesStripSection() {
                 sizes="(max-width: 768px) 52vw, 24vw"
                 className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
               />
-              {/* Clean unobstructed photo; crisp title reveals smoothly on hover */}
-              <div className="pointer-events-none absolute inset-x-2.5 bottom-2.5 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200">
-                <span className="inline-block max-w-full truncate rounded-full bg-white/95 backdrop-blur-xs px-3 py-1 text-[11px] font-bold text-deep shadow-xs">
+              {/* Crisp title visible on mobile, reveals smoothly on desktop hover */}
+              <div className="pointer-events-none absolute inset-x-2 bottom-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 md:group-focus-visible:opacity-100 transition-opacity duration-200">
+                <span className="inline-block max-w-full truncate rounded-full bg-white/95 backdrop-blur-xs px-2.5 py-0.5 text-[10.5px] sm:text-[11px] font-bold text-deep shadow-xs">
                   {slot.activity.title}
                 </span>
               </div>
@@ -142,7 +142,7 @@ export function ActivitiesStripSection() {
           ))}
         </div>
 
-        {/* Pale-Green Horizontal Feature Strip (#EAF3D0) — Direct Green Icons & Verified Claims Only */}
+        {/* Feature strip with verified school highlights */}
         <ScrollReveal delay={0.1} className="mt-5 sm:mt-7">
           <div className="rounded-[20px] sm:rounded-[24px] bg-lime border border-sage/40 px-5 py-4 sm:px-8 sm:py-4.5">
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 items-center">

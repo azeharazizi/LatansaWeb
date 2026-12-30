@@ -38,6 +38,27 @@ body {
   overflow-x: clip;
 }
 
+@layer base {
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -168,18 +189,27 @@ body {
 }
 
 .animate-cloud-drift {
-  animation: cloud-drift 14s ease-in-out infinite;
+  animation: cloud-drift 4.2s ease-out 1 both;
 }
 
 .animate-cloud-drift-reverse {
-  animation: cloud-drift-reverse 17s ease-in-out infinite;
+  animation: cloud-drift-reverse 4.5s ease-out 1 both;
 }
 
 .animate-slow-sway {
-  animation: slow-sway 6.5s ease-in-out infinite;
+  animation: slow-sway 4s ease-out 1 both;
   transform-origin: bottom center;
 }
 
 .animate-ambient-breathe {
-  animation: ambient-breathe 9s ease-in-out infinite;
+  animation: ambient-breathe 4.2s ease-out 1 both;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }

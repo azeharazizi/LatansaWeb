@@ -1,10 +1,14 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 interface LatansaLogoProps {
   variant?: "dark" | "light";
   compact?: boolean;
   href?: string;
+  onClick?: () => void;
 }
 
 export function LatansaEmblem({
@@ -38,9 +42,18 @@ export function LatansaLogo({
   variant = "dark",
   compact = false,
   href = "/",
+  onClick,
 }: LatansaLogoProps) {
+  const pathname = usePathname();
   const titleColor = variant === "light" ? "text-white" : "text-deep";
   const subColor = variant === "light" ? "text-lime" : "text-forest/85";
+
+  const handleClick = () => {
+    onClick?.();
+    if (href === "/" && pathname === "/") {
+      window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+    }
+  };
 
   const content = (
     <span className="inline-flex items-center gap-2.5 sm:gap-3 group">
@@ -74,8 +87,9 @@ export function LatansaLogo({
   return (
     <Link
       href={href}
+      onClick={handleClick}
       aria-label="Beranda PG-TK & Daycare Latansa Islamic School"
-      className="inline-flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald rounded-xl"
+      className="inline-flex items-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald rounded-xl"
     >
       {content}
     </Link>

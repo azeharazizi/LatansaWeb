@@ -1,4 +1,5 @@
 import { FileDown } from "lucide-react";
+import { BROCHURE_URL } from "@/data/school";
 import { ScrollReveal } from "./MotionPrimitives";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { BotanicalLeaf } from "./OrganicShapes";
@@ -52,12 +53,13 @@ export function AdmissionCTA() {
 
               <div className="shrink-0 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                 <a
-                  href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
-                  download="Brosur-SPMB-Latansa-2027-2028.pdf"
+                  href={BROCHURE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group inline-flex items-center justify-center gap-2 rounded-full border border-lime/65 bg-white/10 hover:bg-lime hover:text-deep px-5 py-3.5 text-sm sm:text-base font-bold text-white transition-all duration-200 hover:-translate-y-0.5"
                 >
                   <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
-                  <span>Unduh Brosur PDF</span>
+                  <span>Lihat Brosur PDF</span>
                 </a>
                 <WhatsAppButton
                   label="Hubungi Kami di WhatsApp"

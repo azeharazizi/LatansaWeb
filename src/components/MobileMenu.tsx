@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { X, ArrowRight, MapPin } from "lucide-react";
@@ -17,9 +17,13 @@ interface MobileMenuProps {
 
 export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
   const prefersReduced = useReducedMotion();
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     if (!isOpen) return;
+    previousFocusRef.current = document.activeElement as HTMLElement | null;
+    closeBtnRef.current?.focus();
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
@@ -28,6 +32,7 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
     return () => {
       document.body.style.overflow = "";
       window.removeEventListener("keydown", handleKey);
+      previousFocusRef.current?.focus();
     };
   }, [isOpen, onClose]);
 
@@ -56,14 +61,15 @@ export function MobileMenu({ isOpen, onClose, pathname }: MobileMenuProps) {
             <div>
               {/* Header inside drawer */}
               <div className="flex items-center justify-between px-5 h-16 border-b border-border-soft bg-white/80">
-                <LatansaLogo compact href="/" />
+                <LatansaLogo compact href="/" onClick={onClose} />
                 <button
+                  ref={closeBtnRef}
                   type="button"
                   onClick={onClose}
                   aria-label="Tutup menu"
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-mint-tint text-deep hover:bg-lime transition-colors"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-mint-tint text-deep hover:bg-lime transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"
                 >
-                  <X className="h-5 w-5" />
+                  <X className="h-5 w-5" aria-hidden="true" />
                 </button>
               </div>
 

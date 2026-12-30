@@ -35,12 +35,11 @@ export function ActivitiesArchiveClient() {
 
   return (
     <div className="space-y-8">
-      {/* Minimal Editorial Underline Filter Bar (No Pill Bubble Spam) */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-border-soft pb-3">
         <div
           role="tablist"
           aria-label="Filter kategori kegiatan"
-          className="flex items-center gap-5 sm:gap-7 overflow-x-auto pb-1 -mb-1"
+          className="no-scrollbar flex items-center gap-5 sm:gap-7 overflow-x-auto pb-1 -mb-1"
         >
           {ACTIVITY_CATEGORIES.map((category) => {
             const active = selectedCategory === category;
@@ -81,7 +80,24 @@ export function ActivitiesArchiveClient() {
         </a>
       </div>
 
-      {/* Photo-First Editorial Bento Gallery (No Generic Blog Cards or Corner Pills) */}
+      {/* Photo-first activity gallery */}
+      {filteredActivities.length === 0 ? (
+        <div className="rounded-[24px] bg-white border border-border-soft p-8 text-center space-y-3">
+          <p className="text-base font-bold text-deep">
+            Belum ada dokumentasi pada kategori ini.
+          </p>
+          <p className="text-sm text-charcoal/80">
+            Pilih kategori lain atau tampilkan semua dokumentasi kegiatan Latansa.
+          </p>
+          <button
+            type="button"
+            onClick={() => setSelectedCategory("Semua")}
+            className="inline-flex items-center justify-center rounded-full bg-forest hover:bg-deep px-5 py-2.5 text-sm font-bold text-white transition-colors"
+          >
+            Tampilkan Semua Kegiatan
+          </button>
+        </div>
+      ) : (
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 sm:gap-5">
         {filteredActivities.map((activity, idx) => {
           const isFeaturedLead = idx === 0 && filteredActivities.length >= 3;
@@ -148,8 +164,8 @@ export function ActivitiesArchiveClient() {
           );
         })}
       </div>
+      )}
 
-      {/* Fullscreen Lightbox */}
       <Lightbox
         items={filteredActivities}
         activeIndex={lightboxIndex}

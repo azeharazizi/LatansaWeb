@@ -40,8 +40,18 @@ export function LevelFeeDetailClient({ data }: { data: IsolatedFeePageData }) {
 
   if (accessState === "checking") {
     return (
-      <section className="min-h-[65vh] flex items-center justify-center bg-cream-sunlit px-4 py-20">
-        <div className="h-9 w-9 rounded-full border-4 border-sage border-t-forest animate-spin" />
+      <section
+        role="status"
+        aria-live="polite"
+        className="min-h-[65vh] flex flex-col items-center justify-center gap-3 bg-cream-sunlit px-4 py-20 text-center"
+      >
+        <div
+          aria-hidden="true"
+          className="h-9 w-9 rounded-full border-4 border-sage border-t-forest animate-spin"
+        />
+        <p className="text-sm font-semibold text-deep">
+          Memeriksa akses rincian biaya...
+        </p>
       </section>
     );
   }

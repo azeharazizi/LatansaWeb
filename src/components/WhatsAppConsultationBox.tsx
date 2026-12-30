@@ -148,10 +148,11 @@ export function WhatsAppConsultationBox() {
             <input
               id="parent-name"
               type="text"
+              autoComplete="name"
               value={parentName}
               onChange={(e) => setParentName(e.target.value)}
               placeholder="Contoh: Bunda Salsa"
-              className="w-full rounded-xl border border-border-soft bg-cream/60 px-4 py-2.5 text-sm text-deep placeholder:text-charcoal/45 focus:border-emerald focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald/20"
+              className="w-full rounded-xl border border-border-soft bg-cream/60 px-4 py-3 text-base text-deep placeholder:text-charcoal/55 focus:border-forest focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"
             />
           </div>
 
@@ -168,7 +169,7 @@ export function WhatsAppConsultationBox() {
               value={childAge}
               onChange={(e) => setChildAge(e.target.value)}
               placeholder="Contoh: 4,5 tahun"
-              className="w-full rounded-xl border border-border-soft bg-cream/60 px-4 py-2.5 text-sm text-deep placeholder:text-charcoal/45 focus:border-emerald focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald/20"
+              className="w-full rounded-xl border border-border-soft bg-cream/60 px-4 py-3 text-base text-deep placeholder:text-charcoal/55 focus:border-forest focus:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"
             />
           </div>
         </div>

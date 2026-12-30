@@ -22,9 +22,20 @@ export function Lightbox({
 }: LightboxProps) {
   const prefersReduced = useReducedMotion();
   const touchStartX = useRef<number | null>(null);
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
 
   const isOpen = activeIndex !== null && items[activeIndex] !== undefined;
   const activeItem = isOpen ? items[activeIndex] : null;
+
+  useEffect(() => {
+    if (!isOpen) return;
+    previousFocusRef.current = document.activeElement as HTMLElement | null;
+    closeBtnRef.current?.focus();
+    return () => {
+      previousFocusRef.current?.focus();
+    };
+  }, [isOpen]);
 
   const handlePrev = () => {
     if (activeIndex === null) return;
@@ -84,14 +95,14 @@ export function Lightbox({
             touchStartX.current = null;
           }}
         >
-          {/* Close Button */}
           <button
+            ref={closeBtnRef}
             type="button"
             onClick={onClose}
             aria-label="Tutup galeri"
-            className="fixed top-4 right-4 sm:top-6 sm:right-6 z-50 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white hover:bg-white/25 transition-colors backdrop-blur-xs"
+            className="fixed top-4 right-4 sm:top-6 sm:right-6 z-50 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white hover:bg-white/25 transition-colors backdrop-blur-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime"
           >
-            <X className="h-5 w-5" />
+            <X className="h-5 w-5" aria-hidden="true" />
           </button>
 
           {/* Modal Container */}
@@ -121,17 +132,17 @@ export function Lightbox({
                     type="button"
                     onClick={handlePrev}
                     aria-label="Kegiatan sebelumnya"
-                    className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-deep shadow-md hover:bg-lime transition-colors"
+                    className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-deep shadow-md hover:bg-lime transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"
                   >
-                    <ChevronLeft className="h-5 w-5" />
+                    <ChevronLeft className="h-5 w-5" aria-hidden="true" />
                   </button>
                   <button
                     type="button"
                     onClick={handleNext}
                     aria-label="Kegiatan berikutnya"
-                    className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-deep shadow-md hover:bg-lime transition-colors"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-deep shadow-md hover:bg-lime transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"
                   >
-                    <ChevronRight className="h-5 w-5" />
+                    <ChevronRight className="h-5 w-5" aria-hidden="true" />
                   </button>
                 </>
               )}

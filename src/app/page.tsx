@@ -22,13 +22,9 @@ export default function HomePage() {
 
   return (
     <>
-      {/* SECTION 1 & 2 — HERO + OVERLAPPING PROGRAM CARDS (Exact Mockup Composition) */}
       <HeroSection />
-
-      {/* SECTION 2B — KEGIATAN SERU DI LATANSA STRIP + SOFT LIME TRUST BAR (Exact Mockup Middle) */}
       <ActivitiesStripSection />
 
-      {/* SECTION 3 — WHY LATANSA? (Soft Sage & Cream Layered Backdrop) */}
       <section className="relative bg-sage-wash overflow-hidden">
         <SectionWave fill="#FFFDF3" flip className="-mt-0.5" />
         <SectionBackdrop variant="program" />
@@ -58,16 +54,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SECTION 4 — LEARNING EXPERIENCE (8 Featured Activities Bento) */}
       <LearningExperienceSection />
-
-      {/* SECTION 5 — ISLAMIC CHARACTER BUILDING */}
       <IslamicCharacterSection />
-
-      {/* SECTION 6 — PARENT INVOLVEMENT */}
       <ParentInvolvementSection />
 
-      {/* SECTION 7 — SCHOOL GALLERY */}
       <section className="relative py-16 sm:py-20 lg:py-24 bg-cream-sunlit overflow-hidden">
         <SectionBackdrop variant="gallery" />
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -94,13 +84,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SECTION 8 — TESTIMONIALS (Hidden until verified parent testimonials are available) */}
+      {/* Hidden until verified parent testimonials are available */}
       <TestimonialCarousel />
-
-      {/* SECTION 8B — INTERACTIVE AGE-TO-CLASS FINDER & BROSUR PDF */}
       <AgeClassFinder />
-
-      {/* SECTION 9 — ADMISSION CTA (Curved Forest Green Banner matching Mockup) */}
       <AdmissionCTA />
     </>
   );

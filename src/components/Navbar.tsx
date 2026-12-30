@@ -104,9 +104,10 @@ export function Navbar() {
                 onClick={() => setMobileOpen(true)}
                 aria-label="Buka menu navigasi"
                 aria-expanded={mobileOpen}
-                className="inline-flex lg:hidden h-10 w-10 items-center justify-center rounded-xl text-forest hover:bg-lime/60 transition-colors"
+                className="inline-flex lg:hidden min-h-11 items-center gap-1.5 rounded-xl border border-border-soft bg-mint-tint/70 px-3 text-forest hover:bg-lime/70 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"
               >
-                <Menu className="h-6 w-6 stroke-[2.2]" />
+                <Menu className="h-5 w-5 stroke-[2.2]" aria-hidden="true" />
+                <span className="text-xs font-bold">Menu</span>
               </button>
             </div>
           </div>

@@ -58,7 +58,7 @@ export function FaqAccordion({ items }: { items: FaqItem[] }) {
                       <p className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg bg-lime/70 px-2.5 py-1 text-xs font-semibold text-forest">
                         <Info className="h-3.5 w-3.5 shrink-0" />
                         <span>
-                          Menunggu konfirmasi detail resmi — konsultasikan langsung via WhatsApp
+                          Menunggu konfirmasi detail resmi, konsultasikan langsung via WhatsApp
                         </span>
                       </p>
                     )}

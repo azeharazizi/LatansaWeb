@@ -57,7 +57,7 @@ export const ACTIVITIES: ActivityItem[] = [
   },
   {
     id: "kids-cooking-class",
-    title: "Kids Cooking Class — Membuat Mini Pizza",
+    title: "Kids Cooking Class: Membuat Mini Pizza",
     dateLabel: "28 Agustus 2026",
     sortOrder: 2,
     category: "Creativity & Talent",
@@ -101,7 +101,7 @@ export const ACTIVITIES: ActivityItem[] = [
   },
   {
     id: "ramadhan-berkah-yatim",
-    title: "Ramadhan Berkah Lahir Batin — Berbagi & Santunan",
+    title: "Ramadhan Berkah Lahir Batin: Berbagi & Santunan",
     dateLabel: "Program Pesantren Ramadhan",
     sortOrder: 4,
     category: "Islamic Activities",
@@ -123,7 +123,7 @@ export const ACTIVITIES: ActivityItem[] = [
     sortOrder: 4,
     category: "School Events",
     shortDescription:
-      "Perayaan kelulusan siswa TK B yang meriah bersama Ayah, Bunda, dan guru — menampilkan keberanian anak tampil di panggung Pentas Seni.",
+      "Perayaan kelulusan siswa TK B yang meriah bersama Ayah, Bunda, dan guru, menampilkan keberanian anak tampil di panggung Pentas Seni.",
     fullCaption:
       "Rangkaian acara Pelepasan TK B dan Pentas Seni Akhirussanah PG-TK & Daycare Latansa Islamic School yang dihadiri langsung oleh orang tua. Menjadi momen haru dan bangga merayakan pertumbuhan keberanian, bakat seni, serta kesiapan anak melangkah ke Sekolah Dasar.",
     image: "/images/activities/pentas-seni-wisuda.jpg",
@@ -196,7 +196,7 @@ export const ACTIVITIES: ActivityItem[] = [
   },
   {
     id: "parents-day",
-    title: "Parents Day — Belajar Bersama Ayah (Profesi Apoteker)",
+    title: "Parents Day: Belajar Bersama Ayah (Profesi Apoteker)",
     dateLabel: "21 Mei 2026",
     sortOrder: 8,
     category: "Parent Involvement",
@@ -286,7 +286,7 @@ export const ACTIVITIES: ActivityItem[] = [
   },
   {
     id: "outdoor-fun-math",
-    title: "Outdoor Fun Math — Melatih Fokus dengan Penjumlahan",
+    title: "Outdoor Fun Math: Melatih Fokus dengan Penjumlahan",
     dateLabel: "11 Februari 2026",
     sortOrder: 13,
     category: "Thematic Learning",
@@ -320,7 +320,7 @@ export const ACTIVITIES: ActivityItem[] = [
   },
   {
     id: "isra-miraj",
-    title: "Peringatan Isra Mi'raj — Dongeng Dakwah Ceria",
+    title: "Peringatan Isra Mi'raj: Dongeng Dakwah Ceria",
     dateLabel: "12 Januari 2026",
     sortOrder: 15,
     category: "Islamic Activities",

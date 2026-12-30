@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { PROGRAMS } from "@/data/programs";
 import {
+  BROCHURE_URL,
   DAYCARE_SAMPLE_MENUS,
   SCHOOL_EXTRACURRICULARS,
 } from "@/data/school";
@@ -100,7 +101,7 @@ export function ProgramsExperienceClient() {
 
   return (
     <>
-      {/* 1. QUICK COMPARISON OVERVIEW STRIP (3 Distinct Visual Tones) */}
+      {/* Quick comparison overview strip */}
       <section className="relative bg-sage-wash pb-14 sm:pb-16 overflow-hidden">
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -178,7 +179,7 @@ export function ProgramsExperienceClient() {
         </div>
       </section>
 
-      {/* 2. PROGRAM 01 — DAYCARE (Rich Deep Forest Botanical Showcase Band) */}
+      {/* Daycare section */}
       <section
         id="daycare"
         className="relative scroll-mt-20 bg-forest text-white overflow-hidden"
@@ -324,7 +325,7 @@ export function ProgramsExperienceClient() {
         <SectionWave fill="#FFFDF4" />
       </section>
 
-      {/* 3. PROGRAM 02 — PLAYGROUP (Warm Sunlit Cream & Sage Editorial Asymmetric Band) */}
+      {/* Playgroup section */}
       <section
         id="playgroup"
         className="relative scroll-mt-20 py-16 sm:py-22 bg-cream-sunlit bg-botanical-dots overflow-hidden"
@@ -452,7 +453,7 @@ export function ProgramsExperienceClient() {
         </div>
       </section>
 
-      {/* 4. PROGRAM 03 — KINDERGARTEN TK A & TK B (Contrasted Editorial Split + Daily Timeline) */}
+      {/* Kindergarten TK A & TK B section */}
       <section
         id="kindergarten"
         className="relative scroll-mt-20 py-16 sm:py-22 bg-sage-wash overflow-hidden"
@@ -654,7 +655,7 @@ export function ProgramsExperienceClient() {
         </div>
       </section>
 
-      {/* 5. EXTRACURRICULARS & ENRICHMENT (Tailored Icons + Varied Color Rhythm) */}
+      {/* Extracurriculars and enrichment */}
       <section className="relative py-16 sm:py-20 bg-activities-bright overflow-hidden">
         <SectionBackdrop variant="activities" />
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-10">
@@ -670,12 +671,13 @@ export function ProgramsExperienceClient() {
             </div>
 
             <a
-              href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
-              download="Brosur-SPMB-Latansa-2027-2028.pdf"
+              href={BROCHURE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center justify-center gap-2 rounded-full bg-forest hover:bg-deep px-5 py-3 text-sm font-bold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5 shrink-0"
             >
               <FileDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
-              <span>Unduh Brosur Lengkap (PDF)</span>
+              <span>Lihat Brosur Lengkap (PDF)</span>
             </a>
           </div>
 

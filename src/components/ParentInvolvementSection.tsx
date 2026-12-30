@@ -14,7 +14,7 @@ export function ParentInvolvementSection() {
     },
     {
       title: "Guest Teacher",
-      desc: "Orang tua berbagi ilmu profesi secara langsung — seperti Ayah Salsa yang memperkenalkan profesi Apoteker sehingga anak-anak tak lagi takut minum obat.",
+      desc: "Orang tua berbagi ilmu profesi secara langsung, seperti Ayah Salsa yang memperkenalkan profesi Apoteker sehingga anak-anak tak lagi takut minum obat.",
       icon: Sparkles,
     },
     {
