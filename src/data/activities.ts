@@ -609,6 +609,150 @@ export const ACTIVITIES: ActivityItem[] = [
     instagramUrl: "https://www.instagram.com/latansaschool/",
     featuredOnHome: false,
   },
+  {
+    id: "yt-field-trip-kuntum-farmfield",
+    title: "Field Trip Tahunan ke Kuntum Farmfield",
+    dateLabel: "Video YouTube Resmi",
+    sortOrder: 28,
+    category: "Outing Class & Life Skills",
+    shortDescription:
+      "Dokumentasi keseruan Field Trip tahunan PG-TK & Daycare Latansa Islamic School bersama keluarga besar ke Kuntum Farmfield.",
+    fullCaption:
+      "Kegiatan tahunan Field Trip PG-TK & Daycare Latansa Islamic School Kemang Pratama Bekasi ke Kuntum Farmfield menghadirkan pengalaman belajar langsung di alam terbuka, berinteraksi dengan hewan ternak, dan mempererat kebersamaan siswa, guru, serta orang tua.",
+    highlights: [
+      "Belajar langsung di alam terbuka dan mengenal hewan serta tanaman",
+      "Mempererat kebersamaan siswa, guru, dan keluarga besar Latansa",
+      "Melatih kemandirian dan keberanian anak di lingkungan baru",
+    ],
+    image: "/images/activities/yt-field-trip-tahunan.jpg",
+    imageAlt:
+      "Foto bersama keluarga besar PG-TK dan Daycare Latansa Islamic School di Kuntum Farmfield",
+    aspectHint: "landscape",
+    instagramUrl: "https://www.youtube.com/@pg-tkdaycarelatansa",
+    videoEmbedUrl: "https://www.youtube.com/embed/vtIoTlyJUL0?rel=0",
+    videoUrl: "https://www.youtube.com/watch?v=vtIoTlyJUL0",
+    featuredOnHome: false,
+  },
+  {
+    id: "yt-keseruan-ayah-bunda",
+    title: "Keseruan Bersama Ayah & Bunda Latansa",
+    dateLabel: "Video YouTube Resmi",
+    sortOrder: 29,
+    category: "Parent Involvement",
+    shortDescription:
+      "Momen kebersamaan hangat penuh tawa antara Ayah, Bunda, guru, dan siswa PG-TK & Daycare Latansa Islamic School.",
+    fullCaption:
+      "Dokumentasi kebersamaan hangat Ayah dan Bunda bersama putra-putri di PG-TK & Daycare Latansa Islamic School Kemang Pratama Bekasi. Sinergi keluarga dan sekolah menciptakan lingkungan tumbuh kembang yang penuh dukungan.",
+    highlights: [
+      "Membangun kedekatan emosional antara anak, orang tua, dan sekolah",
+      "Suasana kekeluargaan yang hangat dan suportif",
+      "Kolaborasi aktif orang tua dalam momen spesial sekolah",
+    ],
+    image: "/images/activities/yt-keseruan-ayah-bunda.jpg",
+    imageAlt:
+      "Ayah, Bunda, dan siswa PG-TK serta Daycare Latansa melambaikan tangan ceria bersama",
+    aspectHint: "landscape",
+    instagramUrl: "https://www.youtube.com/@pg-tkdaycarelatansa",
+    videoEmbedUrl: "https://www.youtube.com/embed/vTnZFyB79Xg?rel=0",
+    videoUrl: "https://www.youtube.com/watch?v=vTnZFyB79Xg",
+    featuredOnHome: false,
+  },
+  {
+    id: "yt-mpls-day-1-2",
+    title: "MPLS Day 1 & Day 2: Pengenalan Lingkungan Sekolah",
+    dateLabel: "Video YouTube Resmi",
+    sortOrder: 30,
+    category: "School Events",
+    shortDescription:
+      "Keceriaan hari pertama dan kedua Masa Pengenalan Lingkungan Sekolah (MPLS) agar anak cepat nyaman dan akrab dengan guru serta teman baru.",
+    fullCaption:
+      "Masa Pengenalan Lingkungan Sekolah (MPLS) hari pertama dan kedua di Latansa dirancang ceria lewat permainan bola, perkenalan teman baru, dan pendekatan hangat dari para guru agar anak senang berangkat ke sekolah.",
+    highlights: [
+      "Adaptasi lingkungan sekolah yang ramah anak dan penuh keceriaan",
+      "Berkenalan dengan guru kelas serta teman-teman baru lewat bermain",
+      "Menumbuhkan rasa aman dan semangat berangkat ke sekolah",
+    ],
+    image: "/images/activities/yt-mpls-day-1-2.jpg",
+    imageAlt:
+      "Siswa baru Latansa tersenyum ceria memegang bola saat kegiatan MPLS Day 1 dan Day 2",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.youtube.com/@pg-tkdaycarelatansa",
+    videoEmbedUrl: "https://www.youtube.com/embed/b76oabfeJcc?rel=0",
+    videoUrl: "https://youtu.be/b76oabfeJcc",
+    featuredOnHome: false,
+  },
+  {
+    id: "yt-sensory-problem-solving",
+    title: "Bermain Sensori Air & Melatih Problem Solving",
+    dateLabel: "1 Agustus 2025",
+    sortOrder: 31,
+    category: "Thematic Learning",
+    shortDescription:
+      "Eksplorasi bermain sensori air di halaman sekolah untuk melatih keberanian mengambil keputusan dan kemampuan problem solving anak.",
+    fullCaption:
+      "Melalui aktivitas bermain sensori bersama di halaman sekolah, anak-anak belajar mengeksplorasi tekstur, berbagi mainan, mencoba solusi sendiri, serta melatih keberanian dalam menyelesaikan tantangan sederhana.",
+    highlights: [
+      "Stimulasi sensori dan koordinasi motorik halus di luar kelas",
+      "Melatih keberanian berpikir dan keterampilan problem solving anak",
+      "Belajar berbagi dan berinteraksi sosial bersama teman sekelas",
+    ],
+    image: "/images/activities/yt-1-agustus-2025.jpg",
+    imageAlt:
+      "Anak-anak Latansa bermain sensori air bersama di halaman sekolah",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.youtube.com/@pg-tkdaycarelatansa",
+    videoEmbedUrl: "https://www.youtube.com/embed/G97u1NdIqKs?rel=0",
+    videoUrl: "https://www.youtube.com/watch?v=G97u1NdIqKs",
+    featuredOnHome: false,
+  },
+  {
+    id: "yt-tarian-assalamualaikum",
+    title: "Pentas Seni: Tarian Assalamu'alaikum",
+    dateLabel: "Video YouTube Resmi",
+    sortOrder: 32,
+    category: "Creativity & Talent",
+    shortDescription:
+      "Penampilan anggun dan kompak siswi TK Latansa membawakan Tarian Assalamu'alaikum di panggung Graduation Party.",
+    fullCaption:
+      "Siswi TK Latansa tampil percaya diri di atas panggung Graduation Party membawakan Tarian Assalamu'alaikum dengan gerak kompak, busana muslim putih, dan senyum ceria di hadapan orang tua.",
+    highlights: [
+      "Melatih keberanian tampil di depan umum dan rasa percaya diri",
+      "Mengasah kekompakan gerak, irama, dan ekspresi seni Islami",
+      "Momen membanggakan bagi orang tua di acara kelulusan",
+    ],
+    image: "/images/activities/yt-tarian-assalamualaikum.jpg",
+    imageAlt:
+      "Siswi TK Latansa menampilkan Tarian Assalamu'alaikum di panggung Graduation Party",
+    aspectHint: "landscape",
+    instagramUrl: "https://www.youtube.com/@pg-tkdaycarelatansa",
+    videoEmbedUrl: "https://www.youtube.com/embed/n11nPoWXgjg?rel=0",
+    videoUrl: "https://www.youtube.com/watch?v=n11nPoWXgjg",
+    featuredOnHome: false,
+  },
+  {
+    id: "yt-penampilan-ibu",
+    title: "Pentas Seni: Persembahan Lagu Ibu",
+    dateLabel: "Video YouTube Resmi",
+    sortOrder: 33,
+    category: "School Events",
+    shortDescription:
+      "Persembahan menyentuh dan ceria dari siswa-siswi Latansa di panggung Graduation Party sebagai ungkapan sayang untuk Ibu.",
+    fullCaption:
+      "Siswa-siswi PG-TK Latansa tampil bersama di atas panggung Graduation Party membawakan persembahan khusus bertema Ibu dengan berbagai kostum kreatif yang mengharukan sekaligus membanggakan orang tua.",
+    highlights: [
+      "Menumbuhkan rasa cinta dan syukur anak kepada orang tua",
+      "Melatih keberanian tampil bersama di panggung acara sekolah",
+      "Momen haru dan kebanggaan bersama keluarga besar Latansa",
+    ],
+    image: "/images/activities/yt-penampilan-ibu.jpg",
+    imageAlt:
+      "Siswa-siswi Latansa tampil dengan kostum kreatif pada persembahan lagu Ibu di panggung Graduation Party",
+    aspectHint: "landscape",
+    instagramUrl: "https://www.youtube.com/@pg-tkdaycarelatansa",
+    videoEmbedUrl: "https://www.youtube.com/embed/Q7JPhtm_1XA?rel=0",
+    videoUrl: "https://www.youtube.com/watch?v=Q7JPhtm_1XA",
+    featuredOnHome: false,
+  },
 ];
 
 export const HOME_FEATURED_ACTIVITIES = ACTIVITIES.filter((a) => a.featuredOnHome);
