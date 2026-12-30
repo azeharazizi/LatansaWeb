@@ -753,6 +753,78 @@ export const ACTIVITIES: ActivityItem[] = [
     videoUrl: "https://www.youtube.com/watch?v=Q7JPhtm_1XA",
     featuredOnHome: false,
   },
+  {
+    id: "yt-short-mengaji-alquran",
+    title: "Pembiasaan Mengaji & Cinta Al-Qur'an Sejak Dini",
+    dateLabel: "Video YouTube Shorts",
+    sortOrder: 34,
+    category: "Islamic Activities",
+    shortDescription:
+      "Siswa Latansa berseragam kotak ungu khusyuk membaca Al-Qur'an untuk menumbuhkan kecintaan kepada Al-Qur'an sejak usia prasekolah.",
+    fullCaption:
+      "Melalui pembiasaan mengaji Iqro, Tilawati, dan membaca Al-Qur'an setiap hari, PG-TK & Daycare Latansa Islamic School menumbuhkan rasa cinta anak kepada Al-Qur'an dalam suasana belajar yang tenang dan hangat.",
+    highlights: [
+      "Pembiasaan membaca Al-Qur'an dan Iqro secara rutin di kelas",
+      "Menumbuhkan rasa cinta kepada Al-Qur'an dan ketenangan fokus anak",
+      "Dibimbing guru dengan pendekatan lembut dan sabar",
+    ],
+    image: "/images/activities/yt-short-vwLPmmiyJOA.jpg",
+    imageAlt:
+      "Siswa TK Latansa berseragam kotak ungu membaca Al-Qur'an dengan khusyuk di kelas",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.youtube.com/shorts/vwLPmmiyJOA",
+    videoEmbedUrl: "https://www.youtube.com/embed/vwLPmmiyJOA?rel=0",
+    videoUrl: "https://youtube.com/shorts/vwLPmmiyJOA",
+    featuredOnHome: false,
+  },
+  {
+    id: "yt-short-roleplay-makan-sahur",
+    title: "Bermain Peran Ramadhan: Praktik Makan Sahur",
+    dateLabel: "Video YouTube Shorts",
+    sortOrder: 35,
+    category: "Islamic Activities",
+    shortDescription:
+      "Siswi Latansa mempraktikkan kegiatan makan sahur lewat bermain peran agar mengenal suasana ibadah puasa Ramadhan dengan gembira.",
+    fullCaption:
+      "Mengenalkan ibadah bulan suci Ramadhan kepada anak usia dini dilakukan lewat bermain peran seperti praktik makan sahur bersama teman sekelas sehingga anak memahami rutinitas Ramadhan secara menyenangkan.",
+    highlights: [
+      "Pengenalan ibadah dan suasana bulan suci Ramadhan lewat bermain peran",
+      "Melatih adab makan dan berdoa sebelum makan sahur",
+      "Menumbuhkan semangat menyambut Ramadhan sejak usia dini",
+    ],
+    image: "/images/activities/yt-short-OOt_bIDHopI.jpg",
+    imageAlt:
+      "Siswi Latansa bermain peran praktik makan sahur di ruang kelas",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.youtube.com/shorts/OOt_bIDHopI",
+    videoEmbedUrl: "https://www.youtube.com/embed/OOt_bIDHopI?rel=0",
+    videoUrl: "https://youtube.com/shorts/OOt_bIDHopI",
+    featuredOnHome: false,
+  },
+  {
+    id: "yt-short-praktik-eksperimen-kelas",
+    title: "Praktik Meracik & Eksperimen Sederhana di Kelas",
+    dateLabel: "Video YouTube Shorts",
+    sortOrder: 36,
+    category: "Thematic Learning",
+    shortDescription:
+      "Siswi Latansa berseragam olahraga hijau antusias mencoba praktik mencampur bahan dan bereksperimen bersama di meja kelas.",
+    fullCaption:
+      "Kegiatan praktik langsung di meja kelas mengajak anak mengamati, menuang, mengaduk, dan bekerja sama bersama teman sekelompok untuk melatih rasa ingin tahu serta koordinasi tangan.",
+    highlights: [
+      "Belajar lewat praktik langsung dan pengamatan bersama teman sekelompok",
+      "Melatih koordinasi tangan saat menuang dan mengaduk bahan",
+      "Menumbuhkan rasa ingin tahu dan keberanian mencoba hal baru",
+    ],
+    image: "/images/activities/yt-short-RdZ1GMP6KTI.jpg",
+    imageAlt:
+      "Siswi Latansa berseragam olahraga hijau melakukan praktik eksperimen sederhana bersama di meja kelas",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.youtube.com/shorts/RdZ1GMP6KTI",
+    videoEmbedUrl: "https://www.youtube.com/embed/RdZ1GMP6KTI?rel=0",
+    videoUrl: "https://youtube.com/shorts/RdZ1GMP6KTI",
+    featuredOnHome: false,
+  },
 ];
 
 export const HOME_FEATURED_ACTIVITIES = ACTIVITIES.filter((a) => a.featuredOnHome);
