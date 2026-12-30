@@ -31,6 +31,7 @@ export interface ActivityItem {
   instagramUrl: string;
   videoEmbedUrl?: string;
   videoUrl?: string;
+  isHighlightVideo?: boolean;
   featuredOnHome?: boolean;
 }
 
@@ -823,6 +824,222 @@ export const ACTIVITIES: ActivityItem[] = [
     instagramUrl: "https://www.youtube.com/shorts/RdZ1GMP6KTI",
     videoEmbedUrl: "https://www.youtube.com/embed/RdZ1GMP6KTI?rel=0",
     videoUrl: "https://youtube.com/shorts/RdZ1GMP6KTI",
+    featuredOnHome: false,
+  },
+  {
+    id: "vid-terbaru-bluplaza-bersama",
+    title: "Keluarga Besar Latansa di Pentas Seni & Pelepasan TK B Blu Plaza",
+    dateLabel: "Video Terbaru • Highlight",
+    sortOrder: 37,
+    category: "School Events",
+    shortDescription:
+      "Kemeriahan kebersamaan seluruh siswa, guru, dan orang tua di panggung Pentas Seni & Pelepasan TK B PG-TK & Daycare Latansa di Blu Plaza.",
+    fullCaption:
+      "Dokumentasi momen puncak Pentas Seni & Pelepasan TK B PG-TK & Daycare Latansa Islamic School di Blu Plaza. Seluruh keluarga besar Latansa berkumpul merayakan keberanian dan pencapaian putra-putri tercinta.",
+    highlights: [
+      "Momen kebersamaan siswa, guru, dan orang tua di panggung utama Blu Plaza",
+      "Perayaan kelulusan TK B yang meriah, hangat, dan berkesan",
+      "Menumbuhkan rasa bangga dan kenangan indah masa prasekolah",
+    ],
+    image: "/images/activities/vid-terbaru-bluplaza-bersama.jpg",
+    imageAlt:
+      "Foto dan yel-yel bersama keluarga besar PG-TK dan Daycare Latansa di panggung Pentas Seni Blu Plaza",
+    aspectHint: "landscape",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1_OfiH3ooDQ5huSnoOjOpyzyAZBxaAvnB/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1_OfiH3ooDQ5huSnoOjOpyzyAZBxaAvnB/view?usp=sharing",
+    isHighlightVideo: true,
+    featuredOnHome: false,
+  },
+  {
+    id: "vid-terbaru-edu-train-lrt",
+    title: "Edu Train LRT: Anak TK Naik Kereta Api Belajar Apa?",
+    dateLabel: "Video Terbaru • Highlight",
+    sortOrder: 38,
+    category: "Outing Class & Life Skills",
+    shortDescription:
+      "Keceriaan siswa Latansa berseragam olahraga hijau naik LRT bersama guru untuk belajar antre tertib dan mengenal transportasi publik.",
+    fullCaption:
+      "Melalui perjalanan Edu Train naik LRT bersama teman sekelas, anak-anak belajar disiplin antre, menjaga ketertiban di dalam gerbong kereta, serta mengenal transportasi publik modern secara langsung.",
+    highlights: [
+      "Belajar antre tertib dan aturan keselamatan di ruang publik",
+      "Pengalaman naik kereta LRT penuh keceriaan bersama teman dan guru",
+      "Melatih kemandirian dan keberanian anak di luar lingkungan kelas",
+    ],
+    image: "/images/activities/vid-terbaru-edu-train-lrt.jpg",
+    imageAlt:
+      "Siswa-siswi TK Latansa tersenyum ceria duduk bersama di dalam gerbong kereta LRT",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1nbmdx9a9FSSXi5IMMRuOuM77MnJY7KO4/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1nbmdx9a9FSSXi5IMMRuOuM77MnJY7KO4/view?usp=sharing",
+    isHighlightVideo: true,
+    featuredOnHome: false,
+  },
+  {
+    id: "vid-terbaru-bluplaza-pentas",
+    title: "Pentas Seni & Pelepasan TK B Tema Bawah Laut di Blu Plaza",
+    dateLabel: "Video Terbaru • Highlight",
+    sortOrder: 39,
+    category: "Creativity & Talent",
+    shortDescription:
+      "Penampilan menggemaskan siswa-siswi Latansa berkostum tema bawah laut di atas panggung megah Event at Blu Plaza.",
+    fullCaption:
+      "Siswa-siswi PG-TK Latansa tampil berani dan kompak membawakan pertunjukan seni bertema bawah laut di panggung Blu Plaza di hadapan ratusan tamu dan orang tua.",
+    highlights: [
+      "Keberanian tampil di panggung besar dengan kostum kreatif",
+      "Melatih kekompakan gerak, irama, dan kepercayaan diri anak",
+      "Apresiasi langsung dari Ayah, Bunda, dan keluarga besar",
+    ],
+    image: "/images/activities/vid-terbaru-bluplaza-pentas.jpg",
+    imageAlt:
+      "Siswa Latansa tampil dengan kostum tema bawah laut di panggung Pentas Seni Blu Plaza",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/14fNyOG8P8WS6Ch2ThylKoelJZ8ymthPn/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/14fNyOG8P8WS6Ch2ThylKoelJZ8ymthPn/view?usp=sharing",
+    isHighlightVideo: true,
+    featuredOnHome: false,
+  },
+  {
+    id: "vid-terbaru-manasik-haji",
+    title: "Manasik Haji Cilik: Semangat Praktik Ibadah di Lapangan Terbuka",
+    dateLabel: "Video Terbaru • Highlight",
+    sortOrder: 40,
+    category: "Islamic Activities",
+    shortDescription:
+      "Dokumentasi terbaru kegiatan Manasik Haji Cilik PG-TK Latansa mengenakan pakaian ihram dengan penuh semangat dan kekompakan.",
+    fullCaption:
+      "Mengenakan pakaian ihram putih dan payung pelindung, anak-anak Latansa mengikuti rangkaian praktik Manasik Haji Cilik secara visual untuk menanamkan cinta ibadah sejak usia dini.",
+    highlights: [
+      "Mengenal rangkaian ibadah haji melalui praktik langsung",
+      "Melatih ketertiban barisan, kesabaran, dan kebersamaan",
+      "Menumbuhkan kecintaan anak pada rukun Islam kelima",
+    ],
+    image: "/images/activities/vid-terbaru-manasik.jpg",
+    imageAlt:
+      "Siswa Latansa mengenakan pakaian ihram putih saat kegiatan Manasik Haji Cilik",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/17vK_nFZo78BAdx42Zx2OKHdXOWHsEuon/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/17vK_nFZo78BAdx42Zx2OKHdXOWHsEuon/view?usp=sharing",
+    isHighlightVideo: true,
+    featuredOnHome: false,
+  },
+  {
+    id: "vid-terbaru-market-day-nusantara-1",
+    title: "Market Day Nusantara: Jajanan Tradisional & Budaya Daerah",
+    dateLabel: "Video Terbaru • Highlight",
+    sortOrder: 41,
+    category: "Thematic Learning",
+    shortDescription:
+      "Mengenakan busana daerah Nusantara, siswa mengenalkan jajanan tradisional seperti Kue Lupis, Bika Ambon, dan Pempek di Market Day.",
+    fullCaption:
+      "Market Day bertema Nusantara memadukan pengenalan budaya daerah (busana adat & dekorasi Ondel-ondel) dengan latihan kewirausahaan dini lewat stan jajanan tradisional Nusantara.",
+    highlights: [
+      "Mengenal kekayaan budaya dan kuliner tradisional Nusantara",
+      "Melatih keberanian berbicara dan berhitung transaksi sederhana",
+      "Membangun rasa bangga terhadap warisan budaya Indonesia",
+    ],
+    image: "/images/activities/vid-terbaru-market-nusantara-1.jpg",
+    imageAlt:
+      "Suasana Market Day Nusantara Latansa dengan busana adat dan dekorasi Ondel-ondel",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1BoNQ-w1m5tdqhTfQswTT7ldu8BM7h0mn/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1BoNQ-w1m5tdqhTfQswTT7ldu8BM7h0mn/view?usp=sharing",
+    isHighlightVideo: true,
+    featuredOnHome: false,
+  },
+  {
+    id: "vid-terbaru-market-day-nusantara-2",
+    title: "Market Day Nusantara: Aksi Penjual & Pembeli Cilik",
+    dateLabel: "Video Terbaru • Highlight",
+    sortOrder: 42,
+    category: "Thematic Learning",
+    shortDescription:
+      "Keseruan siswa Latansa melayani pembeli di stan Market Day Nusantara dengan percaya diri dan santun.",
+    fullCaption:
+      "Anak-anak bergantian menjaga stan jualan, menyapa teman yang datang membeli, serta menghitung harga jajanan dengan pendampingan hangat dari guru.",
+    highlights: [
+      "Melatih komunikasi santun dan interaksi sosial antar siswa",
+      "Praktik berhitung konkret lewat permainan jual beli",
+      "Menumbuhkan jiwa mandiri dan kerja sama tim",
+    ],
+    image: "/images/activities/vid-terbaru-market-nusantara-2.jpg",
+    imageAlt:
+      "Siswa Latansa berbusana tradisional melayani transaksi di stan Market Day Nusantara",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1qLTusJEmQvW1ZAOLtBnIRdfVumACatxj/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1qLTusJEmQvW1ZAOLtBnIRdfVumACatxj/view?usp=sharing",
+    isHighlightVideo: true,
+    featuredOnHome: false,
+  },
+  {
+    id: "vid-terbaru-bluplaza-bunga",
+    title: "Momen Haru Memberikan Bunga untuk Orang Tua di Blu Plaza",
+    dateLabel: "Video Terbaru • Highlight",
+    sortOrder: 43,
+    category: "Parent Involvement",
+    shortDescription:
+      "Momen hangat saat siswa-siswi Latansa berlari memeluk dan menyerahkan bunga kepada Ayah dan Bunda di acara Pentas Seni Blu Plaza.",
+    fullCaption:
+      "Salah satu momen paling menyentuh pada acara Pelepasan TK B di Blu Plaza adalah saat anak-anak menghampiri Ayah dan Bunda untuk memberikan bunga sebagai ungkapan terima kasih dan kasih sayang.",
+    highlights: [
+      "Menanamkan adab berbakti dan rasa sayang kepada orang tua",
+      "Momen emosional penuh kehangatan bersama keluarga",
+      "Mempererat kedekatan antara rumah dan sekolah",
+    ],
+    image: "/images/activities/vid-terbaru-bluplaza-bunga.jpg",
+    imageAlt:
+      "Siswa Latansa memberikan bunga kepada orang tua pada acara Pentas Seni di Blu Plaza",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/1QjR4sf_2g3JKwa5MMxP7acMHPOdQymn5/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/1QjR4sf_2g3JKwa5MMxP7acMHPOdQymn5/view?usp=sharing",
+    isHighlightVideo: true,
+    featuredOnHome: false,
+  },
+  {
+    id: "vid-terbaru-pentas-tari",
+    title: "Pentas Seni: Penampilan Tari & Gerak Kompak Siswa Latansa",
+    dateLabel: "Video Terbaru • Highlight",
+    sortOrder: 44,
+    category: "Creativity & Talent",
+    shortDescription:
+      "Siswa-siswi Latansa tampil kompak menari bersama di atas panggung dengan kostum merah, hitam, dan putih yang ceria.",
+    fullCaption:
+      "Melalui latihan ekstrakurikuler menari dan seni gerak, siswa Latansa tampil penuh semangat dan kompak di atas panggung acara sekolah.",
+    highlights: [
+      "Mengasah koordinasi gerak, irama musik, dan kekompakan tim",
+      "Melatih keberanian tampil di depan orang banyak",
+      "Menyalurkan bakat seni sejak usia prasekolah",
+    ],
+    image: "/images/activities/vid-terbaru-pentas-tari.jpg",
+    imageAlt:
+      "Siswa-siswi Latansa tampil menari kompak di atas panggung dengan kostum warna-warni",
+    aspectHint: "portrait",
+    instagramUrl: "https://www.instagram.com/latansaschool/",
+    videoEmbedUrl:
+      "https://drive.google.com/file/d/18x36rdVccVVQ8emGOndvOAFSfeOSU34i/preview",
+    videoUrl:
+      "https://drive.google.com/file/d/18x36rdVccVVQ8emGOndvOAFSfeOSU34i/view?usp=sharing",
+    isHighlightVideo: true,
     featuredOnHome: false,
   },
 ];

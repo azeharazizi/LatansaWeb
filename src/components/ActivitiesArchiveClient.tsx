@@ -178,9 +178,9 @@ export function ActivitiesArchiveClient() {
 
   const allVideos = ACTIVITIES.filter((item) => Boolean(item.videoEmbedUrl)).sort(
     (a, b) => {
-      const aYt = a.videoEmbedUrl?.includes("youtube.com") ? 0 : 1;
-      const bYt = b.videoEmbedUrl?.includes("youtube.com") ? 0 : 1;
-      return aYt - bYt;
+      const aRank = a.isHighlightVideo ? 0 : a.videoEmbedUrl?.includes("youtube.com") ? 1 : 2;
+      const bRank = b.isHighlightVideo ? 0 : b.videoEmbedUrl?.includes("youtube.com") ? 1 : 2;
+      return aRank - bRank;
     }
   );
   const allPhotos = ACTIVITIES.filter((item) => !item.videoEmbedUrl);

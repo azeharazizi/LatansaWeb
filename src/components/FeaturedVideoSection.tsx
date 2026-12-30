@@ -9,7 +9,9 @@ import { SectionBackdrop } from "./SectionBackdrop";
 
 interface FeaturedVideoItem {
   id: string;
-  youtubeId: string;
+  embedUrl: string;
+  watchUrl: string;
+  isYouTube?: boolean;
   tabLabel: string;
   eyebrow: string;
   title: string;
@@ -21,8 +23,74 @@ interface FeaturedVideoItem {
 
 const FEATURED_VIDEOS: FeaturedVideoItem[] = [
   {
+    id: "bluplaza-terbaru",
+    embedUrl:
+      "https://drive.google.com/file/d/1_OfiH3ooDQ5huSnoOjOpyzyAZBxaAvnB/preview",
+    watchUrl:
+      "https://drive.google.com/file/d/1_OfiH3ooDQ5huSnoOjOpyzyAZBxaAvnB/view?usp=sharing",
+    tabLabel: "Pentas Seni Blu Plaza",
+    eyebrow: "Video Terbaru • Highlight",
+    title: "Pentas Seni & Pelepasan TK B PG-TK & Daycare Latansa",
+    subtitle: "Event at Blu Plaza • Dokumentasi Terbaru Latansa",
+    description:
+      "Saksikan kemeriahan panggung Pentas Seni dan Pelepasan TK B bersama seluruh siswa, guru, serta Ayah dan Bunda keluarga besar Latansa Islamic School.",
+    poster: "/images/activities/vid-terbaru-bluplaza-bersama.jpg",
+    posterAlt:
+      "Foto dan yel-yel bersama keluarga besar PG-TK dan Daycare Latansa di panggung Pentas Seni Blu Plaza",
+  },
+  {
+    id: "edu-train-terbaru",
+    embedUrl:
+      "https://drive.google.com/file/d/1nbmdx9a9FSSXi5IMMRuOuM77MnJY7KO4/preview",
+    watchUrl:
+      "https://drive.google.com/file/d/1nbmdx9a9FSSXi5IMMRuOuM77MnJY7KO4/view?usp=sharing",
+    tabLabel: "Edu Train LRT",
+    eyebrow: "Video Terbaru • Outing Class",
+    title: "Edu Train LRT: Anak TK Naik Kereta Api Belajar Apa?",
+    subtitle: "Outing Class • Dokumentasi Terbaru Latansa",
+    description:
+      "Keceriaan siswa Latansa naik kereta LRT bersama guru untuk belajar antre tertib, disiplin di ruang publik, dan mengenal transportasi modern.",
+    poster: "/images/activities/vid-terbaru-edu-train-lrt.jpg",
+    posterAlt:
+      "Siswa-siswi TK Latansa tersenyum ceria duduk bersama di dalam gerbong kereta LRT",
+  },
+  {
+    id: "manasik-terbaru",
+    embedUrl:
+      "https://drive.google.com/file/d/17vK_nFZo78BAdx42Zx2OKHdXOWHsEuon/preview",
+    watchUrl:
+      "https://drive.google.com/file/d/17vK_nFZo78BAdx42Zx2OKHdXOWHsEuon/view?usp=sharing",
+    tabLabel: "Manasik Haji Cilik",
+    eyebrow: "Video Terbaru • Karakter Islami",
+    title: "Manasik Haji Cilik PG-TK Latansa Islamic School",
+    subtitle: "Agenda Islami • Dokumentasi Terbaru Latansa",
+    description:
+      "Semangat siswa Latansa mengenakan pakaian ihram mempraktikkan rangkaian ibadah haji secara visual bersama teman dan guru pendamping.",
+    poster: "/images/activities/vid-terbaru-manasik.jpg",
+    posterAlt:
+      "Siswa Latansa mengenakan pakaian ihram putih saat kegiatan Manasik Haji Cilik",
+  },
+  {
+    id: "market-day-terbaru",
+    embedUrl:
+      "https://drive.google.com/file/d/1BoNQ-w1m5tdqhTfQswTT7ldu8BM7h0mn/preview",
+    watchUrl:
+      "https://drive.google.com/file/d/1BoNQ-w1m5tdqhTfQswTT7ldu8BM7h0mn/view?usp=sharing",
+    tabLabel: "Market Day Nusantara",
+    eyebrow: "Video Terbaru • Tematik",
+    title: "Market Day Nusantara: Jajanan Tradisional & Budaya Daerah",
+    subtitle: "Tematik & Numerasi • Dokumentasi Terbaru Latansa",
+    description:
+      "Mengenakan busana adat Nusantara, siswa belajar berhitung transaksi sederhana sekaligus mengenal jajanan tradisional Indonesia.",
+    poster: "/images/activities/vid-terbaru-market-nusantara-1.jpg",
+    posterAlt:
+      "Suasana Market Day Nusantara Latansa dengan busana adat dan dekorasi Ondel-ondel",
+  },
+  {
     id: "field-trip",
-    youtubeId: "vtIoTlyJUL0",
+    embedUrl: "https://www.youtube.com/embed/vtIoTlyJUL0?autoplay=1&rel=0",
+    watchUrl: "https://www.youtube.com/watch?v=vtIoTlyJUL0",
+    isYouTube: true,
     tabLabel: "Field Trip Tahunan",
     eyebrow: "Cerita dalam Video",
     title: "Kegiatan Tahunan Field Trip PG-TK & Daycare Latansa",
@@ -33,32 +101,6 @@ const FEATURED_VIDEOS: FeaturedVideoItem[] = [
     posterAlt:
       "Foto bersama keluarga besar PG-TK dan Daycare Latansa Islamic School di Kuntum Farmfield",
   },
-  {
-    id: "ayah-bunda",
-    youtubeId: "vTnZFyB79Xg",
-    tabLabel: "Bersama Ayah & Bunda",
-    eyebrow: "Kebersamaan Keluarga",
-    title: "Keseruan Bersama Ayah & Bunda Latansa Islamic School",
-    subtitle: "Family Moment • Kanal Resmi @pg-tkdaycarelatansa",
-    description:
-      "Kehangatan kolaborasi antara keluarga dan sekolah dalam menemani langkah tumbuh kembang putra-putri di PG-TK & Daycare Latansa.",
-    poster: "/images/activities/yt-keseruan-ayah-bunda.jpg",
-    posterAlt:
-      "Ayah, Bunda, dan siswa PG-TK serta Daycare Latansa melambaikan tangan ceria bersama",
-  },
-  {
-    id: "tarian-assalamualaikum",
-    youtubeId: "n11nPoWXgjg",
-    tabLabel: "Pentas Seni",
-    eyebrow: "Kreativitas & Kepercayaan Diri",
-    title: "Penampilan Tarian Assalamu'alaikum di Graduation Party",
-    subtitle: "Pentas Seni • Kanal Resmi @pg-tkdaycarelatansa",
-    description:
-      "Keberanian dan kekompakan siswi TK Latansa tampil percaya diri membawakan tarian Islami di hadapan orang tua dan tamu undangan.",
-    poster: "/images/activities/yt-tarian-assalamualaikum.jpg",
-    posterAlt:
-      "Siswi TK Latansa menampilkan Tarian Assalamu'alaikum di panggung Graduation Party",
-  },
 ];
 
 export function FeaturedVideoSection() {
@@ -67,8 +109,8 @@ export function FeaturedVideoSection() {
 
   const current =
     FEATURED_VIDEOS.find((v) => v.id === activeId) ?? FEATURED_VIDEOS[0];
-  const watchUrl = `https://www.youtube.com/watch?v=${current.youtubeId}`;
-  const embedUrl = `https://www.youtube.com/embed/${current.youtubeId}?autoplay=1&rel=0`;
+  const watchUrl = current.watchUrl;
+  const embedUrl = current.embedUrl;
 
   const handleSelectVideo = (id: string) => {
     setActiveId(id);
@@ -135,10 +177,10 @@ export function FeaturedVideoSection() {
             <div className="relative aspect-video w-full overflow-hidden rounded-[18px] sm:rounded-[22px] bg-deep">
               {isPlaying ? (
                 <iframe
-                  key={current.youtubeId}
+                  key={current.id}
                   src={embedUrl}
                   title={current.title}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
                   referrerPolicy="strict-origin-when-cross-origin"
                   allowFullScreen
                   className="absolute inset-0 h-full w-full border-0"
@@ -177,21 +219,27 @@ export function FeaturedVideoSection() {
                         {current.title}
                       </p>
                       <p className="truncate text-[11px] sm:text-xs text-white/85">
-                        Latansaschool Official YouTube
+                        {current.isYouTube
+                          ? "Latansaschool Official YouTube"
+                          : "Dokumentasi Video Terbaru Latansa"}
                       </p>
                     </div>
                   </div>
 
                   {/* Centered Iconic Play Button */}
                   <div className="absolute inset-0 flex items-center justify-center">
-                    <span className="inline-flex h-14 w-20 sm:h-16 sm:w-24 items-center justify-center rounded-2xl bg-[#FF0000]/92 text-white shadow-2xl transition-transform duration-200 group-hover:scale-110 group-active:scale-95">
+                    <span
+                      className={`inline-flex h-14 w-20 sm:h-16 sm:w-24 items-center justify-center rounded-2xl text-white shadow-2xl transition-transform duration-200 group-hover:scale-110 group-active:scale-95 ${
+                        current.isYouTube ? "bg-[#FF0000]/92" : "bg-forest/95"
+                      }`}
+                    >
                       <Play className="h-7 w-7 sm:h-8 sm:w-8 fill-white ml-1" aria-hidden="true" />
                     </span>
                   </div>
 
-                  {/* Bottom-Right Watch on YouTube Badge */}
+                  {/* Bottom-Right Platform Badge */}
                   <div className="absolute bottom-3 right-3 sm:bottom-4 sm:right-4 rounded-lg bg-black/75 px-3 py-1.5 text-[11px] sm:text-xs font-bold text-white backdrop-blur-xs">
-                    Tonton di YouTube
+                    {current.isYouTube ? "Tonton di YouTube" : "Putar Video"}
                   </div>
                 </button>
               )}
