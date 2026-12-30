@@ -39,30 +39,38 @@ const DAILY_TIMELINES = {
     label: "Playgroup (Sen, Rab, Jum)",
     steps: [
       { time: "07.10 – 08.00", title: "Kedatangan, Absen Pagi & Iqro", desc: "Motivasi menulis nama sendiri & mengenal huruf hijaiyah." },
-      { time: "08.00 – 08.15", title: "Bermain Outdoor", desc: "Penyaluran energi & koordinasi motorik kasar sebelum belajar." },
-      { time: "08.15 – 09.20", title: "Doa Bersama, Sholat Dhuha & Murojaah", desc: "Ikrar, bernyanyi ceria, dan pembiasaan ibadah pagi." },
-      { time: "09.20 – 10.00", title: "Kegiatan Inti & Toilet Training", desc: "Karya seni, motorik halus, bermain imajinatif & proyek tema." },
-      { time: "10.00 – 10.30", title: "Snack Time, Gosok Gigi & Doa Pulang", desc: "Cuci tangan, makan bekal sehat, sharing hari ini & menyiram tanaman." },
+      { time: "08.00 – 08.15", title: "Bermain Outdoor", desc: "Koordinasi motorik kasar & penyaluran energi agar fokus belajar." },
+      { time: "08.15 – 08.35", title: "Doa Bersama, Ikrar & Bernyanyi", desc: "Membiasakan anak berdoa, berbaris rapi, dan bernyanyi ceria." },
+      { time: "08.35 – 09.20", title: "Pembiasaan Ibadah", desc: "Sholat Dhuha berjamaah dan murojaah surat pendek." },
+      { time: "09.20 – 10.00", title: "Kegiatan Inti & Toilet Training", desc: "Karya seni, berpikir imajinatif, dan melenturkan jari-jari tangan." },
+      { time: "10.00 – 10.20", title: "Snack Time", desc: "Cuci tangan, berdoa sebelum dan sesudah makan, serta gosok gigi." },
+      { time: "10.20 – 10.30", title: "Doa Pulang", desc: "Sharing kegiatan hari ini, berdoa, kuis ceria, dan menyiram tanaman." },
     ],
   },
   tka: {
     label: "Kindergarten TK A",
     steps: [
-      { time: "07.10 – 08.20", title: "Kedatangan, Iqro & Bermain Bebas", desc: "Absen pagi, literasi awal, huruf hijaiyah & bermain terarah." },
-      { time: "08.20 – 09.00", title: "Doa, Upacara (Senin) & Sholat Dhuha", desc: "Baris-berbaris, ikrar, Sholat Dhuha & murojaah surat pendek." },
-      { time: "09.00 – 10.00", title: "Kegiatan Inti I & Ekstrakurikuler", desc: "Proyek tematik, praktik langsung, Drumband / Angklung." },
-      { time: "10.00 – 10.45", title: "Snack Time, Komputer Kids & English Day", desc: "Bekal sehat, gosok gigi, pengenalan komputer & Bahasa Inggris." },
-      { time: "10.45 – 11.00", title: "Literasi Membaca & Doa Pulang", desc: "Refleksi belajar, kuis ceria & merawat tanaman sekolah." },
+      { time: "07.10 – 08.00", title: "Kedatangan, Iqro & Literasi", desc: "Absen pagi menulis nama sendiri, huruf hijaiyah & literasi membaca." },
+      { time: "08.00 – 08.20", title: "Bermain Bebas", desc: "Menyalurkan keinginan bermain agar lebih fokus saat belajar." },
+      { time: "08.20 – 08.30", title: "Doa, Berbaris & Upacara", desc: "Doa bersama, ikrar, bernyanyi, dan Upacara Bendera setiap Senin." },
+      { time: "08.30 – 09.00", title: "Pembiasaan Ibadah", desc: "Sholat Dhuha dan murojaah hafalan surat pendek." },
+      { time: "09.00 – 10.00", title: "Kegiatan Inti I & Ekskul", desc: "Karya seni, alat peraga, praktik langsung, Drumband & Angklung." },
+      { time: "10.00 – 10.20", title: "Snack Time", desc: "Cuci tangan, berdoa sebelum & sesudah makan, serta gosok gigi." },
+      { time: "10.20 – 10.45", title: "Komputer Kids & English Day", desc: "Pengenalan komputer anak, modul baca, dan berhitung." },
+      { time: "10.45 – 11.25", title: "Kegiatan Inti II & Doa Pulang", desc: "Literasi membaca, sharing kegiatan, kuis & menyiram tanaman." },
     ],
   },
   tkb: {
     label: "Kindergarten TK B",
     steps: [
-      { time: "07.10 – 08.20", title: "Kedatangan, Iqro & Literasi Pagi", desc: "Penguatan huruf hijaiyah, membaca & kesiapan fokus pagi." },
-      { time: "08.20 – 09.00", title: "Doa Bersama, Sholat Dhuha & Murojaah", desc: "Pembiasaan adab, ikrar, hafalan hadits & surat Juz 30." },
-      { time: "09.00 – 10.00", title: "Kegiatan Inti I & Ekstrakurikuler", desc: "Eksplorasi proyek P5, Drumband, Angklung & praktik langsung." },
-      { time: "10.00 – 10.45", title: "Snack Time, Komputer Kids & English Day", desc: "Bekal sehat, modul baca-tulis-hitung & percakapan Bahasa Inggris." },
-      { time: "10.45 – 12.20", title: "Kegiatan Inti II & Shalat Dzuhur Berjamaah", desc: "Pendalaman kesiapan SD & pembiasaan Shalat Dzuhur di sekolah." },
+      { time: "07.10 – 08.00", title: "Kedatangan, Iqro & Literasi", desc: "Absen pagi menulis nama sendiri, huruf hijaiyah & literasi membaca." },
+      { time: "08.00 – 08.20", title: "Bermain Bebas", desc: "Menyalurkan keinginan bermain agar lebih fokus saat belajar." },
+      { time: "08.20 – 08.30", title: "Doa, Berbaris & Upacara", desc: "Doa bersama, ikrar, bernyanyi, dan Upacara Bendera setiap Senin." },
+      { time: "08.30 – 09.00", title: "Pembiasaan Ibadah", desc: "Sholat Dhuha dan murojaah surat pendek Juz 30." },
+      { time: "09.00 – 10.00", title: "Kegiatan Inti I & Ekskul", desc: "Karya seni, lembar aktivitas, praktik langsung, Drumband & Angklung." },
+      { time: "10.10 – 10.20", title: "Snack Time", desc: "Cuci tangan, berdoa sebelum & sesudah makan, serta gosok gigi." },
+      { time: "10.20 – 10.45", title: "Komputer Kids & English Day", desc: "Pengenalan komputer anak, modul baca, dan berhitung siap SD." },
+      { time: "10.45 – 11.45", title: "Kegiatan Inti II & Doa Pulang", desc: "Literasi membaca, sharing & doa pulang. Semester II pulang setelah Shalat Dzuhur." },
     ],
   },
 } as const;
@@ -627,7 +635,7 @@ export function ProgramsExperienceClient() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-5 gap-3.5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
                 {DAILY_TIMELINES[timelineTab].steps.map((step, i) => (
                   <div
                     key={step.time}
