@@ -1,5 +1,5 @@
 export const BROCHURE_URL =
-  "https://drive.google.com/file/d/1hb6tc0I-Z0i45BEHjECcofLPscq0akWb/view?usp=drivesdk";
+  "https://drive.google.com/file/d/1dIZGqmopw2rjMP_2wx0dnSgR5-UtLfVF/view?usp=drivesdk";
 
 export type WhatsAppTopic =
   | "general"
