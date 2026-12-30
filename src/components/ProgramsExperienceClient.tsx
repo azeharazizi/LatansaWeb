@@ -29,6 +29,7 @@ import {
 import { ScrollReveal } from "./MotionPrimitives";
 import { InteractiveCard } from "./InteractiveCard";
 import { WhatsAppButton } from "./WhatsAppButton";
+import { FeeAccessButton } from "./FeeAccessButton";
 import { SectionWave } from "./OrganicShapes";
 import { SectionBackdrop } from "./SectionBackdrop";
 
@@ -304,6 +305,11 @@ export function ProgramsExperienceClient() {
                   size="md"
                   showArrow
                 />
+                <FeeAccessButton
+                  jenjang="daycare"
+                  label="Rincian Biaya"
+                  variant="sunshine"
+                />
                 <Link
                   href="/fasilitas"
                   className="rounded-full border border-lime/55 px-5 py-3 text-sm font-semibold text-white hover:bg-lime hover:text-deep transition-colors"
@@ -407,12 +413,11 @@ export function ProgramsExperienceClient() {
                   topic="playgroup"
                   size="md"
                 />
-                <Link
-                  href="/ppdb#biaya"
-                  className="rounded-full bg-white border border-sage/75 hover:bg-lime px-5 py-3 text-sm font-bold text-forest transition-colors"
-                >
-                  Lihat Biaya Playgroup
-                </Link>
+                <FeeAccessButton
+                  jenjang="playgroup"
+                  label="Rincian Biaya"
+                  variant="forest-soft"
+                />
               </div>
             </ScrollReveal>
 
@@ -566,16 +571,12 @@ export function ProgramsExperienceClient() {
                         variant={isTkB ? "light" : "primary"}
                         size="sm"
                       />
-                      <Link
-                        href="/ppdb#biaya"
-                        className={`text-xs sm:text-sm font-bold underline underline-offset-4 ${
-                          isTkB
-                            ? "text-lime hover:text-white"
-                            : "text-forest hover:text-emerald"
-                        }`}
-                      >
-                        Lihat Rincian Biaya
-                      </Link>
+                      <FeeAccessButton
+                        jenjang={isTkB ? "tk-b" : "tk-a"}
+                        label="Rincian Biaya"
+                        variant={isTkB ? "sunshine" : "forest-soft"}
+                        className="px-4 py-2.5 text-xs sm:text-sm"
+                      />
                     </div>
                   </div>
                 </InteractiveCard>
