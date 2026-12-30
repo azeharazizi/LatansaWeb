@@ -14,6 +14,12 @@ import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { AgeClassFinder } from "@/components/AgeClassFinder";
 import { AdmissionCTA } from "@/components/AdmissionCTA";
 import { StaggerGroup, StaggerItem, ScrollReveal } from "@/components/MotionPrimitives";
+import {
+  LeafBranchDoodle,
+  PaperPlaneDoodle,
+  FlowerDoodle,
+  CloudDoodle,
+} from "@/components/OrganicShapes";
 
 export default function HomePage() {
   const galleryPreviewItems = ACTIVITIES.slice(0, 6);
@@ -26,12 +32,15 @@ export default function HomePage() {
       {/* SECTION 2B — KEGIATAN SERU DI LATANSA STRIP + SOFT LIME TRUST BAR (Exact Mockup Middle) */}
       <ActivitiesStripSection />
 
-      {/* SECTION 3 — WHY LATANSA? (Soft Layered Botanical Surface) */}
+      {/* SECTION 3 — WHY LATANSA? (Soft Layered Botanical Surface with Playful Accents) */}
       <section className="relative py-16 sm:py-20 lg:py-24 bg-sage-wash overflow-hidden">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-24 left-[8%] h-64 w-64 rounded-full bg-lime/70 blur-3xl animate-ambient-breathe"
         />
+        <LeafBranchDoodle className="pointer-events-none hidden md:block absolute top-8 right-6 h-28 w-28 text-sage/65 animate-slow-sway" />
+        <FlowerDoodle className="pointer-events-none hidden md:block absolute bottom-10 left-8 h-12 w-12 text-amber-400/70 animate-slow-sway" />
+        <PaperPlaneDoodle className="pointer-events-none hidden lg:block absolute top-14 left-[14%] w-28 h-16 text-emerald/30 animate-cloud-drift" />
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Mengapa Latansa?"
@@ -68,8 +77,11 @@ export default function HomePage() {
       <ParentInvolvementSection />
 
       {/* SECTION 7 — SCHOOL GALLERY */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-cream-sunlit">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative py-16 sm:py-20 lg:py-24 bg-cream-sunlit overflow-hidden">
+        <CloudDoodle className="pointer-events-none hidden md:block absolute top-10 right-[18%] w-32 h-14 text-white/80 animate-cloud-drift" />
+        <LeafBranchDoodle className="pointer-events-none hidden lg:block absolute bottom-8 -left-4 h-28 w-28 text-sage/55 animate-slow-sway" />
+        <FlowerDoodle className="pointer-events-none hidden md:block absolute top-14 right-8 h-11 w-11 text-amber-400/70" />
+        <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
             <SectionHeading
               align="left"

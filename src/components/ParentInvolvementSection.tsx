@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Users, Sparkles, HandHeart, ArrowRight } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 import { ScrollReveal } from "./MotionPrimitives";
+import { FlowerDoodle, LeafBranchDoodle } from "./OrganicShapes";
 
 export function ParentInvolvementSection() {
   const collaborationHighlights = [
@@ -24,8 +25,10 @@ export function ParentInvolvementSection() {
   ];
 
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-cream">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section className="relative py-16 sm:py-20 lg:py-24 bg-cream-sunlit overflow-hidden">
+      <LeafBranchDoodle className="pointer-events-none hidden md:block absolute top-10 -right-4 h-32 w-32 text-sage/55 animate-slow-sway" />
+      <FlowerDoodle className="pointer-events-none hidden lg:block absolute bottom-12 left-10 h-12 w-12 text-amber-400/70 animate-slow-sway" />
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left: Authentic Parent-School Collaboration Photos */}
           <ScrollReveal className="lg:col-span-6 order-2 lg:order-1">

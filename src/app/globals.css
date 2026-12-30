@@ -21,7 +21,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   background-color: #FFFDF4;
   color: #254436;
   overflow-x: clip;

@@ -1,43 +1,59 @@
 "use client";
 
 import { useState } from "react";
-import { MessageCircle, CalendarCheck, Send } from "lucide-react";
+import {
+  MessageCircle,
+  CalendarCheck,
+  Send,
+  GraduationCap,
+  Heart,
+  Smile,
+  BookOpen,
+  Award,
+} from "lucide-react";
 import { getWhatsAppUrl, WhatsAppTopic } from "@/data/school";
 
 const TOPIC_OPTIONS: {
   value: WhatsAppTopic;
   label: string;
   desc: string;
+  icon: React.ComponentType<{ className?: string }>;
 }[] = [
   {
     value: "admission",
-    label: "SPMB TA 2027/2028",
-    desc: "Info pendaftaran, kuota, dan konsultasi program terbaik",
+    label: "Info SPMB 2027/2028",
+    desc: "Pendaftaran, kuota & rincian biaya",
+    icon: GraduationCap,
   },
   {
     value: "trial",
-    label: "Daftar Trial Class",
-    desc: "Setiap Sabtu Pkl 08.30 WIB (PG & TK)",
+    label: "Trial Class Sabtu",
+    desc: "Coba suasana kelas pkl 08.30 WIB",
+    icon: CalendarCheck,
   },
   {
     value: "daycare",
     label: "Program Daycare",
-    desc: "Usia 18 bln–7 thn • Paket Bulanan & Mingguan",
+    desc: "Usia 18 bln–7 thn • Bulanan/Mingguan",
+    icon: Heart,
   },
   {
     value: "playgroup",
-    label: "Program Playgroup (KB)",
+    label: "Playgroup (KB)",
     desc: "Kelompok Usia 3–4 Tahun",
+    icon: Smile,
   },
   {
     value: "tka",
     label: "Kindergarten TK A",
     desc: "Kelompok Usia 4–5 Tahun",
+    icon: BookOpen,
   },
   {
     value: "tkb",
     label: "Kindergarten TK B",
-    desc: "Kelompok Usia 5–6 Tahun",
+    desc: "Usia 5–6 Tahun • Siap ke SD",
+    icon: Award,
   },
 ];
 
@@ -71,50 +87,57 @@ export function WhatsAppConsultationBox() {
   };
 
   return (
-    <div className="rounded-[30px] bg-white border border-border-soft p-6 sm:p-8 shadow-card">
-      <div className="flex items-center gap-3 mb-2">
-        <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-lime text-forest">
-          <CalendarCheck className="h-5 w-5" />
-        </div>
-        <div>
-          <h3 className="text-xl font-extrabold text-deep">
-            Konsultasi Cepat via WhatsApp
-          </h3>
-          <p className="text-xs sm:text-sm text-charcoal/75">
-            Pilih kebutuhan Ayah/Bunda untuk langsung terhubung ke admin resmi
-            (0813-8222-2323)
-          </p>
-        </div>
+    <div className="rounded-[28px] bg-white border border-border-soft p-6 sm:p-8 shadow-card">
+      <div className="mb-5">
+        <h3 className="text-xl font-extrabold text-deep">
+          Konsultasi Cepat via WhatsApp
+        </h3>
+        <p className="text-xs sm:text-sm text-charcoal/75 mt-1">
+          Pilih topik yang ingin ditanyakan agar pesan langsung tersusun rapi untuk Bunda Ifa.
+        </p>
       </div>
 
-      <form onSubmit={handleOpenWhatsApp} className="mt-6 space-y-5">
-        <div>
-          <label className="block text-xs font-bold uppercase tracking-wider text-forest mb-2.5">
-            Topik Konsultasi / Program
-          </label>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            {TOPIC_OPTIONS.map((opt) => {
-              const active = selectedTopic === opt.value;
-              return (
-                <button
-                  key={opt.value}
-                  type="button"
-                  onClick={() => setSelectedTopic(opt.value)}
-                  className={`rounded-2xl border p-3.5 text-left transition-all ${
+      <form onSubmit={handleOpenWhatsApp} className="space-y-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          {TOPIC_OPTIONS.map((opt) => {
+            const active = selectedTopic === opt.value;
+            const Icon = opt.icon;
+            return (
+              <button
+                key={opt.value}
+                type="button"
+                onClick={() => setSelectedTopic(opt.value)}
+                className={`flex items-start gap-3 rounded-2xl border p-3.5 text-left transition-all cursor-pointer ${
+                  active
+                    ? "bg-forest text-white border-forest shadow-soft"
+                    : "bg-cream/65 text-deep border-border-soft hover:bg-mint-tint hover:border-sage"
+                }`}
+              >
+                <span
+                  className={`inline-flex h-8 w-8 items-center justify-center rounded-xl shrink-0 mt-0.5 ${
                     active
-                      ? "bg-lime/75 border-emerald shadow-xs"
-                      : "bg-cream/60 border-border-soft hover:bg-mint-tint"
+                      ? "bg-white/15 text-lime"
+                      : "bg-white text-forest border border-border-soft"
                   }`}
                 >
-                  <p className="text-sm font-bold text-deep">{opt.label}</p>
-                  <p className="text-xs text-charcoal/75 mt-0.5">{opt.desc}</p>
-                </button>
-              );
-            })}
-          </div>
+                  <Icon className="h-4 w-4" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-sm font-bold leading-snug">{opt.label}</p>
+                  <p
+                    className={`text-[11.5px] mt-0.5 leading-snug ${
+                      active ? "text-lime/90" : "text-charcoal/70"
+                    }`}
+                  >
+                    {opt.desc}
+                  </p>
+                </div>
+              </button>
+            );
+          })}
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
           <div>
             <label
               htmlFor="parent-name"
@@ -152,7 +175,7 @@ export function WhatsAppConsultationBox() {
 
         <button
           type="submit"
-          className="group w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-emerald px-6 py-3.5 text-base font-semibold text-white shadow-soft transition-all duration-200 hover:bg-forest hover:-translate-y-0.5 hover:shadow-floating focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald"
+          className="group w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-forest hover:bg-deep px-6 py-3.5 text-sm sm:text-base font-semibold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:shadow-floating focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald cursor-pointer"
         >
           <MessageCircle className="h-5 w-5" />
           <span>Kirim Pesan ke WhatsApp Sekolah</span>

@@ -111,9 +111,9 @@ export default function AboutUsPage() {
               </p>
               <p className="text-sm sm:text-base text-charcoal/85 leading-relaxed">
                 Sekolah ini berada di bawah naungan{" "}
-                <strong>{SCHOOL_INFO.foundation.name}</strong> yang dipimpin
-                oleh Ketua Yayasan{" "}
-                <strong>{SCHOOL_INFO.foundation.chairman}</strong>.
+                <strong>{SCHOOL_INFO.foundation.name}</strong> dengan komitmen
+                menghadirkan pendidikan anak usia dini yang aman, menyenangkan,
+                dan bernilai Islami.
               </p>
             </ScrollReveal>
 
@@ -212,19 +212,20 @@ export default function AboutUsPage() {
           >
             {CORE_VALUES.map((val, idx) => (
               <StaggerItem key={val.id}>
-                <div className="h-full rounded-[28px] bg-cream border border-border-soft p-6 sm:p-7 shadow-card flex flex-col justify-between">
-                  <div>
-                    <span
-                      className={`inline-flex items-center rounded-full px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider mb-4 ${val.accent}`}
-                    >
-                      0{idx + 1} • {val.title}
-                    </span>
-                    <h3 className="text-xl font-extrabold text-deep">
-                      {val.title}
-                    </h3>
-                    <p className="text-xs font-semibold text-emerald mt-0.5">
+                <div className="relative overflow-hidden h-full rounded-[24px] bg-cream border border-border-soft border-t-[3px] border-t-forest p-6 sm:p-7 shadow-card flex flex-col justify-between">
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none select-none absolute -top-2 right-4 text-[68px] font-black leading-none text-forest/[0.06]"
+                  >
+                    0{idx + 1}
+                  </span>
+                  <div className="relative z-10">
+                    <p className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-emerald mb-1.5">
                       {val.subtitle}
                     </p>
+                    <h3 className="text-2xl font-extrabold text-deep">
+                      {val.title}
+                    </h3>
                     <p className="mt-3 text-sm text-charcoal/85 leading-relaxed">
                       {val.description}
                     </p>

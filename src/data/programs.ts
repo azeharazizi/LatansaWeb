@@ -13,7 +13,6 @@ export interface ProgramItem {
   imageAlt: string;
   targetAgeLabel: string;
   scheduleLabel: string;
-  teacherRatio?: string;
   uniformSchedule?: string;
   whatsappTopic: WhatsAppTopic;
   highlights: {
@@ -89,7 +88,6 @@ export const PROGRAMS: ProgramItem[] = [
       "Siswa-siswi Playgroup dan TK Latansa berseragam hijau bermain lingkaran bersama para guru",
     targetAgeLabel: "Kelompok Usia 3 – 4 Tahun",
     scheduleLabel: "Senin, Rabu & Jum'at • Pukul 07.30 – 10.30 WIB",
-    teacherRatio: "1 Guru : 7 Anak",
     uniformSchedule: "Senin: Batik Biru • Rabu: Olahraga • Jum'at: Putih-Putih",
     whatsappTopic: "playgroup",
     highlights: [
@@ -131,7 +129,6 @@ export const PROGRAMS: ProgramItem[] = [
       "Siswa-siswi TK Latansa Islamic School Kemang Pratama mengikuti praktik Manasik Haji bersama guru",
     targetAgeLabel: "TK A (4 – 5 Tahun) & TK B (5 – 6 Tahun)",
     scheduleLabel: "Senin – Jum'at • Mulai Pukul 07.30 WIB (detail per jenjang di bawah)",
-    teacherRatio: "1 Guru : 15 Anak (TK A & TK B)",
     uniformSchedule:
       "Senin: Batik Biru • Selasa: Profesi • Rabu: Olahraga • Kamis: Kotak Ungu • Jum'at: Putih-Putih",
     whatsappTopic: "tka",

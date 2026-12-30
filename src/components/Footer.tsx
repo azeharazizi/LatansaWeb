@@ -3,17 +3,16 @@ import { MapPin, Phone, Mail, ShieldCheck } from "lucide-react";
 import { InstagramIcon } from "./SocialIcons";
 import { SCHOOL_INFO, getWhatsAppUrl } from "@/data/school";
 import { LatansaLogo } from "./LatansaLogo";
-import { IslamicGeometricPattern } from "./OrganicShapes";
+import { BotanicalLeaf, LeafBranchDoodle } from "./OrganicShapes";
 
 export function Footer() {
   const year = 2026;
 
   return (
     <footer className="relative bg-deep text-white overflow-hidden">
-      {/* Subtle decorative pattern */}
-      <div className="absolute inset-0 opacity-[0.04] pointer-events-none">
-        <IslamicGeometricPattern className="text-lime" />
-      </div>
+      {/* Soft botanical corner accents (no logo silhouette) */}
+      <BotanicalLeaf className="pointer-events-none absolute -bottom-6 -right-6 h-36 w-36 text-leaf/20 -scale-x-100" />
+      <LeafBranchDoodle className="pointer-events-none absolute top-6 -left-6 h-32 w-32 text-lime/15" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-8 pb-24 sm:pt-12 sm:pb-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">

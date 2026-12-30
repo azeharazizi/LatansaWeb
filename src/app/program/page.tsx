@@ -23,7 +23,7 @@ export default function ProgramsPage() {
           <SectionHeading
             eyebrow="Layanan Pendidikan Terpadu"
             title="Program Tumbuh Kembang Sesuai Tahap Usia Si Kecil"
-            description="Dari pengasuhan Daycare penuh kasih hingga kesiapan melangkah ke Sekolah Dasar — setiap jenjang dirancang dengan rasio guru ideal, pembiasaan Islami, dan pengalaman belajar nyata."
+            description="Dari pengasuhan Daycare penuh kasih hingga kesiapan melangkah ke Sekolah Dasar — setiap jenjang dirancang dengan pembiasaan Islami, pendampingan hangat, dan pengalaman belajar nyata."
           />
         </div>
       </section>

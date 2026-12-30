@@ -50,9 +50,9 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     id: "teacher-ratio",
-    question: "Berapa rasio guru terhadap siswa dan bagaimana prosedur keamanan antar-jemput?",
+    question: "Bagaimana prosedur keamanan dan antar-jemput anak di sekolah?",
     answer:
-      "Rasio guru resmi sesuai Parent's Handbook Latansa adalah 1 guru : 7 anak untuk Playgroup dan 1 guru : 15 anak untuk TK A maupun TK B. Setiap ruangan dilengkapi CCTV, pengantar menyerahkan anak langsung ke guru piket, dan penjemputan oleh selain orang tua wajib membawa kartu identitas penjemputan serta konfirmasi ke sekolah.",
+      "Setiap ruangan di Latansa dilengkapi kamera CCTV dan berada di lingkungan klaster Kemang Pratama 1 yang aman. Pengantar menyerahkan anak langsung kepada guru piket/kelas, dan penjemputan oleh selain orang tua wajib membawa kartu identitas penjemputan serta mengonfirmasi ke sekolah terlebih dahulu.",
     isVerified: true,
   },
   {

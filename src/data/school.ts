@@ -43,7 +43,6 @@ export const SCHOOL_INFO = {
     "Lembaga pendidikan anak usia dini di Kemang Pratama, Bekasi yang menghadirkan layanan Daycare, Playgroup, TK A, dan TK B dengan pembelajaran berbasis pengalaman langsung dan nilai-nilai Islami.",
   foundation: {
     name: "Yayasan Latansa Kemang Pratama",
-    chairman: "Dr. KH. Arief Al Imroni, M.Si., M.MPd.",
   },
   npsn: "70005645",
   accreditation: "B",
@@ -392,17 +391,17 @@ export const HOME_FEATURE_STRIP_CONFIG: FeatureStripItem[] = [
   },
   {
     id: "guru-profesional",
-    labelLine1: "Rasio Guru Ideal",
-    labelLine2: "1:7 (PG) & 1:15 (TK)",
+    labelLine1: "Guru Profesional",
+    labelLine2: "dan Peduli",
     icon: "users",
-    confirmed: true,
+    confirmed: false,
   },
   {
     id: "pembelajaran-nyata",
     labelLine1: "Belajar Aktif",
     labelLine2: "& Kolaborasi Keluarga",
     icon: "users",
-    confirmed: false,
+    confirmed: true,
   },
   {
     id: "lingkungan-nyaman",

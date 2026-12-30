@@ -9,6 +9,7 @@ import { SectionHeading } from "./SectionHeading";
 import { ScrollReveal } from "./MotionPrimitives";
 import { Lightbox } from "./Lightbox";
 import { InteractiveCard } from "./InteractiveCard";
+import { BotanicalLeaf, PaperPlaneDoodle } from "./OrganicShapes";
 
 export function LearningExperienceSection() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -16,7 +17,9 @@ export function LearningExperienceSection() {
 
   return (
     <section className="relative py-16 sm:py-20 lg:py-24 bg-cream-sunlit bg-botanical-dots overflow-hidden">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <PaperPlaneDoodle className="pointer-events-none hidden lg:block absolute top-12 right-[12%] w-32 h-20 text-emerald/30 animate-cloud-drift-reverse" />
+      <BotanicalLeaf className="pointer-events-none hidden md:block absolute -bottom-8 -right-6 h-32 w-32 text-sage/35 animate-slow-sway" />
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
           <SectionHeading
             align="left"

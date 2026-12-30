@@ -120,7 +120,7 @@ export function ProgramsExperienceClient() {
                 title: "Playgroup (KB)",
                 age: "Usia 3 – 4 Tahun",
                 hours: "Sen, Rab, Jum • 07.30 – 10.30 WIB",
-                highlight: "Rasio 1 Guru : 7 Anak • Cooking & Outing",
+                highlight: "Cooking Class • Outing • Modul Belajar",
                 cardBg: "bg-white text-deep border-sage/70",
                 subText: "text-charcoal/80",
                 pillBg: "bg-lime text-forest",
@@ -343,10 +343,10 @@ export function ProgramsExperienceClient() {
               <div className="grid grid-cols-3 gap-3">
                 <div className="rounded-2xl bg-white border border-border-soft p-4 shadow-xs text-center">
                   <span className="block text-xl sm:text-2xl font-extrabold text-forest">
-                    1 : 7
+                    3–4 Thn
                   </span>
                   <span className="block text-[11px] font-semibold text-charcoal/75 mt-0.5">
-                    Rasio Guru : Anak
+                    Kelompok Usia
                   </span>
                 </div>
                 <div className="rounded-2xl bg-lime/80 border border-sage/60 p-4 text-center">
@@ -480,7 +480,7 @@ export function ProgramsExperienceClient() {
               <div className="flex flex-wrap gap-2.5 text-xs font-bold">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-white border border-border-soft px-3.5 py-1.5 text-deep">
                   <Users className="h-3.5 w-3.5 text-emerald" />
-                  Rasio 1 Guru : 15 Anak
+                  Kurikulum Merdeka &amp; Pembiasaan Islami
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-lime px-3.5 py-1.5 text-forest">
                   <Shirt className="h-3.5 w-3.5" />

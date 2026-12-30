@@ -7,12 +7,10 @@ import {
   ClipboardCheck,
   Calendar,
   ExternalLink,
-  Sparkles,
   FileDown,
 } from "lucide-react";
 import { InstagramIcon } from "@/components/SocialIcons";
 import { SCHOOL_INFO, SPMB_INFO } from "@/data/school";
-import { InteractiveCard } from "@/components/InteractiveCard";
 import { PROGRAMS } from "@/data/programs";
 import { FAQ_ITEMS } from "@/data/faq";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -72,7 +70,7 @@ export default function AdmissionContactPage() {
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-            <div className="lg:col-span-6 space-y-5">
+            <div className="lg:col-span-6 space-y-6">
               <SectionHeading
                 align="left"
                 eyebrow={`SPMB Tahun Ajaran ${SPMB_INFO.academicYear}`}
@@ -81,48 +79,35 @@ export default function AdmissionContactPage() {
               />
 
               <div className="flex flex-wrap gap-3 pt-1">
-                <WhatsAppButton
-                  label="Daftar / Konsultasi (Bunda Ifa)"
-                  topic="admission"
-                  size="lg"
-                />
                 <a
                   href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
                   download="Brosur-SPMB-Latansa-2027-2028.pdf"
-                  className="group inline-flex items-center justify-center gap-2 rounded-full bg-white hover:bg-lime border border-sage px-6 py-3.5 text-sm sm:text-base font-bold text-forest shadow-xs transition-all duration-200 hover:-translate-y-0.5"
+                  className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-forest hover:bg-deep px-6 py-3.5 text-sm sm:text-base font-semibold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5 hover:shadow-floating"
                 >
                   <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
-                  <span>Unduh Brosur PDF</span>
+                  <span>Unduh Brosur &amp; Biaya (PDF)</span>
                 </a>
-                <WhatsAppButton
-                  label="Daftar Trial Class (Sabtu)"
-                  topic="trial"
-                  variant="soft"
-                  size="lg"
-                />
+                <a
+                  href="#trial-class"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-white hover:bg-lime border border-sage px-6 py-3.5 text-sm sm:text-base font-bold text-forest shadow-xs transition-all duration-200 hover:-translate-y-0.5"
+                >
+                  <Calendar className="h-4 w-4" />
+                  <span>Info Trial Class Sabtu</span>
+                </a>
               </div>
 
-              {/* 2. Available Programs Quick Pills */}
-              <div className="pt-4">
-                <p className="text-xs font-extrabold uppercase tracking-wider text-forest mb-3">
-                  Program yang Tersedia:
-                </p>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-                  {[
-                    { label: "Daycare", topic: "daycare" as const },
-                    { label: "Playgroup", topic: "playgroup" as const },
-                    { label: "TK A", topic: "tka" as const },
-                    { label: "TK B", topic: "tkb" as const },
-                  ].map((prog) => (
-                    <WhatsAppButton
-                      key={prog.label}
-                      label={prog.label}
-                      topic={prog.topic}
-                      variant="soft"
-                      size="sm"
-                      className="w-full"
-                    />
-                  ))}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs sm:text-sm">
+                <div className="rounded-2xl bg-white/90 border border-border-soft px-4 py-3.5">
+                  <p className="font-extrabold text-deep">4 Jenjang Terpadu</p>
+                  <p className="text-charcoal/75 mt-0.5">
+                    Daycare (18 bln–7 thn), Playgroup (3–4 thn), TK A &amp; TK B.
+                  </p>
+                </div>
+                <div className="rounded-2xl bg-white/90 border border-border-soft px-4 py-3.5">
+                  <p className="font-extrabold text-deep">Pembayaran Fleksibel</p>
+                  <p className="text-charcoal/75 mt-0.5">
+                    Infaq Pendidikan dapat dibayarkan secara bertahap sesuai ketentuan sekolah.
+                  </p>
                 </div>
               </div>
             </div>
@@ -204,7 +189,7 @@ export default function AdmissionContactPage() {
               delay={0.08}
               className="rounded-[28px] bg-forest text-white p-7 sm:p-8 shadow-card space-y-4"
             >
-              <div className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3.5 py-1 text-xs font-bold text-lime">
+              <div id="trial-class" className="scroll-mt-24 inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.12em] text-lime">
                 <Calendar className="h-3.5 w-3.5" />
                 <span>
                   Trial Class • Setiap {SPMB_INFO.trialClass.day},{" "}
@@ -220,7 +205,7 @@ export default function AdmissionContactPage() {
               <ul className="space-y-2 text-sm text-white/95">
                 {SPMB_INFO.trialClass.itemsToBring.map((item) => (
                   <li key={item} className="flex items-start gap-2.5">
-                    <Sparkles className="h-4 w-4 text-lime shrink-0 mt-0.5" />
+                    <CheckCircle2 className="h-4 w-4 text-lime shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -236,101 +221,70 @@ export default function AdmissionContactPage() {
             </ScrollReveal>
           </div>
 
-          {/* 5. Official Fee Breakdown per Program (SPMB TA 2027/2028) */}
-          <div id="biaya" className="scroll-mt-24 space-y-8">
-            <SectionHeading
-              eyebrow={`Infaq Pendidikan & SPP • TA ${SPMB_INFO.academicYear}`}
-              title="Rincian Biaya Pendidikan per Jenjang"
-              description="Transparansi biaya resmi sesuai brosur SPMB PG-TK & Daycare Latansa Islamic School Tahun Ajaran 2027/2028. Infaq Pendidikan dapat dibayarkan secara bertahap."
-            />
+          {/* 5. Brochure & Fee Consultation Band (Warm, Non-Transactional) */}
+          <div id="biaya" className="scroll-mt-24">
+            <ScrollReveal>
+              <div className="rounded-[32px] bg-white border border-border-soft p-7 sm:p-10 shadow-card">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  <div className="lg:col-span-7 space-y-4">
+                    <p className="inline-flex items-center gap-2.5 text-xs font-extrabold uppercase tracking-[0.14em] text-emerald">
+                      <span className="h-[2px] w-6 rounded-full bg-leaf" />
+                      <span>Brosur Resmi • Tahun Ajaran {SPMB_INFO.academicYear}</span>
+                    </p>
+                    <h2 className="text-2xl sm:text-3xl font-extrabold text-deep leading-tight">
+                      Rincian Biaya Pendidikan &amp; Fasilitas Lengkap
+                    </h2>
+                    <p className="text-sm sm:text-base text-charcoal/85 leading-relaxed">
+                      Agar Ayah dan Bunda mendapatkan penjelasan yang utuh dan
+                      sesuai usia si kecil, rincian lengkap Infaq Pendidikan,
+                      Uang Kegiatan, SPP bulanan, serta pilihan paket Daycare
+                      tersedia di dalam <strong>Brosur Resmi SPMB TA 2027/2028</strong>{" "}
+                      (PDF) atau melalui konsultasi langsung bersama admin sekolah.
+                    </p>
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm text-charcoal/85">
+                      {[
+                        "Infaq Pendidikan dapat dibayarkan bertahap",
+                        "Sudah termasuk seragam, modul & perlengkapan 1 tahun",
+                        "Termasuk Cooking Class, Outing Class & Outing Berenang",
+                        "Tersedia paket Daycare Bulanan & Mingguan",
+                      ].map((point) => (
+                        <li key={point} className="flex items-start gap-2">
+                          <CheckCircle2 className="h-4 w-4 text-emerald shrink-0 mt-0.5" />
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {SPMB_INFO.feePackages.map((pkg) => (
-                <ScrollReveal key={pkg.id}>
-                  <InteractiveCard className="h-full rounded-[28px]" tiltMax={2.5}>
-                    <div className="h-full rounded-[28px] bg-white border border-border-soft hover:border-sage p-6 sm:p-7 shadow-card hover:shadow-card-hover transition-shadow flex flex-col justify-between gap-5">
-                    <div className="space-y-4">
-                      <div className="flex flex-wrap items-start justify-between gap-2">
-                        <div>
-                          <span className="text-xs font-extrabold uppercase tracking-wider text-emerald">
-                            {pkg.ageRange}
-                          </span>
-                          <h3 className="text-xl sm:text-2xl font-extrabold text-deep mt-0.5">
-                            {pkg.programName}
-                          </h3>
-                        </div>
-                        {pkg.highlightBadge && (
-                          <span className="rounded-full bg-lime px-3 py-1 text-[11px] font-bold text-forest">
-                            {pkg.highlightBadge}
-                          </span>
-                        )}
-                      </div>
-
-                      <p className="text-xs sm:text-sm font-semibold text-forest/90 bg-mint-tint rounded-xl px-3.5 py-2.5 border border-border-soft">
-                        {pkg.scheduleSummary}
-                      </p>
-
-                      {/* Fee Summary Rows */}
-                      <div className="rounded-2xl bg-cream border border-border-soft p-4 space-y-2 text-sm">
-                        {pkg.registrationFormFee && (
-                          <div className="flex items-center justify-between gap-3">
-                            <span className="text-charcoal/80">Formulir Pendaftaran</span>
-                            <span className="font-bold text-deep">{pkg.registrationFormFee}</span>
-                          </div>
-                        )}
-                        {pkg.educationFeeAmount && (
-                          <div className="flex items-center justify-between gap-3">
-                            <span className="text-charcoal/80">{pkg.educationFeeLabel}</span>
-                            <span className="font-extrabold text-forest">{pkg.educationFeeAmount}</span>
-                          </div>
-                        )}
-                        {pkg.activityFeeAmount && (
-                          <div className="flex items-center justify-between gap-3">
-                            <span className="text-charcoal/80">Uang Kegiatan (1 Tahun)</span>
-                            <span className="font-bold text-deep">{pkg.activityFeeAmount}</span>
-                          </div>
-                        )}
-                        {pkg.monthlySpp && (
-                          <div className="flex items-center justify-between gap-3 pt-2 border-t border-border-soft">
-                            <span className="font-semibold text-deep">SPP Bulanan Reguler</span>
-                            <span className="text-base font-extrabold text-emerald">{pkg.monthlySpp}</span>
-                          </div>
-                        )}
-                        {pkg.educationFeeNote && (
-                          <p className="text-xs text-forest/85 pt-1 font-medium">
-                            * {pkg.educationFeeNote}
-                          </p>
-                        )}
-                      </div>
-
-                      {/* Includes */}
-                      <div>
-                        <p className="text-xs font-extrabold uppercase tracking-wider text-forest mb-2">
-                          Sudah Termasuk:
-                        </p>
-                        <ul className="space-y-1.5 text-xs sm:text-sm text-charcoal/85">
-                          {pkg.includes.map((inc) => (
-                            <li key={inc} className="flex items-start gap-2">
-                              <CheckCircle2 className="h-4 w-4 text-emerald shrink-0 mt-0.5" />
-                              <span>{inc}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
+                  <div className="lg:col-span-5 rounded-[24px] bg-cream-sunlit border border-sage/60 p-6 space-y-4">
+                    <p className="text-sm font-extrabold text-deep">
+                      Akses Brosur &amp; Konsultasi Biaya
+                    </p>
+                    <p className="text-xs sm:text-sm text-charcoal/80 leading-relaxed">
+                      Unduh brosur resmi 9 halaman berisi jadwal, syarat, dan
+                      rincian biaya Playgroup, TK A, TK B, serta informasi Daycare.
+                    </p>
+                    <div className="flex flex-col gap-3 pt-1">
+                      <a
+                        href="/downloads/Brosur-SPMB-Latansa-2027-2028.pdf"
+                        download="Brosur-SPMB-Latansa-2027-2028.pdf"
+                        className="group w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-forest hover:bg-deep px-5 py-3.5 text-sm font-bold text-white shadow-soft transition-all duration-200 hover:-translate-y-0.5"
+                      >
+                        <FileDown className="h-4 w-4 transition-transform duration-200 group-hover:translate-y-0.5" />
+                        <span>Unduh Brosur Rincian Biaya (PDF)</span>
+                      </a>
+                      <WhatsAppButton
+                        label="Tanya Rincian Biaya via WhatsApp"
+                        topic="admission"
+                        variant="soft"
+                        size="sm"
+                        className="w-full"
+                      />
                     </div>
-
-                    <WhatsAppButton
-                      label={`Konsultasi ${pkg.programName}`}
-                      topic={pkg.whatsappTopic}
-                      variant="soft"
-                      size="sm"
-                      className="w-full"
-                    />
-                    </div>
-                  </InteractiveCard>
-                </ScrollReveal>
-              ))}
-            </div>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
           </div>
         </div>
       </section>

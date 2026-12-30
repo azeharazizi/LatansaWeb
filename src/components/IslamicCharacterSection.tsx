@@ -3,17 +3,20 @@ import { CheckCircle2 } from "lucide-react";
 import { ISLAMIC_HIGHLIGHTS } from "@/data/school";
 import { SectionHeading } from "./SectionHeading";
 import { ScrollReveal, StaggerGroup, StaggerItem } from "./MotionPrimitives";
-import { IslamicGeometricPattern, SectionWave } from "./OrganicShapes";
+import { BotanicalLeaf, LeafBranchDoodle, SectionWave } from "./OrganicShapes";
 
 export function IslamicCharacterSection() {
   return (
     <section className="relative bg-forest text-white overflow-hidden">
       <SectionWave fill="#FFFDF4" flip className="-mt-0.5" />
 
-      {/* Subtle geometric background */}
-      <div className="absolute inset-0 opacity-[0.06] pointer-events-none">
-        <IslamicGeometricPattern className="text-lime" />
-      </div>
+      {/* Soft botanical corner foliage (no logo silhouette) */}
+      <BotanicalLeaf className="pointer-events-none absolute top-16 -right-6 h-32 w-32 text-leaf/25 animate-slow-sway" />
+      <LeafBranchDoodle className="pointer-events-none absolute bottom-16 -left-4 h-36 w-36 text-lime/20 animate-slow-sway" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-12 left-[12%] h-64 w-64 rounded-full bg-leaf/15 blur-3xl animate-ambient-breathe"
+      />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
