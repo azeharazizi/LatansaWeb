@@ -240,12 +240,11 @@ export default function AboutUsPage() {
       {/* 6. Educational Approach & Accreditation */}
       <section className="py-16 sm:py-20 bg-mint-tint/70">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          {/* Educational Approach */}
-          <ScrollReveal className="rounded-[32px] bg-white border border-border-soft p-7 sm:p-10 shadow-card">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <ScrollReveal className="rounded-[28px] sm:rounded-[32px] bg-white border border-border-soft p-5 sm:p-10 shadow-card">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
               <div className="lg:col-span-7 space-y-4">
                 <div className="inline-flex items-center gap-2 rounded-full bg-lime px-3.5 py-1 text-xs font-bold text-forest">
-                  <HeartHandshake className="h-3.5 w-3.5" />
+                  <HeartHandshake className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Pendekatan Pembelajaran</span>
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-deep">
@@ -260,24 +259,28 @@ export default function AboutUsPage() {
                   dunia nyata (Market Day &amp; Edu Train LRT).
                 </p>
               </div>
-              <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-                <div className="rounded-2xl bg-cream border border-border-soft p-5">
-                  <ShieldCheck className="h-7 w-7 text-emerald mb-2.5" />
-                  <p className="text-xs font-bold text-forest uppercase">
-                    NPSN Resmi
-                  </p>
-                  <p className="text-2xl font-extrabold text-deep mt-1">
-                    {SCHOOL_INFO.npsn}
-                  </p>
+              <div className="lg:col-span-5 grid grid-cols-1 min-[420px]:grid-cols-2 gap-3.5 sm:gap-4">
+                <div className="min-w-0 rounded-2xl bg-cream border border-border-soft p-4 sm:p-5 flex min-[420px]:block items-center gap-3.5">
+                  <ShieldCheck className="h-7 w-7 text-emerald shrink-0 min-[420px]:mb-2.5" aria-hidden="true" />
+                  <div className="min-w-0">
+                    <p className="text-xs font-bold text-forest uppercase">
+                      NPSN Resmi
+                    </p>
+                    <p className="text-xl sm:text-2xl font-extrabold text-deep mt-0.5 sm:mt-1 tabular-nums">
+                      {SCHOOL_INFO.npsn}
+                    </p>
+                  </div>
                 </div>
-                <div className="rounded-2xl bg-cream border border-border-soft p-5">
-                  <Award className="h-7 w-7 text-emerald mb-2.5" />
-                  <p className="text-xs font-bold text-forest uppercase">
-                    Akreditasi
-                  </p>
-                  <p className="text-2xl font-extrabold text-deep mt-1">
-                    Peringkat {SCHOOL_INFO.accreditation}
-                  </p>
+                <div className="min-w-0 rounded-2xl bg-cream border border-border-soft p-4 sm:p-5 flex min-[420px]:block items-center gap-3.5">
+                  <Award className="h-7 w-7 text-emerald shrink-0 min-[420px]:mb-2.5" aria-hidden="true" />
+                  <div className="min-w-0">
+                    <p className="text-xs font-bold text-forest uppercase">
+                      Akreditasi
+                    </p>
+                    <p className="text-xl sm:text-2xl font-extrabold text-deep mt-0.5 sm:mt-1">
+                      Peringkat {SCHOOL_INFO.accreditation}
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>

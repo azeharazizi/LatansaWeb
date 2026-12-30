@@ -137,8 +137,8 @@ export function ActivitiesStripSection() {
         </ScrollReveal>
 
         {/* Mobile Embla Carousel v8 (silky loop swipe + prev/next + dots) */}
-        <div className="md:hidden space-y-3">
-          <div ref={emblaRef} className="overflow-hidden -mx-4 px-4">
+        <div className="md:hidden space-y-3 overflow-hidden">
+          <div ref={emblaRef} className="overflow-hidden">
             <div className="flex touch-pan-y pinch-zoom -ml-3">
               {EDITORIAL_STRIP_SLOTS.map((slot, idx) => (
                 <div
